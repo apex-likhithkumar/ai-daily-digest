@@ -18,5 +18,336 @@
     "firstSeenAt": "2026-11-18T03:57:25.671Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "853b24ff0d6ecd3f",
+    "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+    "url": "https://huggingface.co/blog/openrouter",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-16T00:00:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 8,
+    "relevance": 8,
+    "whyItMatters": "OpenRouter integration simplifies querying open-weight models inside your custom Python and Node scripts.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "294a13221fad339b",
+    "title": "Your Agent Will Pick the Hackable One",
+    "url": "https://geoffstearns.com/blog/your-agent-will-pick-the-hackable-one",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-15T21:10:39.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 8,
+    "whyItMatters": "Design your agent endpoints with stricter sandboxing to prevent exploitation by malicious actors.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "479bc4e0e5b12179",
+    "title": "jackson-cmd/claude-multi-desktop: Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, custom icons, one shared Claude Code setup, and sessions that message each other across accounts. brew install jackson-cmd/tap/claude-multi-desktop",
+    "url": "https://github.com/jackson-cmd/claude-multi-desktop",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-11-16T04:23:02.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 7,
+    "whyItMatters": "Isolate multi-tenant workflows or test concurrent agent setups without manually switching active sessions on your machine.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "3899b6e8ee3cc1f1",
+    "title": "At Holiday Extras, dots get to work before anyone asks",
+    "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-16T00:00:00.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 5,
+    "whyItMatters": "Proactive background agents demonstrate patterns for autonomous reporting systems in your own backend.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "950ac38f23f2d5a7",
+    "title": "Understanding Positional Embeddings in Modern LLMs",
+    "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-15T12:14:06.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "Deepen your grasp of context length scaling by reviewing how models process positional encodings.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "87d7014c15ee68a3",
+    "title": "A step toward defining the Standard Model on a lattice",
+    "url": "https://openai.com/index/step-toward-defining-the-standard-model",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-15T22:00:01.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 3,
+    "whyItMatters": "Theoretical physics proofs generated via LLMs show advanced reasoning limits without altering API tooling.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "3bc6cdb34c17f840",
+    "title": "datasette 1.0a43",
+    "url": "https://simonwillison.net/2026/Nov/15/datasette",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-15T23:20:27.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Streaming support in Datasette endpoints offers patterns for your own large export routes.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "7c04761a4076fc82",
+    "title": "datasette 0.65.6",
+    "url": "https://simonwillison.net/2026/Nov/15/datasette-2",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-15T23:18:17.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "A",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Check route configurations to prevent unauthorized database downloads in custom endpoints.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "83b3b2200438f294",
+    "title": "Tor Project Issues Rapid-Response DoS-Defense Fix Amid Sustained DDoS Attack",
+    "url": "https://forum.torproject.org/t/security-release-0-4-9-17/22454",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T00:21:54.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 2,
+    "whyItMatters": "Review server resilience strategies if managing public-facing APIs under heavy load.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "c650c89a876a2c67",
+    "title": "Coles hit by a cybersecurity incident",
+    "url": "https://colesgroup.com.au/updates",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T01:14:35.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "A major retail breach highlighting the need for robust backend security audits.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "4b0fc5b701ffd77d",
+    "title": "Our new blog for science",
+    "url": "https://openai.com/index/our-new-blog-for-science",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-15T22:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Research logs highlight experimental methods for applying inference models to domain-specific science.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "4b4d48f19f03e283",
+    "title": "datasette-maplibre 0.1a0",
+    "url": "https://simonwillison.net/2026/Nov/15/datasette-maplibre",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-15T23:58:36.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 3,
+    "whyItMatters": "A quick way to render geospatial vector maps inside your data exploration tools.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e3915f7e4cf071c4",
+    "title": "The King’s Trust and OpenAI launch £1m partnership",
+    "url": "https://openai.com/index/the-kings-trust-and-openai",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-16T00:00:00.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "UK youth training grants address early pipeline education rather than senior engineering roles.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "28631383103972f6",
+    "title": "Old Bitly links are being hijacked",
+    "url": "https://ransomnews.com/burger-king-tweet-bitly-link-hijack-2026",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-15T22:11:43.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Monitor legacy URL shortener dependencies for unexpected domain hijacking risks.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "b4260db782b8f2ad",
+    "title": "WebGL Flight Simulator with seed generated terrain",
+    "url": "https://baron.by.dai.studio/",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-15T20:20:05.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 3,
+    "relevance": 2,
+    "whyItMatters": "A neat procedural generation demo built entirely for browser-based rendering.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "d9a15b4078d3c98e",
+    "title": "How to make almost anything",
+    "url": "https://pub.cba.mit.edu/863.26/site",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T05:50:37.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 2,
+    "relevance": 1,
+    "whyItMatters": "General maker tutorials provide hands-on hardware inspiration but lack software engineering depth.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "0907fbf8de485d00",
+    "title": "Tell HN: HN is being scraped for emails to scam",
+    "url": "https://news.ycombinator.com/item?id=50513451",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T02:53:30.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 2,
+    "relevance": 1,
+    "whyItMatters": "Watch out for phishing attempts targeting your developer email address.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
   }
 ]
