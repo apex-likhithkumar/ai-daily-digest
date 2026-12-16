@@ -349,5 +349,342 @@
     "firstSeenAt": "2026-11-18T03:57:25.671Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "7157ce3b54a8a376",
+    "title": "Novo Nordisk modernizes manufacturing process documents with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/novo-nordisk-modernizes-manufacturing-process-documents-with-amazon-bedrock-agentcore",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T17:04:11.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 9,
+    "whyItMatters": "Combine GraphRAG with hybrid search to extract precise technical answers from millions of enterprise manufacturing documents.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "7cc4bd0d8db8c788",
+    "title": "Show HN: Coral – Open-source gateway where agents write their own tools",
+    "url": "https://github.com/withcoral/coral",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T14:14:51.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 8,
+    "relevance": 9,
+    "whyItMatters": "Explore dynamic tool generation patterns where autonomous agents write and register their own execution interfaces.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "8129f68e260304e7",
+    "title": "erkamyaman/rust-anything: Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java.",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-11-16T12:10:36.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "Behavior-verified incremental refactoring tools let you migrate legacy components safely into Rust.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "b2955c38ff71d9a1",
+    "title": "Building trustworthy AI by fencing it in, not predicting it",
+    "url": "https://technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it",
+    "sources": [
+      "MIT Technology Review"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T16:04:28.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 5,
+    "whyItMatters": "Autonomous agent guardrail failures highlight why strict API permission boundaries remain critical in production setups.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f054a54f8228cfac",
+    "title": "How Revolut raises ambition without lowering the bar",
+    "url": "https://openai.com/business/customer-stories/revolut",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-16T09:30:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "Codex integration reduced coding time significantly here, offering a benchmark for your own productivity workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e9a68a300e49f431",
+    "title": "boringmarketer/boring-marketing-skills: 32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
+    "url": "https://github.com/boringmarketer/boring-marketing-skills",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-11-16T15:09:46.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "A",
+    "importance": 5,
+    "relevance": 6,
+    "whyItMatters": "Prepackaged marketing workflows give your autonomous agents structured domain tasks out of the box.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "cfcc7acb02e9ca79",
+    "title": "More ways to move care forward with ChatGPT for Healthcare",
+    "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-16T06:00:00.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 6,
+    "whyItMatters": "Computer-use agents and medical plugins provide design patterns for building complex workflow automations.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "b0ded74e06b06613",
+    "title": "Advancing computer-use agents for healthcare teams",
+    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-16T06:00:00.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 6,
+    "whyItMatters": "Specialized agent capabilities reveal architectural approaches for integrating tools into clinical software.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "ebd9eb94963902d2",
+    "title": "Our first phase of embedded assessments",
+    "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+    "sources": [
+      "OpenAI",
+      "Hacker News"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-16T08:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 4,
+    "whyItMatters": "Independent safety evaluations establish new compliance standards you may eventually need to adopt for agents.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "11cf973c0d595b96",
+    "title": "Building AI that can work across the enterprise",
+    "url": "https://technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise",
+    "sources": [
+      "MIT Technology Review"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T13:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 5,
+    "whyItMatters": "Design enterprise agent architectures with proper middleware for orchestrating complex multi-step backend workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f26f2a4dfd6b9b95",
+    "title": "Broadening access to AI for scientists",
+    "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-16T17:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Academic grants widen model availability for researchers without changing your infrastructure code.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "91e58e2ea930c2fa",
+    "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
+    "url": "https://openai.com/index/lvmh-media-division-partnership",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-16T09:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Media partnerships expand ChatGPT distribution but change little for your backend infrastructure work.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "b1c71d07875ac772",
+    "title": "Strengthening the fight against online child sexual abuse with new tools and support",
+    "url": "https://openai.com/index/strengthening-online-child-safety",
+    "sources": [
+      "OpenAI",
+      "Hacker News"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-16T17:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 1,
+    "whyItMatters": "Safety tooling updates address content moderation rather than your technical architecture.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f891bd93f3d21469",
+    "title": "Science at the Frontier: How scientists use ChatGPT",
+    "url": "https://openai.com/index/science-at-the-frontier",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-16T12:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 2,
+    "whyItMatters": "Researcher productivity surveys highlight general workflow adoption rather than engineering tooling.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "0bc322583e6f0775",
+    "title": "New Ask Maps features to help with holiday travel and prep",
+    "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026",
+    "sources": [
+      "Google AI Blog"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-16T14:00:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 1,
+    "whyItMatters": "Consumer map updates provide no utility for backend service development.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "43916558be0e93ec",
+    "title": "Winudf – DVD / BluRay driver for DOS, Windows 1.x – 3x / 95 / 98 / ME",
+    "url": "https://github.com/ages2001/WINUDF",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T08:00:13.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 2,
+    "relevance": 1,
+    "whyItMatters": "A legacy DOS and Windows driver has no utility for modern backend or AI engineering stacks.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "8148552b8a3c54fd",
+    "title": "Squircles",
+    "url": "https://linebender.org/wiki/curves/squircle",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T07:55:10.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 1,
+    "relevance": 1,
+    "whyItMatters": "Geometric math for rounded rectangle rendering applies to frontend UI design rather than backend logic.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
   }
 ]
