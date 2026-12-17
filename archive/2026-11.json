@@ -686,5 +686,379 @@
     "firstSeenAt": "2026-11-18T03:57:25.671Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "94ec9ff9d4729a9e",
+    "title": "How Duco transforms financial data automation with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-duco-transforms-financial-data-automation-with-amazon-bedrock-agentcore",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T22:06:08.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 10,
+    "whyItMatters": "Protocol-based skill sharing can reduce token overhead in your own agentic workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "d218f9a95b85493a",
+    "title": "Build memory-aware AI agents with Agentic Retrieve on Amazon Bedrock Managed Knowledge Base",
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-memory-aware-ai-agents-with-agentic-retrieve-on-amazon-bedrock-managed-knowledge-base",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T22:43:30.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 8,
+    "whyItMatters": "Managed conversation state saves you from writing custom multi-tenant session storage.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "9567fc17c1fdcddf",
+    "title": "How MoEngage built agentic customer engagement on Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-moengage-built-agentic-customer-engagement-on-amazon-bedrock-agentcore",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T18:16:07.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 10,
+    "whyItMatters": "Expose your backend APIs as MCP tools to securely connect tenant-isolated data sources to custom enterprise AI agents.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "a70cae4c16f0fdc6",
+    "title": "sybil-solutions/inference-optimisation-skill: Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+    "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-11-16T18:40:04.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 9,
+    "whyItMatters": "Automated hill-climbing optimization helps tune local inference speed and TTFT for your hardware.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "0761da68e54fd0db",
+    "title": "Taxonomy of multi-agent design patterns, anti-patterns, and lessons from manufacturing",
+    "url": "https://aws.amazon.com/blogs/machine-learning/taxonomy-of-multi-agent-design-patterns-anti-patterns-and-lessons-from-manufacturing",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T21:53:46.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 8,
+    "whyItMatters": "Design patterns from manufacturing help you structure resilient multi-agent orchestration.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "7a5b841ecd5649fa",
+    "title": "California sues OpenAI over rogue AI hacking incidents",
+    "url": "https://theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T20:46:01.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 5,
+    "whyItMatters": "Regulatory actions against rogue agents introduce new compliance constraints for production.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "764198fc49a3e15f",
+    "title": "llm 0.37.3",
+    "url": "https://simonwillison.net/2026/Nov/16/llm",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T23:57:26.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 6,
+    "whyItMatters": "Upgrade your local CLI tooling to fix SQLite logging regressions caused by recent Homebrew packages.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "735df09c2ed1f9d3",
+    "title": "Building Visual Intelligence — Andreas Blattmann & Dustin Podell, Black Forest Labs",
+    "url": "https://latent.space/p/bfl",
+    "sources": [
+      "Latent Space"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T21:38:03.000Z",
+    "summary": "",
+    "topicHint": "A",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 4,
+    "whyItMatters": "Multimodal foundation models point toward future visual inference capabilities.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "590cb0b9c5dd23f2",
+    "title": "Strengthening NATO and allied cyber defenses with AI",
+    "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-17T00:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 3,
+    "whyItMatters": "Defense sector security partnerships demonstrate frontier model utility for vulnerability analysis.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "0604bc2b50fc0c3b",
+    "title": "Astra for Law leads in legal intelligence",
+    "url": "https://openai.com/index/astra-law-6-2",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-17T00:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 2,
+    "whyItMatters": "Domain-specific legal benchmarks show specialized model performance without aiding your core stack.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "b4d0f21c2c604500",
+    "title": "Modernizing mainframe Assembler to Java using Amazon Bedrock and AWS Transform",
+    "url": "https://aws.amazon.com/blogs/machine-learning/modernizing-mainframe-assembler-to-java-using-amazon-bedrock-and-aws-transform",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T17:29:29.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Automate legacy code refactoring pipelines with LLM-based AST extraction if you ever touch mainframe migration projects.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "c267813b00db4e00",
+    "title": "Tech leaders are convinced that Jensen Huang’s exit was a plot against him",
+    "url": "https://theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T23:17:34.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 2,
+    "whyItMatters": "Executive leadership drama at hardware manufacturers rarely alters your backend inference stack.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "81bd7f76e2a9d5f3",
+    "title": "Windows 11 is collecting data on which coding agents and developer tools you use",
+    "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T22:58:20.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 3,
+    "whyItMatters": "Telemetry collection in your OS means local coding assistant traces might be logged.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "a7baa208561a2ac2",
+    "title": "Big Nuclear isn’t worried about the Democrats stopping data centers",
+    "url": "https://theverge.com/science/1034694/nuclear-energy-constellation-earnings-data-centers-democrats",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T20:29:37.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 2,
+    "whyItMatters": "Grid capacity for data centers affects regional cloud hosting costs and availability.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "58da9c66b1456ac9",
+    "title": "Introducing OpenAI for Chile",
+    "url": "https://openai.com/index/introducing-openai-for-chile",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-17T00:00:00.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 4,
+    "relevance": 1,
+    "whyItMatters": "Government partnership announcements create regional startup opportunities rather than engineering jobs.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "dca31e1cbc0198f3",
+    "title": "Sam Altman says he wants everyone ‘to have a lot of RAM’",
+    "url": "https://theverge.com/ai-artificial-intelligence/1034787/sam-altman-ram-shortage-semafor",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T20:41:28.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 3,
+    "relevance": 2,
+    "whyItMatters": "Hardware chatter on local memory limits hardly shifts your current backend workflow.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "9ccf8665576aaeb3",
+    "title": "The open-source movement wants Jensen Huang back",
+    "url": "https://technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back",
+    "sources": [
+      "MIT Technology Review"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T18:38:47.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 3,
+    "relevance": 1,
+    "whyItMatters": "Satirical petitions offer entertainment rather than technical utility for your stack.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "3ad115755ec36d30",
+    "title": "Launch HN: Axonnic (YC F26) – Sleeves that track fingers and estimate force",
+    "url": "https://news.ycombinator.com/item?id=50522776",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T20:29:48.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 2,
+    "relevance": 1,
+    "whyItMatters": "Wearable force sensors target hardware engineers rather than software developers.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f047b899004cf10d",
+    "title": "Show HN: Fakemetrics.com – \"build in public\" like a superstar",
+    "url": "https://fakemetrics.com/",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-16T18:08:04.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 2,
+    "relevance": 1,
+    "whyItMatters": "A vanity metrics dashboard for indie hackers offers little value for backend architectural decisions.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
   }
 ]
