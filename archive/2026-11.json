@@ -1890,5 +1890,500 @@
     "firstSeenAt": "2026-11-18T03:57:25.671Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "af1852b4c46dc30e",
+    "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+    "url": "https://huggingface.co/blog/moe-expert-streaming",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-18T00:00:00.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 8,
+    "relevance": 9,
+    "whyItMatters": "Deploy massive Mixture-of-Experts models locally using quantization techniques that fit standard server RAM.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "c60558e98558e0e7",
+    "title": "External sandboxes for coding agents",
+    "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T22:52:29.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 8,
+    "relevance": 9,
+    "whyItMatters": "Isolate local coding agent execution in secure environments to prevent prompt injection damage.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "1796857b9a1b2f79",
+    "title": "Govern and discover records with common metadata in AWS Agent Registry",
+    "url": "https://aws.amazon.com/blogs/machine-learning/govern-and-discover-records-with-common-metadata-in-aws-agent-registry",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T20:31:04.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 10,
+    "whyItMatters": "Enforce strict schema validation across your MCP servers and registered agents using custom metadata fields.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "3a6ddd65cb94a929",
+    "title": "Secure OAuth patterns for Snowflake Cortex AI through Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/secure-oauth-patterns-for-snowflake-cortex-ai-through-amazon-bedrock-agentcore",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T20:25:23.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 10,
+    "whyItMatters": "Implement secure OAuth token exchange patterns when your Bedrock agents connect to external databases via MCP.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "6e090bb95c89cabb",
+    "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
+    "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T21:16:12.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 9,
+    "whyItMatters": "Expect your pull request queue to swell as agent-generated code shifts validation bottlenecks onto you.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "2c0a64e08e41f662",
+    "title": "Reducing token costs and latency in Amazon Bedrock AgentCore JSON workloads",
+    "url": "https://aws.amazon.com/blogs/machine-learning/reducing-token-costs-and-latency-in-amazon-bedrock-agentcore-json-workloads",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T22:44:51.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 8,
+    "whyItMatters": "Cut Bedrock agent token overhead by offloading large JSON payloads and paging results.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "206b86c970ea91d6",
+    "title": "Managed NVIDIA Dynamo on Amazon SageMaker HyperPod Inference",
+    "url": "https://aws.amazon.com/blogs/machine-learning/managed-nvidia-dynamo-on-amazon-sagemaker-hyperpod-inference",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T23:33:26.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 7,
+    "whyItMatters": "Deploy distributed inference clusters on SageMaker without writing custom node orchestration code.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "8e21326b778b59c3",
+    "title": "Amazon SageMaker AI real-time endpoints now support KV cache aware routing",
+    "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-real-time-endpoints-now-support-kv-cache-aware-routing",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T21:11:51.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 8,
+    "whyItMatters": "Reduce latency and token costs on SageMaker by routing prompts to instances holding matching KV caches.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "6dbfd2c16f1d581a",
+    "title": "Cut generative AI costs: Code for rules, models for judgment",
+    "url": "https://aws.amazon.com/blogs/machine-learning/cut-generative-ai-costs-code-for-rules-models-for-judgment",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T21:14:55.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 8,
+    "whyItMatters": "Save inference budget by routing predictable workflow paths through native code instead of LLM calls.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "8f07365d378cd3fa",
+    "title": "Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit",
+    "url": "https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T23:04:35.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 6,
+    "whyItMatters": "Hugging Face integration plans remain stable despite leadership turnover at hardware vendors.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "c7d3ecb006439a13",
+    "title": "Advancing chip design with OpenAI models",
+    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+    "sources": [
+      "OpenAI",
+      "Hacker News"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-18T00:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 3,
+    "whyItMatters": "Observe how frontier models automate hardware layout optimization for specialized silicon.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "b397f013e77fa481",
+    "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
+    "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T22:29:05.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 5,
+    "whyItMatters": "Cloud giant equity stakes in Anthropic hint at future enterprise model hosting integrations.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "8239fbdc6243950a",
+    "title": "Nvidia is abandoning China after Jensen Huang’s ouster",
+    "url": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T23:37:48.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 3,
+    "whyItMatters": "Chip availability shifts in Asian markets could alter your hardware procurement strategies.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "6cab9c8cd38347e3",
+    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-18T00:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Media partnership expands news access inside ChatGPT without changing your backend or AI workflow.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T11:37:30.083Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "679cee5ea1466f1f",
+    "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+    "url": "https://huggingface.co/blog/rumble-2-flash",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-18T00:00:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "A lightweight multilingual speech model for audio pipelines, though likely outside your usual text-centric stack.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "9f7286d0bf416b1a",
+    "title": "Nvidia promises that revenue will keep soaring — for now",
+    "url": "https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T00:16:50.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 2,
+    "whyItMatters": "Hardware revenue projections signal stability for cloud GPU availability and pricing.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "2b699e1f4bac1f07",
+    "title": "Human.md",
+    "url": "https://human-md.ai/",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T20:47:36.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 4,
+    "whyItMatters": "Explore emerging documentation patterns tailored for LLM readability in your repository setup.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "28fff23dec51a9bb",
+    "title": "SEC reportedly investigating Nvidia amid Huang exit",
+    "url": "https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T21:48:07.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 2,
+    "whyItMatters": "Executive shakeups at major hardware suppliers rarely shift daily backend development patterns.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "5b6a4fa0520d8905",
+    "title": "Nvidia’s Q3 earnings hit the mark, without mentioning the whole Jensen Huang thing",
+    "url": "https://theverge.com/tech/1036032/nvidia-q3-2027-jensen-huang",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T21:40:59.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 2,
+    "whyItMatters": "Financial earnings updates offer little practical code or architecture guidance.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e683d40fba103b5f",
+    "title": "The Silent Consensus",
+    "url": "https://openai.com/index/the-silent-consensus",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-18T00:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Read macro policy perspectives on AI governance without affecting your daily codebase.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "698ced14e342737d",
+    "title": "Satya Nadella says he’s AGI-pilled now",
+    "url": "https://theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T23:41:18.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Macroeconomic outlook shifts from executive commentary rarely alter daily architectural choices.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "b4420b34b7621c1f",
+    "title": "Not even Sam Altman is safe from AI deepfakes on Instagram",
+    "url": "https://theverge.com/news/1035957/meta-alexandr-wang-sam-altman-instagram-ai-deepfake",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T21:00:55.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Social media deepfake proliferation highlights ongoing risks in public-facing media generation APIs.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "01ad01e5cd4126d0",
+    "title": "Nvidia says it doesn’t plan to reappoint Jensen Huang as CEO",
+    "url": "https://techcrunch.com/2026/11/17/nvidia-says-it-doesnt-plan-to-reappoint-jensen-huang-as-ceo",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T22:42:27.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 1,
+    "whyItMatters": "Executive leadership changes at hardware suppliers have minimal bearing on backend engineering.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f378d4ace0f37459",
+    "title": "Google joins the tech outage trend by announcing it’s not having one",
+    "url": "https://techcrunch.com/2026/11/17/google-joins-the-tech-outage-trend-by-announcing-its-not-having-one",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T21:34:50.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 2,
+    "relevance": 1,
+    "whyItMatters": "Routine status reports on major web services bring no technical insights for your backend systems.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "6f099656459b9bfa",
+    "title": "jQuery 4.1.0",
+    "url": "https://github.com/jquery/jquery/releases/tag/4.1.0",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-17T19:50:40.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 2,
+    "relevance": 1,
+    "whyItMatters": "Legacy DOM manipulation library release with zero utility for your backend and AI architecture.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T03:57:25.671Z",
+    "labels": [],
+    "rank": 0
   }
 ]
