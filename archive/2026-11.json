@@ -3010,5 +3010,476 @@
     "firstSeenAt": "2026-11-19T20:32:39.596Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "a8eb0ed9ef435798",
+    "title": "Design responsible AI controls for Amazon Aurora PostgreSQL",
+    "url": "https://aws.amazon.com/blogs/machine-learning/design-responsible-ai-controls-for-amazon-aurora-postgresql",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T21:38:22.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 10,
+    "whyItMatters": "Traceability patterns for pgvector let you store guardrail audit logs directly inside your PostgreSQL database alongside embeddings.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "b898a1b2127c5756",
+    "title": "Introducing Gemini 4 Neon",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
+    "sources": [
+      "Google DeepMind",
+      "Hacker News"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-18T21:34:07.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 9,
+    "relevance": 7,
+    "whyItMatters": "A new flagship model release from Google DeepMind changes baseline benchmarks for your inference pipeline.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "037978009f803b44",
+    "title": "Connect Amazon Bedrock AgentCore Gateway to private APIs in a hub-and-spoke network with centralized inspection",
+    "url": "https://aws.amazon.com/blogs/machine-learning/connect-amazon-bedrock-agentcore-gateway-to-private-apis-in-a-hub-and-spoke-network-with-centralized-inspection",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T19:05:45.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 10,
+    "whyItMatters": "Connect private APIs and MCP servers securely within enterprise topologies to harden your agent deployments.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "44013fe75393f221",
+    "title": "How Airbnb uses cost per task to operate coding agents on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-airbnb-uses-cost-per-task-to-operate-coding-agents-on-amazon-bedrock",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T21:48:19.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 8,
+    "whyItMatters": "Cost-per-task metrics from Airbnb provide a blueprint for managing production expenses in your coding agent loops.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "59cfeb6a6aabd8c2",
+    "title": "Private certificate authority support in Amazon Bedrock AgentCore Identity",
+    "url": "https://aws.amazon.com/blogs/machine-learning/private-certificate-authority-support-in-amazon-bedrock-agentcore-identity",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T20:53:41.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 8,
+    "whyItMatters": "Self-hosted identity providers for agents simplify enterprise deployments requiring private certificate authority support.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "75623b38e68bd27d",
+    "title": "Why your fine-tuning job takes longer than the FLOPs say",
+    "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-18T18:53:43.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 8,
+    "whyItMatters": "Diagnose data-loading bottlenecks to speed up your custom LLM fine-tuning pipelines.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f689168723dc030d",
+    "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+    "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-18T19:54:56.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 6,
+    "whyItMatters": "New post-training optimizations might help you fine-tune open-source models with fewer hardware resources.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "7bedfda97b7a4cef",
+    "title": "DaisyRose-27B",
+    "url": "https://radixark.com/blog/daisyrose-27b",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T19:39:16.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 6,
+    "whyItMatters": "New open-source weights offer local evaluation options for specialized reasoning tasks outside commercial APIs.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "3107113245e39d0c",
+    "title": "How Social Department built culture-aware video discovery",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-social-department-built-culture-aware-video-discovery",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T19:27:56.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "Multimodal video search patterns provide architectural ideas for your own embedding and retrieval pipelines.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "881783ef802b37af",
+    "title": "How Stretto built an AI voice agent with Amazon Nova 2 Sonic",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-stretto-built-an-ai-voice-agent-with-amazon-nova-2-sonic",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T18:58:42.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "Voice agent architectures demonstrate real-time audio integration patterns applicable to your AI services.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "bc92b7a6195e0b2b",
+    "title": "The Magic of Partial Evaluation",
+    "url": "https://jimmyhmiller.com/magic-of-partial-evaluation",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T18:29:03.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "Optimizing execution paths through partial evaluation helps reduce compute overhead in heavy data processing pipelines.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "50e3ea47cbae988d",
+    "title": "Genie 4 is now available",
+    "url": "https://deepmind.google/blog/genie-4-is-now-available",
+    "sources": [
+      "Google DeepMind"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-18T18:13:42.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 4,
+    "whyItMatters": "Examine the architectural upgrades in this interactive environment release for agent simulation ideas.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "2ab4deb8d86920bc",
+    "title": "How Salesforce is advancing global-scale model serving with cross-Region inference routing in Amazon SageMaker AI",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-salesforce-is-advancing-global-scale-model-serving-with-cross-region-inference-routing-in-amazon-sagemaker-ai",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T20:13:18.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 5,
+    "whyItMatters": "Cross-region inference routing patterns help scale your high-throughput Python and FastAPI backend endpoints.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "66831b4cb9812f3b",
+    "title": "From reporting to reasoning: Getting enterprise data ready for AI agents",
+    "url": "https://aws.amazon.com/blogs/machine-learning/from-reporting-to-reasoning-getting-enterprise-data-ready-for-ai-agents",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T18:54:08.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 5,
+    "relevance": 7,
+    "whyItMatters": "Enterprise data prep strategies help you structure pgvector pipelines for better agent context retrieval.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "2f277485244a55e7",
+    "title": "Snapchat now lets developers build AR Lenses with AI assistants like Claude Code and Cursor",
+    "url": "https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T19:56:39.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Cursor and Claude Code integration expands AR development workflows, offering a glimpse into multi-tool generation.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "22c3131e87fdf83a",
+    "title": "Palmer Luckey warns AI-powered cyberattacks are outpacing defenses: ‘It’s time to start running’",
+    "url": "https://techcrunch.com/2026/11/18/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T21:34:13.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Security teams face rising threats from automated agents, pushing backend developers to harden API endpoints and database access.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "2f383f35a9e21175",
+    "title": "What’s next for Nvidia? Whatever doesn’t rock the mind-bogglingly profitable boat",
+    "url": "https://theverge.com/tech/1035924/nvidia-visualized-revenue-profit-earnings-after-huang",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T19:30:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 2,
+    "whyItMatters": "Financial overviews of hardware monopolies give broad market context but offer no code to write.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "09b6248761ae0d2e",
+    "title": "Tech lawsuits defined 2026 — and lawmakers want more",
+    "url": "https://theverge.com/policy/1036935/congress-forced-arbitration-deepfakes-defiance-act",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T19:07:29.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Legislative updates outline potential liability rules for AI deployment without altering local codebases.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "61a25aea71886a4b",
+    "title": "Google’s AI feature in Search gets its own incognito mode",
+    "url": "https://techcrunch.com/2026/11/18/googles-ai-feature-in-search-gets-its-own-incognito-mode",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T18:04:05.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Temporary thread isolation in consumer search tools rarely translates to backend API design patterns.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e48dfd6c57c460dd",
+    "title": "What is Nvidia without AI’s sugar daddy in charge?",
+    "url": "https://theverge.com/ai-artificial-intelligence/1036776/nvidia-earnings-kress-jensen-huang-petition",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T18:34:15.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 3,
+    "relevance": 2,
+    "whyItMatters": "Industry commentary on leadership shifts offers little technical value for your daily architecture.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "246fea28a78903d1",
+    "title": "Palmer Luckey thinks China is ‘thrilled to have Jensen out,’ so he wants the ousted Nvidia CEO reinstated",
+    "url": "https://techcrunch.com/2026/11/18/palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted-nvidia-ceo-reinstated",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T21:31:21.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 3,
+    "relevance": 1,
+    "whyItMatters": "Industry commentary on semiconductor leadership highlights geopolitical risks for hardware supply chains.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "727d955cd223ff9b",
+    "title": "Trump’s latest land grab is an AI hub in the Philippines",
+    "url": "https://theverge.com/policy/1036749/trump-ai-chip-data-center-us-philippines-pax-silica",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T19:40:36.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 3,
+    "relevance": 1,
+    "whyItMatters": "Geopolitical and entertainment news devoid of technical substance or career opportunities.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f8ba41dfccb190fe",
+    "title": "Disney’s new Star Wars animatronics interact with guests using AI",
+    "url": "https://theverge.com/tech/1036729/disney-star-wars-anzellans-animatronic-amazon-aws-cloud-ai",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T17:50:57.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 3,
+    "relevance": 1,
+    "whyItMatters": "Theme park animatronics integration provides zero utility for your backend infrastructure work.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "de9db64f82da9b0f",
+    "title": "Sam Altman says his life is so weird that he’s unphased by Andrew Garfield portraying him in upcoming movie",
+    "url": "https://techcrunch.com/2026/11/18/sam-altman-says-his-life-is-so-weird-that-hes-unphased-by-andrew-garfield-portraying-him-in-upcoming-movie",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T20:07:01.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 2,
+    "relevance": 1,
+    "whyItMatters": "Celebrity gossip with no relevance to your backend architecture or AI engineering work.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-18T20:28:23.991Z",
+    "labels": [],
+    "rank": 0
   }
 ]
