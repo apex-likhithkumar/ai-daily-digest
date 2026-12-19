@@ -4091,5 +4091,364 @@
     "firstSeenAt": "2026-11-20T11:33:42.713Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "97d62433e020c780",
+    "title": "bookwjitchieni1986/blender-ai-mcp-addon: AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+    "url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-11-19T14:43:10.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 10,
+    "whyItMatters": "Connect Blender to your agent workflows via this MCP server for spatial Python script automation.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "448d198a6d06442b",
+    "title": "Using NVIDIA Run:ai GPU Fractioning on Amazon EKS",
+    "url": "https://aws.amazon.com/blogs/machine-learning/using-nvidia-runai-gpu-fractioning-on-amazon-eks",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T16:13:51.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 6,
+    "whyItMatters": "Split GPU memory across Kubernetes pods to run multiple lightweight inference workloads without wasting hardware.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "3e5d1a7c85bc41a5",
+    "title": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development",
+    "url": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T16:19:41.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 4,
+    "whyItMatters": "Anthropic's public stance on pacing signals potential shifts in model release cadence and enterprise safety guardrails.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "c554d88a231d4448",
+    "title": "With the biggest IPO of all time, Anthropic’s ‘good guy’ reputation is on the line",
+    "url": "https://theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T14:25:37.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 9,
+    "relevance": 3,
+    "whyItMatters": "A massive public market debut sets valuation precedents that will ripple across all foundational model labs.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "5316221275a0e231",
+    "title": "Show HN: Fast deterministic natural language search for OpenStreetMap data",
+    "url": "https://hippomaps.ch/?q=cafes+by+the+Limmat+100+m+from+the+lake+in+zurich",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T15:16:02.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "Spatial search utilities can be integrated into your Python or Node.js backends for faster geographic querying.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T20:12:33.961Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e8e0a324c29d2163",
+    "title": "OpenAI still has a WebRTC Problem",
+    "url": "https://moq.dev/blog/webrtc-is-still-the-problem",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T14:20:08.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "Persistent WebRTC connection failures in OpenAI APIs require fallback strategies for real-time audio applications.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "880dd6c194cf107d",
+    "title": "ChatGPT can transcribe as you speak now with Live Dictation",
+    "url": "https://theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T15:16:45.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 5,
+    "whyItMatters": "Real-time audio transcription streaming removes latency bottlenecks for voice-driven agent interfaces.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "97ccf1ecd5ed5546",
+    "title": "Superhuman pushes its Go assistant everywhere",
+    "url": "https://techcrunch.com/2026/11/19/superhuman-pushes-its-go-assistant-everywhere",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T14:00:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 7,
+    "relevance": 5,
+    "whyItMatters": "A productivity assistant embedding contextual agents into everyday communication workflows to study.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "824e87dcfa8e13e0",
+    "title": "Anthropic’s IPO puts AI’s circular financing boom to the test",
+    "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T14:54:39.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 3,
+    "whyItMatters": "Market shifts from public offerings might alter infrastructure pricing and cloud compute availability for inference.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "e71232150b493ed5",
+    "title": "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price",
+    "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T16:59:23.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 8,
+    "relevance": 2,
+    "whyItMatters": "Monitor public market pricing metrics for foundational model providers to gauge industry financial sustainability.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "1a26151f67491fea",
+    "title": "Anthropic starts trading on Wall Street",
+    "url": "https://theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T16:52:01.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 8,
+    "relevance": 2,
+    "whyItMatters": "Analyze public listing outcomes for major LLM competitors to understand shifting capital dynamics in AI markets.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "00ca2badf798b003",
+    "title": "Launch HN: Onlook (YC W25) – An open-source developer tool for designers",
+    "url": "https://github.com/onlook-dev/onlook",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T16:34:04.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 5,
+    "whyItMatters": "An open-source visual editor for web developers; check its repository structure to see how it bridges design and code.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "7cd396eaf07ad715",
+    "title": "I let Apple’s always-listening AI summarize my life for two weeks",
+    "url": "https://theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T13:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Consumer summaries of daily audio may inspire new agent interfaces for your own backend prototypes.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "766a6d9c43d6f6da",
+    "title": "Show HN: Foolscap – a writing app that reads your book and never writes for you",
+    "url": "https://foolscap.works/",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T13:21:20.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 2,
+    "whyItMatters": "A local-first writing tool using retrieval techniques without generating synthetic prose.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e7d660e84688e0d1",
+    "title": "Making 8-page foldable zines from a single A4 sheet in the browser",
+    "url": "https://krthr.co/paper-folds-and-whats-new-in-fanzines-app",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T13:18:11.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 2,
+    "whyItMatters": "Browser-based SVG manipulation logic provides patterns for client-side document generation.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "347bf623eecffa75",
+    "title": "Canva adds an AI ‘off’ button",
+    "url": "https://theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T12:30:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Design platforms adding disable toggles for generative features highlights changing enterprise compliance needs.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "2adef6bfeca022c8",
+    "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson",
+    "sources": [
+      "Google AI Blog"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-19T17:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 3,
+    "relevance": 2,
+    "whyItMatters": "General discussion on historical creativity offers little practical value for backend engineering workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "88ae40f036329419",
+    "title": "Former Alibaba exec’s Everful raises $48.5M to connect retailers with Chinese factories",
+    "url": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T17:00:00.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 3,
+    "relevance": 1,
+    "whyItMatters": "Observe broader venture capital deployments outside the core software engineering and AI infrastructure sectors.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [],
+    "rank": 0
   }
 ]
