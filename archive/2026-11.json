@@ -3481,5 +3481,498 @@
     "firstSeenAt": "2026-11-18T20:28:23.991Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "8b4b8bbecfaf4cae",
+    "title": "INK-Q/agy-fast: Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+    "url": "https://github.com/INK-Q/agy-fast",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-11-19T04:58:46.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 7,
+    "relevance": 10,
+    "whyItMatters": "Cutting token quotas and reducing turns can optimize your agent workflow costs and speed up IDE interactions.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T20:12:33.961Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "1980ba70462d640e",
+    "title": "Full Fine-Tuning (FFT) on SageMaker AI Serverless Model Customization",
+    "url": "https://aws.amazon.com/blogs/machine-learning/full-fine-tuning-fft-on-sagemaker-ai-serverless-model-customization",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T00:15:58.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 8,
+    "relevance": 9,
+    "whyItMatters": "Serverless full fine-tuning gives you a scalable alternative to LoRA for custom domain models.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "6f8f17530b912bd5",
+    "title": "Exa boosts embedding throughput by 50% to index billions of documents on AWS AI chips",
+    "url": "https://aws.amazon.com/blogs/machine-learning/exa-boosts-embedding-throughput-by-50-to-index-billions-of-documents-on-aws-ai-chips",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T23:58:22.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 8,
+    "relevance": 9,
+    "whyItMatters": "Hardware-level embedding optimization techniques help you scale vector search throughput on billion-item datasets.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "9491587c1875ac6b",
+    "title": "Gemini 4 Neon looks like an Opus 5.5 competitor",
+    "url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T00:29:45.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 9,
+    "relevance": 7,
+    "whyItMatters": "Competitive frontier models reshape latency and reasoning trade-offs for production LLM architectures.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "c3c7756f62d48d7a",
+    "title": "llm-gemini 0.38",
+    "url": "https://simonwillison.net/2026/Nov/18/llm-gemini",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T23:59:20.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 8,
+    "whyItMatters": "Update your CLI tooling plugin to integrate Gemini 4 Neon into your local development workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T11:35:41.148Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "25c96fa5a216b598",
+    "title": "Anthropic prices initial public offering",
+    "url": "https://anthropic.com/news/anthropic-prices-initial-public-offering",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T23:30:09.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 5,
+    "whyItMatters": "Public market valuations for major AI labs shift funding and compute availability across the ecosystem.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "48cd8de2ceff03b3",
+    "title": "Fable: Written, painted and directed by Claude Fable 5.2",
+    "url": "https://claudia.gallery/fable",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T00:18:18.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 7,
+    "relevance": 6,
+    "whyItMatters": "Autonomous creative pipelines show how advanced Claude orchestration handles complex multi-step artifact generation.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T11:35:41.148Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "4b08ec50268e04a4",
+    "title": "Deploying Daybreak Red",
+    "url": "https://openai.com/business/learn/deploying-daybreak-red",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-19T00:00:00.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 6,
+    "whyItMatters": "Examines secure system design patterns that you can adapt for your production backend infrastructure.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T02:18:10.117Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "c8a4b2ac137e196f",
+    "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
+    "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T00:42:56.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 7,
+    "relevance": 4,
+    "whyItMatters": "Macro workforce shifts at major tech firms signal changing demands for backend and AI engineering roles.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "eacbd26a911f6855",
+    "title": "Introducing workload recovery and expanded infrastructure checks on Amazon SageMaker HyperPod",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-workload-recovery-and-expanded-infrastructure-checks-on-amazon-sagemaker-hyperpod",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T23:03:29.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 5,
+    "whyItMatters": "New infrastructure checks for distributed training jobs help catch cluster stalls before wasting compute cycles.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "ef341bf9e56e70c7",
+    "title": "Black high school students sue after AI mistakes Doritos bag for gun",
+    "url": "https://lawyerscommittee.org/lawyers-committee-files-lawsuit-on-behalf-of-black-students-detained-and-searched-due-to-ai-alert-falsely-identifying-a-bag-of-chips-as-a-firearm",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T00:57:20.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 4,
+    "whyItMatters": "Vision model failures in production highlight the risks of deploying multimodal systems without human oversight.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T11:35:41.148Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "ba05f6db61a4ecf7",
+    "title": "LLM assisted reverse engineering",
+    "url": "https://slowchronicle.com/posts/llm-assisted-reverse-engineering",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T22:29:13.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 6,
+    "whyItMatters": "LLM-assisted binary analysis techniques can accelerate how you parse undocumented protocols or legacy SDKs.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "b7121aa7617648f3",
+    "title": "Anthropic reportedly prices IPO at $83 a share, above projected range",
+    "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T22:11:15.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 3,
+    "whyItMatters": "A massive Anthropic valuation milestone confirms sustained capital inflows into foundational LLM providers.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "cb99e2baa62e7866",
+    "title": "See PR scans in action",
+    "url": "https://openai.com/business/learn/pr-scans-demo",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-19T00:00:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 5,
+    "whyItMatters": "Demonstrates automated code review pipelines for your GitHub pull request workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T02:18:10.117Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e29ac258c013c12c",
+    "title": "Explore the Codex Security Plugin",
+    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-19T00:00:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 5,
+    "whyItMatters": "Integrates security analysis directly into your development environment to catch vulnerabilities early.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T02:18:10.117Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "a2fb00344062975f",
+    "title": "Get started with Daybreak Blue",
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-19T00:00:00.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 5,
+    "relevance": 5,
+    "whyItMatters": "Highlights infrastructure onboarding setups relevant to your cloud deployment practices.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T02:18:10.117Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "77ff48ef191d0b8f",
+    "title": "Multiple vulnerabilities in Regexp and String case conversion",
+    "url": "https://ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T23:52:50.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Standard string and regex security patches prevent unexpected edge-case crashes in parsing services.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "663fa60cff593cd5",
+    "title": "Introducing the Amazon SageMaker JumpStart Model Leaderboard",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-sagemaker-jumpstart-model-leaderboard",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T22:31:04.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Side-by-side model comparisons inside SageMaker Studio streamline your evaluation phase before deploying inference.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "2cf389d7c377c9cf",
+    "title": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is ‘unpatchable’",
+    "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T23:45:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Legacy infrastructure vulnerabilities remind you to harden the security boundaries of your deployed APIs.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "acb7f96633bb0398",
+    "title": "Satya Nadella predicts AI agents will reshuffle the economics of the web",
+    "url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T22:58:11.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 3,
+    "whyItMatters": "Anticipating web economics shifts helps you design APIs and agent endpoints that survive changing traffic models.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "14c609265d0e616e",
+    "title": "The nation’s largest school districts consider ditching Google Search",
+    "url": "https://theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T23:18:35.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "School districts dropping Google over forced AI features signals growing pushback against bundled LLMs.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "ea7360a8548b946f",
+    "title": "GTA6-like as a 942Kb UEFI bootable image",
+    "url": "https://github.com/eklavya-raj/gta6-uefi",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T22:26:48.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "An extreme engineering feat packs a playable game engine into a tiny bootable image.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T02:18:10.117Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "74ced337548159bc",
+    "title": "Elon Musk says ousting Jensen Huang is like ‘kicking Michael Jordan off your team’",
+    "url": "https://techcrunch.com/2026/11/18/elon-musk-says-ousting-jensen-huang-is-like-kicking-michael-jordan-off-your-team",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T23:25:17.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 3,
+    "relevance": 1,
+    "whyItMatters": "Billionaire commentary on Nvidia leadership changes offers no actionable value for your backend workflow.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "0e23395eb73494cf",
+    "title": "Microsoft CEO Satya Nadella remains confident in Nvidia after Huang’s exit",
+    "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-remains-confident-in-nvidia-after-huangs-exit",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T23:17:28.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 3,
+    "relevance": 1,
+    "whyItMatters": "Corporate executive reassurances about Nvidia's interim leadership hold zero practical use for writing code.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "54bca3b9a46d02f4",
+    "title": "Nvidia created a weird bit of intrigue by not filing a routine SEC report",
+    "url": "https://techcrunch.com/2026/11/18/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-18T21:57:40.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 3,
+    "relevance": 1,
+    "whyItMatters": "SEC filing delays for hardware giants carry zero relevance for building software or integrating vector databases.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T02:33:04.069Z",
+    "labels": [],
+    "rank": 0
   }
 ]
