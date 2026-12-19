@@ -4450,5 +4450,388 @@
     "firstSeenAt": "2026-11-19T20:32:39.596Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "4ba1303d2ee21d77",
+    "title": "PostgreSQL 19 Released",
+    "url": "https://simonwillison.net/2026/Nov/19/postgresql-19",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T20:43:57.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "A",
+    "importance": 8,
+    "relevance": 9,
+    "whyItMatters": "Postgres 19 brings crucial database fixes and vector search optimizations that your backend storage layer needs.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T02:18:10.117Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "b00f82b6db94c2e5",
+    "title": "Introducing Tool Retrieval in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
+    "sources": [
+      "Google AI Blog"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-19T18:00:00.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 8,
+    "relevance": 9,
+    "whyItMatters": "Scale your agent's toolsets past token limits by fetching relevant declarations dynamically from the Gemini API.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "7e9fc57c134e72d2",
+    "title": "Protect agent tool calls with Skyflow and Amazon Bedrock AgentCore Gateway",
+    "url": "https://aws.amazon.com/blogs/machine-learning/protect-agent-tool-calls-with-skyflow-and-amazon-bedrock-agentcore-gateway",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T18:14:36.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 9,
+    "whyItMatters": "De-identify sensitive payloads passing through your agent tool calls without modifying your core application code.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "ebd75882b3d9e79b",
+    "title": "Amazon Bedrock AgentCore harness adds Strands harness defaults, built-in tools, and lifecycle hooks",
+    "url": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T20:01:06.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 7,
+    "whyItMatters": "Adopt built-in lifecycle hooks and context management to secure your own agentic workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "be373132dcb8b869",
+    "title": "Claude solves two open problems in the physics of black holes",
+    "url": "https://anthropic.com/research/claude-black-hole-physics",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T17:30:44.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 9,
+    "relevance": 5,
+    "whyItMatters": "Examine how frontier reasoning models tackle domain-specific theoretical research without human intervention.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "2174d3373bbd175a",
+    "title": "Gemini on Mac can now use your computer",
+    "url": "https://theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T18:21:13.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 7,
+    "relevance": 6,
+    "whyItMatters": "Test local desktop automation features to see how agentic computer use might streamline your tooling.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "7e4679faa3409569",
+    "title": "Optimize AI economics on Amazon Bedrock with Accenture’s sequenced approach",
+    "url": "https://aws.amazon.com/blogs/machine-learning/optimize-ai-economics-on-amazon-bedrock-with-accentures-sequenced-approach",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T18:48:55.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "Composable token optimization levers help reduce high inference costs in production LLM pipelines.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "58ab887d6a72b8c8",
+    "title": "PolyAI Dialog-RSN-1 is now on Amazon SageMaker JumpStart",
+    "url": "https://aws.amazon.com/blogs/machine-learning/polyai-dialog-rsn-1-is-now-on-amazon-sagemaker-jumpstart",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T17:28:47.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 6,
+    "whyItMatters": "Deploy real-time conversational reasoning models directly via SageMaker endpoints for low-latency dialogue pipelines.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "0f531b5b0f649592",
+    "title": "Keep inference running through regional capacity shortfalls with cross-Region inference routing in Amazon SageMaker AI",
+    "url": "https://aws.amazon.com/blogs/machine-learning/keep-inference-running-through-regional-capacity-shortfalls-with-cross-region-inference-routing-in-amazon-sagemaker-ai",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T18:20:54.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "Maintain high availability for your inference endpoints by automatically routing overflow traffic across multiple AWS regions.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "6d6821f501bbce2e",
+    "title": "Google gives Gemini the ability to use your Mac for you",
+    "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T18:09:11.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 4,
+    "whyItMatters": "Observe how desktop-level agent workflows handle multi-step actions across local operating system files and apps.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "bab1a902faa13f54",
+    "title": "Anthropic hits $2T in Nasdaq debut",
+    "url": "https://reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T17:02:40.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 8,
+    "relevance": 2,
+    "whyItMatters": "Track major market valuations for AI labs as a signal for future venture funding and enterprise hiring trends.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "d9d2fba47fd34f0c",
+    "title": "Meta’s AI agent Muse is mixing up conversations and could be exposing private data, report says",
+    "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T17:38:40.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 3,
+    "whyItMatters": "Review recent failure modes in autonomous agents to prevent data leakage and cross-context pollution in your own systems.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "5590d4d47ed2184b",
+    "title": "Amazon Polly launches voice cloning: A unique voice for your brand",
+    "url": "https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T19:53:32.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Custom voice cloning expands media capabilities, though irrelevant to core backend and RAG systems.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "7716f12c064d30ce",
+    "title": "Google is putting AI chats right on the homepage",
+    "url": "https://theverge.com/tech/1038059/google-search-homepage-ai-chats",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T20:05:06.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 2,
+    "whyItMatters": "Google embeds continuous chat interfaces directly into its main search entry point.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T02:18:10.117Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "8a78f7986a8287e0",
+    "title": "Meta’s Muse Charm might cost $300",
+    "url": "https://theverge.com/tech/1038087/meta-muse-charm-ai-price",
+    "sources": [
+      "The Verge",
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T20:22:17.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "A pricey consumer wearable shows where Meta is pushing its proprietary agent hardware.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T02:18:10.117Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e22812a5ccc93667",
+    "title": "Anthropic’s IPO could deliver $156 billion to charity",
+    "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T19:10:45.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 2,
+    "whyItMatters": "Financial mechanics behind frontier lab charity allocations do not alter your daily development stack.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e04b4e930bcdca98",
+    "title": "From learning to leaderboard: How Cisco upskilled 1,200 engineers in agentic AI with AWS AI League",
+    "url": "https://aws.amazon.com/blogs/machine-learning/from-learning-to-leaderboard-how-cisco-upskilled-1200-engineers-in-agentic-ai-with-aws-ai-league",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T18:26:22.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 4,
+    "relevance": 3,
+    "whyItMatters": "Internal enterprise upskilling case studies provide context on team scaling without technical takeaways.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "561f788dfcc05058",
+    "title": "No Bailout for the AI Bubble, Anthropic IPO Protesters Say",
+    "url": "https://techpolicy.press/no-bailout-for-the-ai-bubble-anthropic-ipo-protesters-say",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T18:42:13.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Public demonstrations regarding industry funding changes will likely have minimal effect on your day-to-day coding tasks.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T20:12:33.961Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "2fc737ddb9957593",
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "url": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T20:18:49.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 1,
+    "whyItMatters": "Executive drama creates headline noise but changes nothing about your local vector database or API code.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-19T20:32:39.596Z",
+    "labels": [],
+    "rank": 0
   }
 ]
