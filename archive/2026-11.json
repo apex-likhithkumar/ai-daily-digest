@@ -5049,5 +5049,224 @@
     "firstSeenAt": "2026-11-20T02:18:10.117Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "d15c45643214b444",
+    "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+    "url": "https://openai.com/business/customer-stories/hebbia",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-20T00:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 7,
+    "whyItMatters": "Prerelease model evaluations reveal better source coverage and citation relevance for financial workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-21T02:12:00.189Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "c7569a295cb76304",
+    "title": "Use Kimi Code CLI with models on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/use-kimi-code-cli-with-models-on-amazon-bedrock",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-20T00:33:30.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 7,
+    "relevance": 8,
+    "whyItMatters": "Connects your AWS credentials directly to a coding agent CLI for streamlined local development.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T02:18:10.117Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "d47187ac7d511370",
+    "title": "Amazon SageMaker Inference: 2026 launches in review, part 2",
+    "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-20T00:34:07.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 8,
+    "whyItMatters": "Offers GPU optimization techniques for your large-scale LLM inference deployments.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T02:18:10.117Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "211fbe8009a45ecd",
+    "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+    "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-20T00:00:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "You can drop these adapters into your evaluation harness to lower inference costs across custom model endpoints.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T20:12:33.961Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "2ed09bbf2a0c5d3c",
+    "title": "Apple may be developing its own AI agent that runs your Mac",
+    "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-20T00:56:01.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 5,
+    "whyItMatters": "Signals a platform shift toward OS-level AI automation that will influence your future agent architectures.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T02:18:10.117Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "4aacf31011a35eda",
+    "title": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
+    "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-20T00:43:50.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 8,
+    "relevance": 3,
+    "whyItMatters": "Marks a major liquidity event in the AI industry that reshapes market valuations and compensation norms.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T02:18:10.117Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "e486efe85b2a356a",
+    "title": "Token fraud is here and it’s BAD (YouTube)",
+    "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-20T02:49:57.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 5,
+    "whyItMatters": "Watch this breakdown to spot emerging prompt injection vulnerabilities targeting production LLM applications.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T11:33:42.713Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "80d31a6dee298bbd",
+    "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+    "url": "https://huggingface.co/blog/inkling2mini",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-20T00:00:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 6,
+    "whyItMatters": "A local model release providing efficient cutting-edge performance for your offline AI experiments.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-21T02:12:00.189Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f4784c30400364a2",
+    "title": "Can AI help scientists identify promising drug candidates?",
+    "url": "https://openai.com/index/introducing-medchembench",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-20T00:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 4,
+    "whyItMatters": "Domain-specific benchmarks offer testing patterns you can adapt for evaluating specialized RAG retrieval pipelines.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T20:12:33.961Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "222a3317cded8e05",
+    "title": "Scaling Linear’s GTM to $100M ARR — Cristina Cordova, COO",
+    "url": "https://latent.space/p/linear-scaling",
+    "sources": [
+      "Latent Space"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-19T23:58:21.000Z",
+    "summary": "",
+    "topicHint": "A",
+    "topic": "E",
+    "importance": 6,
+    "relevance": 4,
+    "whyItMatters": "Details how software businesses scale revenue using autonomous agent workflows for ticket generation.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T02:18:10.117Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "93201ff2693e8b93",
+    "title": "What Comes After AGI?",
+    "url": "https://institute.deepmind.com/essays/what-comes-after-agi",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-20T02:44:13.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 3,
+    "whyItMatters": "Philosophical debates on post-AGI economics offer little practical guidance for your current backend architecture.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T11:33:42.713Z",
+    "labels": [],
+    "rank": 0
   }
 ]
