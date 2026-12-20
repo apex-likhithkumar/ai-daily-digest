@@ -5268,5 +5268,150 @@
     "firstSeenAt": "2026-11-20T11:33:42.713Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "1177dfbd92c164db",
+    "title": "[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T",
+    "url": "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t",
+    "sources": [
+      "Latent Space"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-20T07:12:24.000Z",
+    "summary": "",
+    "topicHint": "A",
+    "topic": "B",
+    "importance": 10,
+    "relevance": 7,
+    "whyItMatters": "Anthropic's massive public offering reshapes the AI funding landscape and changes infrastructure budgeting across the industry.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T11:33:42.713Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "197dc8b3ac4dbd20",
+    "title": "sous-labs/songe: A training engine for your local model, using your idle compute",
+    "url": "https://github.com/sous-labs/songe",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-11-20T11:01:20.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 8,
+    "whyItMatters": "Utilize idle hardware to run local model fine-tuning jobs for your specialized domain adaptation tasks.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-21T19:12:23.260Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "48cd0f5279b8cc70",
+    "title": "AI4XE/ai4ai: Let AI manage itself — a cross-harness kit for runtime status, context renewal, self-duplication and more",
+    "url": "https://github.com/AI4XE/ai4ai",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-11-20T11:48:16.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 8,
+    "whyItMatters": "Explore runtime status and context renewal kits to handle agent state persistence more reliably in your architecture.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-21T19:12:23.260Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e24e1be6f6202305",
+    "title": "nestjs/agent-skills: Agent skills for Nest framework (node.js) 🕵️‍♂️",
+    "url": "https://github.com/nestjs/agent-skills",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-11-20T07:44:21.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 10,
+    "whyItMatters": "Integrates agent workflows natively into your NestJS stack to structure LLM interactions cleanly.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-21T10:57:47.516Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "c4ca83ba5741a42c",
+    "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
+    "url": "https://signal.org/blog/protecting-your-privacy",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-20T09:42:16.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 7,
+    "whyItMatters": "New OS restrictions might alter how your autonomous agents capture screen context.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-21T02:12:00.189Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "3ea993db7e3c60d1",
+    "title": "Combatting adversarial distillation",
+    "url": "https://openai.com/index/combatting-adversarial-distillation",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-20T10:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 5,
+    "whyItMatters": "New training defenses may restrict how easily you can distill open-source models for custom local deployment.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T20:12:33.961Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "e64effe108042ab8",
+    "title": "Google is pushing OEMs against GrapheneOS and bootloader unlocking",
+    "url": "https://grapheneos.social/@GrapheneOS/117645038299496084",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-20T05:21:02.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Android hardware restrictions limit custom ROM flashing and alter low-level device testing for mobile developers.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-20T11:33:42.713Z",
+    "labels": [],
+    "rank": 0
   }
 ]
