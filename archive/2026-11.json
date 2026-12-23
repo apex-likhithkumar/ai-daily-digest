@@ -7165,5 +7165,167 @@
     "firstSeenAt": "2026-11-25T19:13:48.790Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "81ecb7742efe5383",
+    "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+    "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T13:42:38.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 8,
+    "whyItMatters": "A compressed 27B model fits comfortably on local hardware for inference testing.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "5094532b4e2e63d2",
+    "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+    "url": "https://z.ai/blog/glm-5.4",
+    "sources": [
+      "Hacker News",
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T10:06:43.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 8,
+    "whyItMatters": "An iterative loop architecture model for coding tasks offers new capabilities to test against your current LLM stack.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-23T12:31:11.659Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "fc4099107db6d6e5",
+    "title": "GLM 5.4",
+    "url": "https://twitter.com/Zai_org/status/2124719658074825004",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T07:48:45.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 7,
+    "whyItMatters": "New base model weights provide an alternative option for benchmarking local tasks.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "5c30da3ec882b49b",
+    "title": "mbzuai-oryx/LoopedWSP: Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "url": "https://github.com/mbzuai-oryx/LoopedWSP",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-11-23T06:25:04.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 7,
+    "whyItMatters": "Weight-space programming techniques preview future architectures for complex reasoning agents.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-25T08:28:57.380Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "680b35173b971311",
+    "title": "Richpanel helps companies automate 50% of support in 30 days",
+    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-23T08:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 6,
+    "whyItMatters": "Examine how enterprise support platforms structure tool-calling loops for multi-agent customer service bots.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "3a8ea930f30c7017",
+    "title": "Meta Muse can do your Black Friday shopping at Walmart",
+    "url": "https://theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T11:00:00.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "A retail giant launching agent-driven shopping gateways signals early production use cases for transactional AI workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-23T12:31:11.659Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f8a4e02f42124693",
+    "title": "Connected intelligence for in-house legal",
+    "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-23T08:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 3,
+    "whyItMatters": "Legal use case studies provide high-level product inspiration rather than concrete technical implementation details.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "06d9dc44c6ec9f1f",
+    "title": "Calculate how many mesh radio nodes your city needs",
+    "url": "https://meshcoveragecalculator.lalala.ing/",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T09:46:57.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 2,
+    "relevance": 1,
+    "whyItMatters": "Niche hardware calculation script unrelated to your AI or backend stack.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
   }
 ]
