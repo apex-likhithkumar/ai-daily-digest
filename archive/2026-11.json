@@ -7007,5 +7007,163 @@
     "firstSeenAt": "2026-11-23T01:40:35.656Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "1d77a1f23ecfbea7",
+    "title": "What we learned operating auth for 1k APIs",
+    "url": "https://nango.dev/blog/lessons-from-operating-api-auth-for-900-apis",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T01:01:11.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 9,
+    "whyItMatters": "Scaling authentication across a thousand microservices highlights architectural pitfalls to avoid.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "6fd4c32fe34a4cba",
+    "title": "How to build and maintain an agentic evaluation",
+    "url": "https://huggingface.co/blog/agentic-evals",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-23T00:00:00.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 9,
+    "whyItMatters": "Implement these systematic evaluation frameworks to reliably test your custom agent loops and RAG retrieval quality.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "289c8aeddacd50cf",
+    "title": "datasette-charts 0.1a0",
+    "url": "https://simonwillison.net/2026/Nov/23/datasette-charts",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T00:37:20.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 5,
+    "whyItMatters": "A lightweight visualization plugin demonstrates rapid prototyping workflows using Claude.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "10de49f569d35168",
+    "title": "The short age of dragon riders",
+    "url": "https://atilloy.com/2026/11/16/the-short-age-of-dragon-riders",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T05:33:34.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 4,
+    "relevance": 4,
+    "whyItMatters": "An essay on industry shifts offers perspective on current hiring trends for AI builders.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-25T19:13:48.790Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "914bb147d0bf37ce",
+    "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
+    "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T01:25:53.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Venture capital conviction patterns in foundation model providers can signal upcoming shifts in enterprise AI pricing.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-23T01:40:35.656Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "ae6e6a35191d1707",
+    "title": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
+    "url": "https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-22T23:12:10.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Formal verification methods might eventually influence automated software correctness proofs in complex pipelines.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-23T01:40:35.656Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "4df24356725dc616",
+    "title": "Becoming a Magician",
+    "url": "https://autotranslucence.wordpress.com/2018/03/30/becoming-a-magician",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T02:04:25.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 3,
+    "relevance": 2,
+    "whyItMatters": "An unrelated philosophical read that offers no direct benefit to your backend or AI development workflow.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T13:39:30.899Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "329761e0c30fcf02",
+    "title": "chanke17/KuroCat: KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
+    "url": "https://github.com/chanke17/KuroCat",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-11-23T01:06:18.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 2,
+    "relevance": 1,
+    "whyItMatters": "A lightweight desktop overlay tool with zero relevance to your backend and AI architecture stack.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-25T19:13:48.790Z",
+    "labels": [],
+    "rank": 0
   }
 ]
