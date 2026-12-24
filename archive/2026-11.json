@@ -7836,5 +7836,295 @@
     "firstSeenAt": "2026-11-24T02:11:13.240Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "43b498f2b7e3dbe0",
+    "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
+    "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T22:05:50.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 8,
+    "relevance": 10,
+    "whyItMatters": "Delegate routine pull request reviews to agents and focus your time on complex backend architecture instead.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "7a6462e387eb267a",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "url": "https://openai.com/business/customer-stories/ifood",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 8,
+    "relevance": 7,
+    "whyItMatters": "Scaling coding agents across thousands of repositories reveals orchestration patterns for large codebases.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "8f20e5199f558b31",
+    "title": "Latent Introspection: LLMs Can Detect Prior Concept Injections",
+    "url": "https://arxiv.org/abs/2602.20031",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T22:29:48.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 6,
+    "whyItMatters": "Concept injection detection techniques might upgrade how you evaluate reasoning reliability in your RAG pipelines.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T13:39:30.899Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "1d0c151fefed0dea",
+    "title": "OpenAI and Cisco introduce Shirudo",
+    "url": "https://openai.com/index/introducing-shirudo",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-23T21:20:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 5,
+    "whyItMatters": "Secure your Linux runtime environments with this new open-source patch management tool from Cisco and OpenAI.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "b7fc35d5ccf04588",
+    "title": "Ladybird's first alpha release",
+    "url": "https://simonwillison.net/2026/Nov/23/ladybird",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T21:46:35.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 4,
+    "whyItMatters": "Examine a massive greenfield C++ codebase for rare browser rendering and WebAssembly execution patterns.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "ec442b764e041cd2",
+    "title": "How Intentful uses dots to make more time for growth",
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Autonomous research agents showcase patterns for proactive workflow automation.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "99b93f3e10984935",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Sales automation integrations illustrate practical embedding and LLM chaining for go-to-market tools.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "388f4aa5f277fc66",
+    "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
+    "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T22:02:05.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Explore how autonomous trading agents orchestrate external APIs and state management pipelines.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "7e689a2455fd0b6d",
+    "title": "VP ≠ VNP over Every Field",
+    "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T22:09:10.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 4,
+    "relevance": 3,
+    "whyItMatters": "Niche mathematical papers on field theory rarely apply directly to standard backend and LLM engineering tasks.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "012a59ac52869d1b",
+    "title": "Trump engineered a risky comeback for Jensen Huang",
+    "url": "https://theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T22:25:12.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 1,
+    "whyItMatters": "Industry gossip about Nvidia executive changes has no bearing on your day-to-day backend and AI codebase.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "537965d7de454e67",
+    "title": "Welcome to elite impunity, Jensen Huang",
+    "url": "https://theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T22:09:26.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 1,
+    "whyItMatters": "Corporate governance commentary offers no technical takeaways for your software engineering stack.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "7bdc82557174d88c",
+    "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
+    "url": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T21:25:42.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Trade restrictions on suppliers could shift procurement timelines for your GPU cluster infrastructure.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "2dac6f709f49d5f6",
+    "title": "AI data centers throw another wrench into chaotic UN climate talks",
+    "url": "https://theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T21:09:37.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Grid capacity constraints might soon limit where you can deploy heavy inference clusters.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "b7175444dd039d16",
+    "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
+    "url": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T21:47:41.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 3,
+    "relevance": 1,
+    "whyItMatters": "Boardroom drama at hardware suppliers offers little utility for your daily backend coding tasks.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "34893789ad9da21d",
+    "title": "The horse made the state",
+    "url": "https://aeon.co/essays/the-origins-of-the-state-are-not-agrarian-but-pastoralist",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-23T20:59:12.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 1,
+    "relevance": 1,
+    "whyItMatters": "Irrelevant philosophical musings with no connection to software or machine learning.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T02:11:13.240Z",
+    "labels": [],
+    "rank": 0
   }
 ]
