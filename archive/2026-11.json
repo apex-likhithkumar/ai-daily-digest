@@ -8288,5 +8288,554 @@
     "firstSeenAt": "2026-11-26T16:51:08.115Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "aa2eb1df736d757f",
+    "title": "langchain-samples/Persistent-Agent: Persistent Agent is a proactive, always-on, goal-oriented agent. Think Muse or Instinct, but for the enterprise. Comes with memory, browser use, hundreds of tools, and proactive playbooks it can run in the background to take work off your plate. Built on Managed Deep Agents (MDA).",
+    "url": "https://github.com/langchain-samples/Persistent-Agent",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-11-24T17:52:40.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "A",
+    "importance": 8,
+    "relevance": 9,
+    "whyItMatters": "Demonstrates persistent, background-running enterprise agent architectures using tools you already integrate.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T16:51:08.115Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "8e9b94fee0578f2d",
+    "title": "Show HN: Mason – A lightweight Postgres read-replica, built on columnar storage",
+    "url": "https://masondata.ai/",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T16:11:52.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 9,
+    "whyItMatters": "Columnar read-replicas could speed up your heavy Postgres analytics queries.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "f796e127a00ba54d",
+    "title": "GPT 6.2 Astra Solves a Historical Mystery",
+    "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T16:53:59.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 6,
+    "whyItMatters": "Complex reasoning runs can autonomously execute multi-step analysis tasks.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "bbef1e94d167ddf6",
+    "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
+    "url": "https://news.ycombinator.com/item?id=50630809",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T16:45:44.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "Model providers monitor inference patterns to catch unauthorized weight extraction.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "ef2ea07a8f962a95",
+    "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
+    "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T18:02:59.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 6,
+    "whyItMatters": "Security warnings regarding automated exploits remind you to harden API authentication and endpoints.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "13f064878893483f",
+    "title": "Active intrusion campaign against Check Point security management servers",
+    "url": "https://greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T16:32:17.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 5,
+    "whyItMatters": "Active infrastructure exploits require immediate patching of enterprise edge nodes.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "a1954c7a4413f404",
+    "title": "Raising the stakes for enterprise networks with AI modernization",
+    "url": "https://technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
+    "sources": [
+      "MIT Technology Review"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T15:15:16.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "Agentic workloads will stress your backend architecture and API endpoints.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "5845ed4863b49265",
+    "title": "Amazon’s Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia",
+    "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T15:51:07.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 4,
+    "whyItMatters": "Hardware efficiency gains may eventually reduce your cloud inference costs.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "3c6728c1bfd19879",
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "sources": [
+      "OpenAI",
+      "Hacker News"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-24T13:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 3,
+    "whyItMatters": "Advanced reasoning capabilities in new frontier models open novel avenues for computational biology.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "610688b2aebcd61a",
+    "title": "bytebuildsmall/claude-desktop: Claude Desktop for Windows 10/11. Chats with Claude AI to draft documents, analyze files and code, and answer questions from a native desktop app with quick access to your projects and conversations.",
+    "url": "https://github.com/bytebuildsmall/claude-desktop",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-11-24T11:49:09.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 6,
+    "whyItMatters": "Native desktop clients streamline local interaction with coding assistants during daily development.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-25T08:28:57.380Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "16565a3f5dc091b0",
+    "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
+    "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-24T16:34:13.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 4,
+    "whyItMatters": "Sim2Real robotics workflows offer interesting pipelines for training control models before deployment.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "70f3d3a6344923f9",
+    "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
+    "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T16:10:00.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Energy constraints continue shaping the physical infrastructure behind AI clusters.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "ef8096d74f5dfd33",
+    "title": "LLM agents work for their parent companies, not for you",
+    "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T12:40:15.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 5,
+    "whyItMatters": "An essay questioning agent alignment that may change how you design autonomous workflows for users.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T13:39:30.899Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "9824edc2f485570d",
+    "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+    "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T18:30:42.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Market corrections in venture pricing may alter funding availability for enterprise AI infrastructure.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f3aa9260f1094b37",
+    "title": "Searching for distant planets with Astra",
+    "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-24T11:00:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 4,
+    "whyItMatters": "Custom coding assistants demonstrate domain-specific data analysis workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "03938f50d2248332",
+    "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
+    "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T17:00:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Consumer chat integrations show how companies deploy autonomous agents.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e2544bc1aeb2953e",
+    "title": "How Gemini is changing the game for Golden State's organization and fans.",
+    "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
+    "sources": [
+      "Google AI Blog"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-24T16:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 2,
+    "whyItMatters": "Sports analytics partnerships highlight enterprise adoption cases for Gemini models.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f0a03c4829a12f95",
+    "title": "Tidal will start banning AI-generated music next month",
+    "url": "https://theverge.com/entertainment/1041362/tidal-ai-music-ban",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T17:17:09.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 1,
+    "whyItMatters": "Streaming platforms are purging low-quality machine audio to protect copyright.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e628c0b2649edc45",
+    "title": "Anthropic breaks below $83 IPO price",
+    "url": "https://bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T13:23:47.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 5,
+    "relevance": 2,
+    "whyItMatters": "Financial market fluctuation for an AI lab you consume APIs from.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "85ad47dc9b77c65c",
+    "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
+    "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T16:46:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 1,
+    "whyItMatters": "Platforms draw strict policy lines between assisted creation and synthetic spam.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "002bc4ff2409ce70",
+    "title": "Anthropic Staff Openly Talk About ‘Taking Over the World’, Claims Max Tegmark",
+    "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T17:10:45.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Internal safety discussions at labs signal shifting alignment priorities.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f14a6f6dfd19f4ca",
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
+    "sources": [
+      "Google DeepMind"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-24T13:07:53.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 3,
+    "relevance": 4,
+    "whyItMatters": "Specialized domain skills show how to extend scientific workflows within agentic platforms.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-25T19:13:48.790Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "9d616b4312060309",
+    "title": "Getting old Java phones online again",
+    "url": "https://antcating.github.io/2026/11/23/getting-old-java-phones-online-again.html",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T13:14:37.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "",
+    "scoredBy": "fallback",
+    "firstSeenAt": "2026-11-25T19:13:48.790Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "b6222c5bc341b130",
+    "title": "Jensen Huang deepfakes are the hot new AI slop",
+    "url": "https://theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T16:30:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 1,
+    "whyItMatters": "Synthetic media proliferation complicates video verification pipelines online.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "428631f9a0709dac",
+    "title": "David Fincher is being dragged for suspected use of AI in his latest film",
+    "url": "https://theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T18:15:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 3,
+    "relevance": 2,
+    "whyItMatters": "Creative industry debates on generative media highlight emerging legal and ethical risks in deployment.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "19f2f984a80db585",
+    "title": "The New York Times warns photographers not to update Photoshop over AI features",
+    "url": "https://theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+    "sources": [
+      "The Verge",
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T16:09:23.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 3,
+    "relevance": 1,
+    "whyItMatters": "Irrelevant media policy update about photography tools you do not use.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "bbaf6332f2bfb4e9",
+    "title": "Pinterest will now let parents limit the AI-generated content their teens see",
+    "url": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T16:02:37.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 3,
+    "relevance": 1,
+    "whyItMatters": "Consumer safety feature for teen feeds with zero backend relevance.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "31bc9b6a56000390",
+    "title": "GTA 6 Running on Windows",
+    "url": "https://twitter.com/raul_bs3/status/2125213756238291075",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-24T13:19:31.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 2,
+    "relevance": 1,
+    "whyItMatters": "Gaming milestone unrelated to server-side development or machine learning.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-24T23:53:01.214Z",
+    "labels": [],
+    "rank": 0
   }
 ]
