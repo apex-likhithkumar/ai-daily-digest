@@ -10098,5 +10098,237 @@
     "firstSeenAt": "2026-11-27T01:43:46.380Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "1d45997e4997625f",
+    "title": "AMD-specific fork of llama.cpp",
+    "url": "https://devnull.land/amd-specific-llama-cpp",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-26T17:11:29.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 7,
+    "relevance": 8,
+    "whyItMatters": "Optimize local model inference speed on AMD hardware for your development environment.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-27T01:43:46.380Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "d42552f2269d380b",
+    "title": "sol1560/Captae: Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+    "url": "https://github.com/sol1560/Captae",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-11-26T17:28:47.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 9,
+    "whyItMatters": "Integrate the built-in MCP server to let AI assistants control media downloads directly from your local workspace.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-28T15:29:02.234Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "02a088434703556c",
+    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-26T11:37:17.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 6,
+    "whyItMatters": "Compare your local AMD hardware performance against community baselines before deploying smaller models.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T16:51:08.115Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "47cf75767b1a9109",
+    "title": "Show HN: SimDrop – Running iOS simulators in the macOS Finder sidebar",
+    "url": "https://github.com/rxliuli/sim-drop",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-26T16:51:38.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 3,
+    "whyItMatters": "A neat macOS utility integrating iOS simulation directly into the native file explorer workflow.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-27T21:15:16.589Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "d735635591862bb8",
+    "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+    "url": "https://theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-26T09:54:40.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 3,
+    "whyItMatters": "Bankruptcy legal precedents may restrict how startups acquire and monetize conversational training datasets.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T16:51:08.115Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "18cfa8107ce61490",
+    "title": "45°C inlets just killed the chiller. Most people haven't noticed yet",
+    "url": "https://theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-26T13:48:11.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Infrastructure monitoring trivia regarding datacenter cooling limits during extreme heat waves.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T16:51:08.115Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f2f8856a4702f3d6",
+    "title": "Kagi Watch",
+    "url": "https://kagi.com/watch",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-26T16:28:54.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 3,
+    "relevance": 2,
+    "whyItMatters": "Monitoring tool for search engine updates with minimal relevance to backend systems.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-27T01:43:46.380Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "ec74e9ba21876128",
+    "title": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn’t a virtue",
+    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-26T16:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 3,
+    "relevance": 2,
+    "whyItMatters": "Market commentary with zero technical utility for your daily backend engineering tasks.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T16:51:08.115Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "069f94445fa0f593",
+    "title": "Quoting Jack Despain Zhou",
+    "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-26T15:09:31.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "B",
+    "importance": 3,
+    "relevance": 2,
+    "whyItMatters": "Observe stylistic homogenization in LLM outputs to refine your system prompt engineering.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T16:51:08.115Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "1833d9d99e85c208",
+    "title": "Show HN: I wrote an entire Vim manual over 4 years",
+    "url": "https://themouseless.dev/vim",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-26T14:44:22.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 3,
+    "relevance": 2,
+    "whyItMatters": "A dedicated developer shares a custom reference manual built over four years of text editing.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-27T01:43:46.380Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "4fdce5f029afb0e4",
+    "title": "One guy is doing a hunger strike outside Anthropic, currently in his 3rd day",
+    "url": "https://twitter.com/ElliotC1/status/2125689373337489419",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-26T16:55:15.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 3,
+    "relevance": 1,
+    "whyItMatters": "Protest event outside an AI lab with no actionable engineering takeaway.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-27T01:43:46.380Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "9ca28a7fecf24c6d",
+    "title": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays",
+    "url": "https://github.com/antonpictures/youtube-punisher",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-26T17:36:47.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 2,
+    "relevance": 2,
+    "whyItMatters": "Browser automation utility script written to bypass video advertisements.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-27T01:43:46.380Z",
+    "labels": [],
+    "rank": 0
   }
 ]
