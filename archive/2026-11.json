@@ -9615,5 +9615,325 @@
     "firstSeenAt": "2026-11-27T12:12:40.866Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "c01600d4160315a4",
+    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+    "url": "https://huggingface.co/blog/training-swarms",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-26T00:00:00.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 9,
+    "whyItMatters": "Adopt these evaluation patterns to debug multi-agent workflow loops in your LangGraph services.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T16:51:08.115Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "04a9805dfa556873",
+    "title": "Quoting Scott Aaronson",
+    "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-25T23:26:32.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 6,
+    "whyItMatters": "New mathematical reasoning milestones signal shifts in what specialized agent workflows can solve autonomously.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T03:32:58.967Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "237abfc39fb73084",
+    "title": "uxpilot-ai/frontend-design-skill: Free frontend design skill for Claude Code, Codex and Cursor: designs your UI on a UX Pilot canvas, then builds it in your code",
+    "url": "https://github.com/uxpilot-ai/frontend-design-skill",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-11-25T19:40:33.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 8,
+    "relevance": 8,
+    "whyItMatters": "Integrate this UI generation skill into Claude Code to prototype frontend views faster.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T03:32:58.967Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "a1356d98cece1a51",
+    "title": "Bare Metal Qwen",
+    "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-25T22:15:34.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 7,
+    "relevance": 8,
+    "whyItMatters": "Running Qwen on bare metal gives you a local inference backend for low-latency embedding tasks.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T03:32:58.967Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "c7c801f91e25b992",
+    "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
+    "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them",
+    "sources": [
+      "Latent Space"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-25T22:23:41.000Z",
+    "summary": "",
+    "topicHint": "A",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 6,
+    "whyItMatters": "Automated proof verification tools hint at upcoming formal methods integration for complex agent workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T03:32:58.967Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "f63f4cad14680799",
+    "title": "Much shorter version of GRH Lean verification from Anthropic",
+    "url": "https://github.com/lsernau/grh-lean",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-25T21:48:10.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 6,
+    "whyItMatters": "Shorter Lean verification guides help you test formal reasoning limits in automated agent pipelines.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T03:32:58.967Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "c7e5de5fee49fb0c",
+    "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+    "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai",
+    "sources": [
+      "Latent Space"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-25T22:28:01.000Z",
+    "summary": "",
+    "topicHint": "A",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 5,
+    "whyItMatters": "Shifting economics of code generation alter how you prototype backend features and services.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T03:32:58.967Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "372ac891332249b4",
+    "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+    "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-25T19:44:24.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 5,
+    "whyItMatters": "Industry ethics debates rarely alter day-to-day backend architecture work.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T03:32:58.967Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "37b5c9ba93266751",
+    "title": "Where scientists draw the line on AI agents",
+    "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-25T18:52:55.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 5,
+    "relevance": 6,
+    "whyItMatters": "Ethical boundary guidelines for autonomous agents can help you design safer multi-agent workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-25T19:13:48.790Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "4c44ce30146b120b",
+    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+    "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-25T20:03:27.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Usage cap changes on consumer interfaces rarely disrupt API-based development workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T03:32:58.967Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f27e0de9d097fe05",
+    "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
+    "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-25T22:44:32.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Corporate governance shifts at hardware suppliers rarely alter your software stack decisions.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T03:32:58.967Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "c31465abe4a576c3",
+    "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
+    "url": "https://scottaaronson.blog/?p=10379",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-25T19:11:27.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Vague hype posts offer zero technical substance for your daily engineering tasks.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T03:32:58.967Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e7d7a2ca3b37ef50",
+    "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
+    "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-25T19:54:57.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Internal executive drama at hardware vendors will not change your infrastructure deployment targets.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T03:32:58.967Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "7bb959aaf52e6002",
+    "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+    "url": "https://theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-25T21:51:26.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 3,
+    "relevance": 2,
+    "whyItMatters": "Speculative patent filings for media feeds have zero bearing on your server-side development.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T03:32:58.967Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "6571f4f6b23a50cf",
+    "title": "Tell HN: Lots of Ask HNs again",
+    "url": "https://news.ycombinator.com/item?id=50649864",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-26T00:43:34.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 2,
+    "relevance": 1,
+    "whyItMatters": "Routine meta-discussions about forum post types offer no utility for your daily backend workload.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T03:32:58.967Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "eafb7f8679dfb149",
+    "title": "Duran Duran guitarist Andy Taylor dies aged 65",
+    "url": "https://bbc.co.uk/news/articles/cmp3vk6vr44po",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-25T22:57:01.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 1,
+    "relevance": 0,
+    "whyItMatters": "Unrelated music industry news with zero relevance to backend engineering or artificial intelligence.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-26T16:51:08.115Z",
+    "labels": [],
+    "rank": 0
   }
 ]
