@@ -12195,5 +12195,771 @@
     "firstSeenAt": "2026-12-02T15:06:08.949Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "7b01205b9cf0c3f0",
+    "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+    "url": "https://bel.belfortlabs.com/",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T22:27:19.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 7,
+    "whyItMatters": "Homomorphic encryption allows inference on encrypted vectors, protecting user data in Postgres.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "88174a0783cc8954",
+    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T18:11:45.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 9,
+    "whyItMatters": "Cost-reduction patterns for LLM search pipelines can be applied directly to your vector database queries.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "1ce9d49b2793cc51",
+    "title": "A Visual Guide to Agent Harnesses",
+    "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T16:45:17.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 7,
+    "relevance": 9,
+    "whyItMatters": "Study this architectural pattern to structure more reliable multi-agent loops and tool execution.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "bc9a9be776dd62ee",
+    "title": "xintu1314/screenbench: Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
+    "url": "https://github.com/xintu1314/screenbench",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-11-30T14:56:27.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 7,
+    "relevance": 10,
+    "whyItMatters": "Visual workbench for Claude Code and Cursor to manage multi-screen UI design and MCP tools.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "022ac7a78f7e051c",
+    "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+    "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
+    "sources": [
+      "Latent Space"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T22:02:40.000Z",
+    "summary": "",
+    "topicHint": "A",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 6,
+    "whyItMatters": "Macro infrastructure trends will dictate your capacity planning for scaling LLM workloads through 2027.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "bfe2889e22dfdeff",
+    "title": "How agents are reshaping software engineering",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+    "sources": [
+      "Google AI Blog"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-30T17:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 7,
+    "whyItMatters": "Autonomous workflows will alter how you design internal tools and orchestrate multi-step LLM tasks.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "f8260f9d76ef45ee",
+    "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+    "url": "https://cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T17:23:22.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 6,
+    "whyItMatters": "Safety pauses from major labs shift timeline expectations for upcoming reasoning model releases.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "d5107bd9e7266d24",
+    "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+    "url": "https://latent.space/p/canva",
+    "sources": [
+      "Latent Space"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T15:00:00.000Z",
+    "summary": "",
+    "topicHint": "A",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 10,
+    "whyItMatters": "Canva's implementation of MCP protocols offers architectural patterns for your own agentic tool calling.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "0cfad3f0695b6c5a",
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T15:59:45.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 6,
+    "whyItMatters": "Adjust training schedules and deployment roadmaps as frontier lab release timelines shift.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "a034944dd9a6b9c7",
+    "title": "Cryptanalytic result from Anthropic: paper title leaked",
+    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T15:41:36.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 6,
+    "whyItMatters": "Review forthcoming math papers for potential disruptions to standard cryptographic primitives.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "ab032c4e503745fa",
+    "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+    "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
+    "sources": [
+      "AWS ML Blog"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T18:55:54.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "SageMaker compliance tooling helps automate audit logs if you fine-tune models in regulated environments.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f6688246d8d33fb6",
+    "title": "Tech Lost Its Dream Job Status",
+    "url": "https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T16:37:44.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 7,
+    "relevance": 6,
+    "whyItMatters": "Evaluate how shifting industry compensation trends affect backend and AI engineering negotiations.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "e093bb0035b60f22",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-30T22:15:02.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 6,
+    "whyItMatters": "Provides a macro view of open-source trends on Hugging Face to guide your model and dataset selection.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "7bc72847fe4120db",
+    "title": "Anthropic says its AI hasn’t broken current encryption standards",
+    "url": "https://theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T23:06:28.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 4,
+    "whyItMatters": "Cryptographic security claims regarding LLMs require monitoring if your pipelines handle sensitive data.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "0e3bf56e0ae9b22b",
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "url": "https://cirg.org/statements/1",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T22:55:32.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 4,
+    "whyItMatters": "Academic cryptographic reviews help assess long-term data security risks in AI model integrations.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "7d9b2122caf56112",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-30T15:10:01.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "Extract structured data from messy documents reliably before feeding it into your vector store.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "806a7ddd101f6987",
+    "title": "Week Progress",
+    "url": "https://simonwillison.net/2026/Nov/30/week-progress",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T19:57:27.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 6,
+    "whyItMatters": "Custom CLI utilities help track API quota usage across heavy Claude Code coding sessions.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "4dbb5820bd85079e",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-30T16:17:39.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 6,
+    "whyItMatters": "Deploy these compact hybrid architectures locally for lower-latency inference in your pipelines.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "c8cabeee555b2f5a",
+    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+    "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T20:09:28.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 4,
+    "whyItMatters": "Historical reasoning benchmarks show reasoning capability gains worth testing on complex prompts.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "634c2ce0d7b8a6b8",
+    "title": "Here’s what you need to know about AI’s potential threat to encryption",
+    "url": "https://technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+    "sources": [
+      "MIT Technology Review"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T16:40:30.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 4,
+    "whyItMatters": "Track post-quantum cryptographic developments that could eventually invalidate current hashing algorithms.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "fc9ab689f078db04",
+    "title": "Compare AI models side by side in a spreadsheet format",
+    "url": "https://gentable.ai/",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T17:47:14.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 5,
+    "whyItMatters": "Spreadsheet benchmarking views make comparing model output latency and cost much easier.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "3f01dd2ef14acfcd",
+    "title": "AI has helped crack the No. 1 problem in math. What now?",
+    "url": "https://technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+    "sources": [
+      "MIT Technology Review"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T18:19:07.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 3,
+    "whyItMatters": "Mathematical breakthroughs signal broader reasoning improvements coming soon to commercial reasoning models.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "bb93a523288f8647",
+    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T17:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 3,
+    "whyItMatters": "Automated chemistry discoveries highlight multi-agent orchestration trends worth watching for scientific tools.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "5e96a7c737304ab8",
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T21:17:40.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Public policy debates from lab leaders rarely change how you build production RAG systems today.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "74bd35bb1a96fcd8",
+    "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T15:52:05.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Analyze new government-approved tooling to audit federal cloud infrastructure dependencies.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f4035bcc72c4704d",
+    "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+    "url": "https://theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T18:46:45.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Quantum-resistant encryption updates require monitoring, though they rarely alter standard API design yet.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "b9f86688f0e4ef39",
+    "title": "Google backtracks on controversial AI training policy",
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T16:44:41.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Monitor shifting compliance rules regarding web scraping for custom embedding pipelines.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "eee9eda9b8f7077c",
+    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "url": "https://theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T19:14:07.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 2,
+    "whyItMatters": "Corporate litigation between tech giants provides zero utility for your daily engineering tasks.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "7a2db1dc5a6c6065",
+    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+    "url": "https://theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T15:15:41.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Observe how publisher licensing deals change real-time retrieval methods for consumer assistants.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "3cb60be8ec203042",
+    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+    "url": "https://theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T15:10:04.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Regulatory proposals by lab CEOs might alter how you deploy frontier models in future enterprise products.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "de02bad551da1e57",
+    "title": "Writing a paper is no longer a signal",
+    "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T21:27:13.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Shifting hiring signals mean portfolio projects matter more than traditional credentials for roles.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "408cb429bd6764be",
+    "title": "The College Board says SAT test taker data was breached with help from AI",
+    "url": "https://theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T20:32:52.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Generic security breach news offers no technical insights for your backend or AI workflow.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "008e79103fab3d63",
+    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T23:00:42.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 4,
+    "relevance": 1,
+    "whyItMatters": "Theoretical quantum lattice mathematics offers no immediate application for production backend systems.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "16cce5f2ac5b261c",
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T16:15:45.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Watch hardware supply chains for shifts in accelerator availability and regional export rules.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "272293a0d751cca7",
+    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+    "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T15:05:53.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Siri integrations show how consumer hardware brands secure editorial data pipelines for multimodal retrieval.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "177193510e3da430",
+    "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+    "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+    "sources": [
+      "Latent Space"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T18:51:36.000Z",
+    "summary": "",
+    "topicHint": "A",
+    "topic": "B",
+    "importance": 3,
+    "relevance": 2,
+    "whyItMatters": "Theoretical neuroscience discussions lack actionable patterns for your current LLM application stack.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e8e8e75816ef408c",
+    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+    "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T15:45:19.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 1,
+    "whyItMatters": "Keep tabs on hardware logistics enforcement impacting regional server cluster procurement.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "edc6d3799d6043c0",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+    "sources": [
+      "Google AI Blog"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-11-30T15:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 3,
+    "relevance": 2,
+    "whyItMatters": "Adjust your personal data sharing preferences if you rely on Google Search Services history.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "a4db7697599cd66a",
+    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+    "url": "https://theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-11-30T15:03:11.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 3,
+    "relevance": 1,
+    "whyItMatters": "Compliance shifts at major hardware vendors signal stricter controls on high-end accelerator availability.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-11-30T22:29:57.602Z",
+    "labels": [],
+    "rank": 0
   }
 ]
