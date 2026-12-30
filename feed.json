@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:16:33.796Z",
+  "generatedAt": "2026-12-30T14:25:27.883Z",
   "items": [
     {
       "id": "5d15ba3af1200e9f",
@@ -21,7 +21,50 @@
         "today",
         "important"
       ],
-      "rank": 8.016
+      "rank": 6.335
+    },
+    {
+      "id": "040b37c7df04a017",
+      "title": "The year AI hacked it all",
+      "url": "https://theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "sources": [
+        "The Verge"
+      ],
+      "bestTier": 2,
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "summary": "",
+      "topic": "A",
+      "importance": 5,
+      "relevance": 6,
+      "whyItMatters": "Review recent security failures to harden your own LLM endpoints and vector search pipelines against exploits.",
+      "scoredBy": "llm",
+      "firstSeenAt": "2026-12-30T14:25:27.883Z",
+      "labels": [
+        "today"
+      ],
+      "rank": 5.035
+    },
+    {
+      "id": "b531e22cc9f2fa3a",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach",
+      "sources": [
+        "Latent Space"
+      ],
+      "bestTier": 2,
+      "publishedAt": "2026-12-30T10:40:07.000Z",
+      "summary": "",
+      "topicHint": "A",
+      "topic": "E",
+      "importance": 4,
+      "relevance": 7,
+      "whyItMatters": "Track European engineering trends to spot emerging backend and LLM architectural patterns early.",
+      "scoredBy": "llm",
+      "firstSeenAt": "2026-12-30T14:25:27.883Z",
+      "labels": [
+        "today"
+      ],
+      "rank": 4.665
     },
     {
       "id": "c19e9894d10ffb40",
@@ -44,7 +87,29 @@
         "today",
         "important"
       ],
-      "rank": 5.819
+      "rank": 4.598
+    },
+    {
+      "id": "4a05a257f6c32092",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "sources": [
+        "Simon Willison"
+      ],
+      "bestTier": 2,
+      "publishedAt": "2026-12-30T12:44:22.000Z",
+      "summary": "",
+      "topicHint": "F",
+      "topic": "B",
+      "importance": 6,
+      "relevance": 3,
+      "whyItMatters": "A potential weight leak at Google changes the security calculus for proprietary frontier models.",
+      "scoredBy": "llm",
+      "firstSeenAt": "2026-12-30T14:25:27.883Z",
+      "labels": [
+        "today"
+      ],
+      "rank": 4.572
     },
     {
       "id": "ef66efe2cc6d52b8",
@@ -66,7 +131,28 @@
         "today",
         "important"
       ],
-      "rank": 5.625
+      "rank": 4.446
+    },
+    {
+      "id": "9821530a95eedd5d",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "sources": [
+        "The Verge"
+      ],
+      "bestTier": 2,
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "summary": "",
+      "topic": "E",
+      "importance": 5,
+      "relevance": 4,
+      "whyItMatters": "Neocloud funding shifts could alter GPU availability and infrastructure costs for your hosted AI services.",
+      "scoredBy": "llm",
+      "firstSeenAt": "2026-12-30T14:25:27.883Z",
+      "labels": [
+        "today"
+      ],
+      "rank": 4.415
     },
     {
       "id": "b24021b6f9c86d8b",
@@ -88,7 +174,7 @@
         "today",
         "important"
       ],
-      "rank": 5.296
+      "rank": 4.185
     },
     {
       "id": "1c94f3bb5a316d5f",
@@ -110,7 +196,7 @@
         "today",
         "important"
       ],
-      "rank": 5.291
+      "rank": 4.181
     },
     {
       "id": "0a64d9598dfbb48a",
@@ -132,7 +218,7 @@
         "today",
         "important"
       ],
-      "rank": 5.146
+      "rank": 4.067
     },
     {
       "id": "fc18f52bc97fb6ff",
@@ -154,7 +240,7 @@
       "labels": [
         "today"
       ],
-      "rank": 4.874
+      "rank": 3.852
     },
     {
       "id": "123f8b6c96a2cf3a",
@@ -175,7 +261,7 @@
       "labels": [
         "today"
       ],
-      "rank": 4.851
+      "rank": 3.834
     },
     {
       "id": "f343a8a2fbad066b",
@@ -197,7 +283,7 @@
         "today",
         "important"
       ],
-      "rank": 4.703
+      "rank": 3.717
     },
     {
       "id": "aa97f11a25ba1d8a",
@@ -217,10 +303,9 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T23:33:14.919Z",
       "labels": [
-        "today",
         "important"
       ],
-      "rank": 4.662
+      "rank": 3.684
     },
     {
       "id": "deb5141cde3c9df4",
@@ -241,7 +326,7 @@
       "labels": [
         "today"
       ],
-      "rank": 4.626
+      "rank": 3.656
     },
     {
       "id": "08c139b3c68db24a",
@@ -261,10 +346,9 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T17:13:56.886Z",
       "labels": [
-        "today",
         "important"
       ],
-      "rank": 4.598
+      "rank": 3.633
     },
     {
       "id": "64a28dcc7eab6ad6",
@@ -283,17 +367,16 @@
       "whyItMatters": "A Tauri and MCP canvas architecture to study for building local desktop AI interfaces.",
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-30T06:16:33.796Z",
-      "labels": [
-        "today"
-      ],
-      "rank": 4.529
+      "labels": [],
+      "rank": 3.58
     },
     {
       "id": "29fab4f810db6d38",
       "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
       "url": "https://github.com/colombo-77/trapman",
       "sources": [
-        "Hacker News"
+        "Hacker News",
+        "GitHub"
       ],
       "bestTier": 2,
       "publishedAt": "2026-12-29T11:30:35.000Z",
@@ -305,10 +388,9 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-30T06:16:33.796Z",
       "labels": [
-        "today",
         "important"
       ],
-      "rank": 4.304
+      "rank": 3.401
     },
     {
       "id": "5b47fd950137b897",
@@ -330,7 +412,7 @@
         "today",
         "important"
       ],
-      "rank": 4.246
+      "rank": 3.355
     },
     {
       "id": "a47400f60751b46c",
@@ -350,10 +432,9 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T07:00:26.225Z",
       "labels": [
-        "today",
         "important"
       ],
-      "rank": 4.222
+      "rank": 3.337
     },
     {
       "id": "ce10367e45a9037e",
@@ -372,10 +453,8 @@
       "whyItMatters": "Windows studio integration gives your MCP agents native access to media generation endpoints.",
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T17:13:56.886Z",
-      "labels": [
-        "today"
-      ],
-      "rank": 4.206
+      "labels": [],
+      "rank": 3.324
     },
     {
       "id": "d9973f62b58a8f43",
@@ -396,7 +475,28 @@
       "labels": [
         "today"
       ],
-      "rank": 4.198
+      "rank": 3.317
+    },
+    {
+      "id": "80f54ad7617897e9",
+      "title": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit",
+      "url": "https://reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found",
+      "sources": [
+        "Hacker News"
+      ],
+      "bestTier": 2,
+      "publishedAt": "2026-12-29T22:54:00.000Z",
+      "summary": "",
+      "topic": "F",
+      "importance": 5,
+      "relevance": 5,
+      "whyItMatters": "New Anthropic fingerprinting utilities require updating how you audit generated model outputs.",
+      "scoredBy": "llm",
+      "firstSeenAt": "2026-12-30T14:25:27.883Z",
+      "labels": [
+        "today"
+      ],
+      "rank": 3.193
     },
     {
       "id": "d67f36dfc85e86ff",
@@ -415,10 +515,9 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T17:13:56.886Z",
       "labels": [
-        "today",
         "important"
       ],
-      "rank": 4.032
+      "rank": 3.186
     },
     {
       "id": "674dbfc108e9557e",
@@ -439,7 +538,7 @@
       "labels": [
         "today"
       ],
-      "rank": 4.009
+      "rank": 3.168
     },
     {
       "id": "da9042ff8e70e1cd",
@@ -460,7 +559,7 @@
       "labels": [
         "today"
       ],
-      "rank": 3.989
+      "rank": 3.153
     },
     {
       "id": "6f15d55e036261e7",
@@ -481,7 +580,7 @@
       "labels": [
         "today"
       ],
-      "rank": 3.681
+      "rank": 2.909
     },
     {
       "id": "5290b11f2773dcba",
@@ -502,7 +601,7 @@
       "labels": [
         "today"
       ],
-      "rank": 3.54
+      "rank": 2.798
     },
     {
       "id": "6766a1fcc3a8a8cb",
@@ -523,7 +622,7 @@
       "labels": [
         "today"
       ],
-      "rank": 3.477
+      "rank": 2.748
     },
     {
       "id": "b040620bf0b0a4a6",
@@ -545,7 +644,7 @@
       "labels": [
         "today"
       ],
-      "rank": 3.467
+      "rank": 2.74
     },
     {
       "id": "6dcb883e8d2b7d81",
@@ -567,7 +666,7 @@
       "labels": [
         "today"
       ],
-      "rank": 3.459
+      "rank": 2.734
     },
     {
       "id": "52fe0a37e9ede982",
@@ -589,7 +688,7 @@
       "labels": [
         "today"
       ],
-      "rank": 3.453
+      "rank": 2.729
     },
     {
       "id": "55697b2014a8395d",
@@ -610,7 +709,7 @@
       "labels": [
         "today"
       ],
-      "rank": 3.451
+      "rank": 2.728
     },
     {
       "id": "9344b62c8f337d5a",
@@ -631,7 +730,7 @@
       "labels": [
         "today"
       ],
-      "rank": 3.443
+      "rank": 2.721
     },
     {
       "id": "66c9181689de926c",
@@ -649,10 +748,8 @@
       "whyItMatters": "Integrated document suites change how you collaborate around AI outputs during software development workflows.",
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T17:13:56.886Z",
-      "labels": [
-        "today"
-      ],
-      "rank": 3.4
+      "labels": [],
+      "rank": 2.687
     },
     {
       "id": "27e5dd0797f3d433",
@@ -673,7 +770,7 @@
       "labels": [
         "important"
       ],
-      "rank": 3.305
+      "rank": 2.612
     },
     {
       "id": "6b55af09400e766a",
@@ -694,7 +791,7 @@
       "labels": [
         "today"
       ],
-      "rank": 3.255
+      "rank": 2.573
     },
     {
       "id": "8a3ca0fa2460b15e",
@@ -716,7 +813,7 @@
       "labels": [
         "important"
       ],
-      "rank": 3.243
+      "rank": 2.563
     },
     {
       "id": "6f243d75f71e6f8a",
@@ -735,10 +832,8 @@
       "whyItMatters": "Desktop app telemetry practices warrant caution when integrating local assistant tools.",
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T17:13:56.886Z",
-      "labels": [
-        "today"
-      ],
-      "rank": 3.227
+      "labels": [],
+      "rank": 2.55
     },
     {
       "id": "9705894cc88f60a0",
@@ -759,7 +854,28 @@
       "labels": [
         "today"
       ],
-      "rank": 3.032
+      "rank": 2.396
+    },
+    {
+      "id": "7c9b05258624ba89",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "sources": [
+        "The Verge"
+      ],
+      "bestTier": 2,
+      "publishedAt": "2026-12-30T11:00:48.000Z",
+      "summary": "",
+      "topic": "F",
+      "importance": 3,
+      "relevance": 2,
+      "whyItMatters": "Google retiring another device feature highlights the volatility of relying on vendor-specific AI SDKs.",
+      "scoredBy": "llm",
+      "firstSeenAt": "2026-12-30T14:25:27.883Z",
+      "labels": [
+        "today"
+      ],
+      "rank": 2.356
     },
     {
       "id": "c9f18b4d6afcc0f7",
@@ -780,7 +896,7 @@
       "labels": [
         "important"
       ],
-      "rank": 2.956
+      "rank": 2.336
     },
     {
       "id": "5e4be06c39206119",
@@ -801,7 +917,7 @@
       "labels": [
         "today"
       ],
-      "rank": 2.914
+      "rank": 2.303
     },
     {
       "id": "823efbf0f0c3797e",
@@ -821,7 +937,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-30T06:16:33.796Z",
       "labels": [],
-      "rank": 2.914
+      "rank": 2.303
     },
     {
       "id": "f76234abac8ed2d3",
@@ -840,7 +956,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-30T06:16:33.796Z",
       "labels": [],
-      "rank": 2.913
+      "rank": 2.302
     },
     {
       "id": "3893ff1c073a9fc8",
@@ -861,7 +977,7 @@
       "labels": [
         "today"
       ],
-      "rank": 2.845
+      "rank": 2.248
     },
     {
       "id": "0ee1ce9f9388b87d",
@@ -882,7 +998,7 @@
       "labels": [
         "important"
       ],
-      "rank": 2.803
+      "rank": 2.215
     },
     {
       "id": "6d30b833ec75d5da",
@@ -903,7 +1019,7 @@
       "labels": [
         "important"
       ],
-      "rank": 2.799
+      "rank": 2.212
     },
     {
       "id": "d6cac1181bcc44ea",
@@ -921,10 +1037,8 @@
       "whyItMatters": "Engineers debate whether fully autonomous coding pipelines replace human architecture roles.",
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T23:33:14.919Z",
-      "labels": [
-        "today"
-      ],
-      "rank": 2.795
+      "labels": [],
+      "rank": 2.209
     },
     {
       "id": "3b6b4ddcb94e5e6a",
@@ -943,7 +1057,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T23:33:14.919Z",
       "labels": [],
-      "rank": 2.75
+      "rank": 2.173
     },
     {
       "id": "b32dc927a78c111f",
@@ -964,7 +1078,7 @@
       "labels": [
         "today"
       ],
-      "rank": 2.726
+      "rank": 2.155
     },
     {
       "id": "2d6b01c8115b983a",
@@ -985,7 +1099,7 @@
       "labels": [
         "important"
       ],
-      "rank": 2.725
+      "rank": 2.154
     },
     {
       "id": "35df7d19012ba8df",
@@ -1004,7 +1118,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T17:13:56.886Z",
       "labels": [],
-      "rank": 2.703
+      "rank": 2.136
     },
     {
       "id": "eb2ba05f71bcec22",
@@ -1025,7 +1139,7 @@
       "labels": [
         "important"
       ],
-      "rank": 2.668
+      "rank": 2.109
     },
     {
       "id": "6d55451e1168393f",
@@ -1043,10 +1157,8 @@
       "whyItMatters": "Consumer data harvesting updates remind you to scrutinize privacy policies when integrating platform APIs.",
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T17:13:56.886Z",
-      "labels": [
-        "today"
-      ],
-      "rank": 2.621
+      "labels": [],
+      "rank": 2.072
     },
     {
       "id": "48fbfee66280ea63",
@@ -1068,7 +1180,7 @@
       "labels": [
         "important"
       ],
-      "rank": 2.602
+      "rank": 2.056
     },
     {
       "id": "02098b1a61cb41f2",
@@ -1087,7 +1199,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T07:00:26.225Z",
       "labels": [],
-      "rank": 2.6
+      "rank": 2.054
     },
     {
       "id": "81e160dd4034a024",
@@ -1108,7 +1220,7 @@
       "labels": [
         "today"
       ],
-      "rank": 2.59
+      "rank": 2.047
     },
     {
       "id": "7650302d5c5e5f1e",
@@ -1126,10 +1238,8 @@
       "whyItMatters": "Regulatory shifts could change enterprise data compliance rules for your backend deployments.",
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T17:13:56.886Z",
-      "labels": [
-        "today"
-      ],
-      "rank": 2.55
+      "labels": [],
+      "rank": 2.015
     },
     {
       "id": "93f2632c36eb44e0",
@@ -1148,7 +1258,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T07:00:26.225Z",
       "labels": [],
-      "rank": 2.545
+      "rank": 2.011
     },
     {
       "id": "d4a64f601ffd52ef",
@@ -1170,7 +1280,7 @@
       "labels": [
         "today"
       ],
-      "rank": 2.496
+      "rank": 1.972
     },
     {
       "id": "316265e313d89da5",
@@ -1191,7 +1301,7 @@
       "labels": [
         "today"
       ],
-      "rank": 2.283
+      "rank": 1.804
     },
     {
       "id": "2a48b3e683c21f24",
@@ -1210,7 +1320,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T07:00:26.225Z",
       "labels": [],
-      "rank": 2.172
+      "rank": 1.716
     },
     {
       "id": "f775a3644901a205",
@@ -1229,7 +1339,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 2.15
+      "rank": 1.699
     },
     {
       "id": "4534ed39f70b8563",
@@ -1248,7 +1358,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 2.042
+      "rank": 1.614
     },
     {
       "id": "267d9a2dafc27024",
@@ -1269,7 +1379,7 @@
       "labels": [
         "today"
       ],
-      "rank": 2.026
+      "rank": 1.601
     },
     {
       "id": "27b3d4fe2c062d7d",
@@ -1290,7 +1400,7 @@
       "labels": [
         "today"
       ],
-      "rank": 2.011
+      "rank": 1.589
     },
     {
       "id": "85c63f7564c7efc9",
@@ -1309,7 +1419,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 1.963
+      "rank": 1.552
     },
     {
       "id": "237cbba1f2ab3b8b",
@@ -1328,7 +1438,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T07:00:26.225Z",
       "labels": [],
-      "rank": 1.87
+      "rank": 1.478
     },
     {
       "id": "a7b7571bad22e67e",
@@ -1346,10 +1456,8 @@
       "whyItMatters": "Public sentiment shifts toward API providers may alter your vendor evaluation criteria.",
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T17:13:56.886Z",
-      "labels": [
-        "today"
-      ],
-      "rank": 1.825
+      "labels": [],
+      "rank": 1.442
     },
     {
       "id": "0b23b08d87a7efd1",
@@ -1368,7 +1476,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 1.782
+      "rank": 1.409
     },
     {
       "id": "fadcb6cb324f3116",
@@ -1387,7 +1495,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-30T06:16:33.796Z",
       "labels": [],
-      "rank": 1.76
+      "rank": 1.391
     },
     {
       "id": "5837efec41d73713",
@@ -1408,7 +1516,7 @@
       "labels": [
         "important"
       ],
-      "rank": 1.706
+      "rank": 1.348
     },
     {
       "id": "cd82208e8f56abd7",
@@ -1426,10 +1534,8 @@
       "whyItMatters": "Community backlash highlights risks in developer trust when relying on proprietary APIs.",
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T17:13:56.886Z",
-      "labels": [
-        "today"
-      ],
-      "rank": 1.648
+      "labels": [],
+      "rank": 1.302
     },
     {
       "id": "daa9afdc49cbedb7",
@@ -1450,7 +1556,7 @@
       "labels": [
         "important"
       ],
-      "rank": 1.543
+      "rank": 1.22
     },
     {
       "id": "825aae56eeca194f",
@@ -1471,7 +1577,7 @@
       "labels": [
         "important"
       ],
-      "rank": 1.446
+      "rank": 1.143
     },
     {
       "id": "919cf138cf122381",
@@ -1490,7 +1596,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 1.432
+      "rank": 1.132
     },
     {
       "id": "f6634ed4709851d4",
@@ -1509,7 +1615,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 1.424
+      "rank": 1.126
     },
     {
       "id": "cbd75600f6db5045",
@@ -1529,7 +1635,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 1.385
+      "rank": 1.094
     },
     {
       "id": "fac814d7de66d67f",
@@ -1549,7 +1655,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 1.351
+      "rank": 1.068
     },
     {
       "id": "e462367be38adbf9",
@@ -1568,7 +1674,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 1.348
+      "rank": 1.066
     },
     {
       "id": "594b78570a58d7f8",
@@ -1589,7 +1695,7 @@
       "labels": [
         "important"
       ],
-      "rank": 1.26
+      "rank": 0.996
     },
     {
       "id": "ef23ce7c6b888674",
@@ -1608,7 +1714,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 1.239
+      "rank": 0.979
     },
     {
       "id": "aa21764f8b92ee0b",
@@ -1627,7 +1733,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T11:22:38.822Z",
       "labels": [],
-      "rank": 1.211
+      "rank": 0.957
     },
     {
       "id": "f061645c7aa96587",
@@ -1647,7 +1753,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 1.202
+      "rank": 0.95
     },
     {
       "id": "ab9e50bf515c2f31",
@@ -1667,7 +1773,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T07:00:26.225Z",
       "labels": [],
-      "rank": 1.181
+      "rank": 0.933
     },
     {
       "id": "522784e822cb5075",
@@ -1686,7 +1792,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T11:22:38.822Z",
       "labels": [],
-      "rank": 1.17
+      "rank": 0.924
     },
     {
       "id": "395610435555f54b",
@@ -1705,7 +1811,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 1.144
+      "rank": 0.904
     },
     {
       "id": "b5ded3646b579c03",
@@ -1724,7 +1830,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 1.141
+      "rank": 0.901
     },
     {
       "id": "865e9b7a17067edd",
@@ -1746,7 +1852,7 @@
       "labels": [
         "important"
       ],
-      "rank": 1.118
+      "rank": 0.883
     },
     {
       "id": "d8e8d9067c217c4c",
@@ -1767,7 +1873,7 @@
       "labels": [
         "important"
       ],
-      "rank": 1.11
+      "rank": 0.878
     },
     {
       "id": "e6b5d5e5b0b645a8",
@@ -1786,7 +1892,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 1.093
+      "rank": 0.864
     },
     {
       "id": "8c2938359d34c4b0",
@@ -1805,7 +1911,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T11:22:38.822Z",
       "labels": [],
-      "rank": 1.075
+      "rank": 0.85
     },
     {
       "id": "ee7dbe58634772cf",
@@ -1824,7 +1930,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-27T19:43:23.470Z",
       "labels": [],
-      "rank": 1.027
+      "rank": 0.811
     },
     {
       "id": "a24939665b5636bd",
@@ -1843,7 +1949,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T07:00:26.225Z",
       "labels": [],
-      "rank": 0.951
+      "rank": 0.752
     },
     {
       "id": "577c5aa62caf9f5a",
@@ -1863,7 +1969,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-27T13:10:25.240Z",
       "labels": [],
-      "rank": 0.949
+      "rank": 0.75
     },
     {
       "id": "0f1ee0be9447fd03",
@@ -1883,7 +1989,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-27T19:43:23.470Z",
       "labels": [],
-      "rank": 0.896
+      "rank": 0.708
     },
     {
       "id": "ceb892929eaf4e09",
@@ -1902,7 +2008,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T01:03:05.819Z",
       "labels": [],
-      "rank": 0.853
+      "rank": 0.674
     },
     {
       "id": "24fdd34f544aa077",
@@ -1921,7 +2027,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 0.838
+      "rank": 0.662
     },
     {
       "id": "a7f60aba24dc3c28",
@@ -1943,7 +2049,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.787
+      "rank": 0.622
     },
     {
       "id": "d6ca66c397ee6c0d",
@@ -1964,7 +2070,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.786
+      "rank": 0.621
     },
     {
       "id": "b94970119c793178",
@@ -1983,7 +2089,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T17:13:56.886Z",
       "labels": [],
-      "rank": 0.774
+      "rank": 0.612
     },
     {
       "id": "9077f78836cda0a3",
@@ -2002,7 +2108,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 0.739
+      "rank": 0.584
     },
     {
       "id": "a5a3292bb060118e",
@@ -2021,7 +2127,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T07:00:26.225Z",
       "labels": [],
-      "rank": 0.738
+      "rank": 0.583
     },
     {
       "id": "546f584a089d6f5f",
@@ -2041,7 +2147,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T07:00:26.225Z",
       "labels": [],
-      "rank": 0.733
+      "rank": 0.579
     },
     {
       "id": "8722d42a12326b9f",
@@ -2060,7 +2166,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T17:13:56.886Z",
       "labels": [],
-      "rank": 0.73
+      "rank": 0.577
     },
     {
       "id": "1048b4170192570a",
@@ -2079,7 +2185,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-27T19:43:23.470Z",
       "labels": [],
-      "rank": 0.716
+      "rank": 0.566
     },
     {
       "id": "d681411f1cfbd0ad",
@@ -2101,7 +2207,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.694
+      "rank": 0.548
     },
     {
       "id": "71aef398ebb3046e",
@@ -2121,7 +2227,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-27T13:10:25.240Z",
       "labels": [],
-      "rank": 0.687
+      "rank": 0.543
     },
     {
       "id": "d026d5f2b16fe363",
@@ -2140,7 +2246,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T11:22:38.822Z",
       "labels": [],
-      "rank": 0.624
+      "rank": 0.493
     },
     {
       "id": "cff06b8babdd9715",
@@ -2159,7 +2265,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T07:00:26.225Z",
       "labels": [],
-      "rank": 0.616
+      "rank": 0.486
     },
     {
       "id": "6a21c6f1d84f6464",
@@ -2178,7 +2284,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T07:00:26.225Z",
       "labels": [],
-      "rank": 0.605
+      "rank": 0.478
     },
     {
       "id": "54939bf731f15cbc",
@@ -2198,7 +2304,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T11:22:38.822Z",
       "labels": [],
-      "rank": 0.6
+      "rank": 0.475
     },
     {
       "id": "b1ab56d0af5f0fa2",
@@ -2218,7 +2324,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T11:22:38.822Z",
       "labels": [],
-      "rank": 0.563
+      "rank": 0.445
     },
     {
       "id": "619d2e4d9f968ce6",
@@ -2238,7 +2344,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T11:22:38.822Z",
       "labels": [],
-      "rank": 0.563
+      "rank": 0.445
     },
     {
       "id": "1710eb37c656ce8d",
@@ -2257,7 +2363,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 0.53
+      "rank": 0.419
     },
     {
       "id": "8d31e4d386c14b22",
@@ -2276,7 +2382,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 0.525
+      "rank": 0.415
     },
     {
       "id": "21c4d14e6093b1ff",
@@ -2295,7 +2401,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T11:22:38.822Z",
       "labels": [],
-      "rank": 0.525
+      "rank": 0.415
     },
     {
       "id": "fddc2f1eff37060e",
@@ -2314,7 +2420,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-27T19:43:23.470Z",
       "labels": [],
-      "rank": 0.52
+      "rank": 0.411
     },
     {
       "id": "635641b17f21285b",
@@ -2334,7 +2440,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T11:22:38.822Z",
       "labels": [],
-      "rank": 0.507
+      "rank": 0.4
     },
     {
       "id": "6b145269f384edd5",
@@ -2353,7 +2459,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-27T05:39:58.596Z",
       "labels": [],
-      "rank": 0.495
+      "rank": 0.392
     },
     {
       "id": "9c9c4fc8156d7afc",
@@ -2375,7 +2481,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.486
+      "rank": 0.384
     },
     {
       "id": "550838734524cd35",
@@ -2397,7 +2503,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.476
+      "rank": 0.376
     },
     {
       "id": "fd1532bd72bed68c",
@@ -2418,7 +2524,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.474
+      "rank": 0.375
     },
     {
       "id": "04d60ef07a5495ab",
@@ -2437,7 +2543,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 0.461
+      "rank": 0.364
     },
     {
       "id": "dd8a7e0f914109ec",
@@ -2459,7 +2565,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.46
+      "rank": 0.364
     },
     {
       "id": "6f831927b35d7d0c",
@@ -2479,7 +2585,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 0.446
+      "rank": 0.352
     },
     {
       "id": "16fc53a67e13b8a2",
@@ -2500,7 +2606,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.412
+      "rank": 0.325
     },
     {
       "id": "98d6b11e0d4de913",
@@ -2519,7 +2625,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-27T19:43:23.470Z",
       "labels": [],
-      "rank": 0.408
+      "rank": 0.322
     },
     {
       "id": "1ac3745ea724d923",
@@ -2538,7 +2644,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-27T19:43:23.470Z",
       "labels": [],
-      "rank": 0.392
+      "rank": 0.31
     },
     {
       "id": "11b9246dd0deafc4",
@@ -2558,7 +2664,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-29T07:00:26.225Z",
       "labels": [],
-      "rank": 0.391
+      "rank": 0.309
     },
     {
       "id": "4d00409c33c89518",
@@ -2578,7 +2684,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T01:09:08.135Z",
       "labels": [],
-      "rank": 0.381
+      "rank": 0.301
     },
     {
       "id": "cba9a4f4f7ff15f1",
@@ -2597,7 +2703,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T21:46:27.159Z",
       "labels": [],
-      "rank": 0.379
+      "rank": 0.3
     },
     {
       "id": "55b0486606adfe6a",
@@ -2616,7 +2722,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T17:39:38.211Z",
       "labels": [],
-      "rank": 0.376
+      "rank": 0.297
     },
     {
       "id": "27dbe8f307d35b28",
@@ -2638,7 +2744,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.373
+      "rank": 0.295
     },
     {
       "id": "fc0b80cb7d7c5bda",
@@ -2657,7 +2763,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T21:46:27.159Z",
       "labels": [],
-      "rank": 0.373
+      "rank": 0.295
     },
     {
       "id": "555a67047e05af7f",
@@ -2676,7 +2782,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 0.366
+      "rank": 0.289
     },
     {
       "id": "ed76c0b96ecda009",
@@ -2697,7 +2803,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.353
+      "rank": 0.279
     },
     {
       "id": "d7a12fe7d65c6653",
@@ -2716,7 +2822,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T17:39:38.211Z",
       "labels": [],
-      "rank": 0.351
+      "rank": 0.277
     },
     {
       "id": "43919d176085cc62",
@@ -2737,7 +2843,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.323
+      "rank": 0.255
     },
     {
       "id": "23d1dfaaf35888b5",
@@ -2757,7 +2863,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T01:09:08.135Z",
       "labels": [],
-      "rank": 0.314
+      "rank": 0.248
     },
     {
       "id": "1d44daba58125fce",
@@ -2777,7 +2883,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T01:09:08.135Z",
       "labels": [],
-      "rank": 0.313
+      "rank": 0.248
     },
     {
       "id": "c95cdd6caf15e292",
@@ -2796,7 +2902,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T09:52:48.746Z",
       "labels": [],
-      "rank": 0.306
+      "rank": 0.242
     },
     {
       "id": "4df3865421d1fbcf",
@@ -2818,7 +2924,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.302
+      "rank": 0.239
     },
     {
       "id": "a6001367cfe0bbfe",
@@ -2837,7 +2943,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-27T05:39:58.596Z",
       "labels": [],
-      "rank": 0.301
+      "rank": 0.238
     },
     {
       "id": "76ae0a6247fe05a8",
@@ -2856,7 +2962,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T17:39:38.211Z",
       "labels": [],
-      "rank": 0.291
+      "rank": 0.23
     },
     {
       "id": "44467a471a100c55",
@@ -2876,7 +2982,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-27T05:39:58.596Z",
       "labels": [],
-      "rank": 0.272
+      "rank": 0.215
     },
     {
       "id": "13946ecf50027dc9",
@@ -2896,7 +3002,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-27T13:10:25.240Z",
       "labels": [],
-      "rank": 0.231
+      "rank": 0.183
     },
     {
       "id": "260bd2193ea02726",
@@ -2916,7 +3022,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T17:39:38.211Z",
       "labels": [],
-      "rank": 0.23
+      "rank": 0.182
     },
     {
       "id": "1ade9793ca892de8",
@@ -2935,7 +3041,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T22:24:09.503Z",
       "labels": [],
-      "rank": 0.227
+      "rank": 0.18
     },
     {
       "id": "10f1a0bf5879217a",
@@ -2954,7 +3060,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-28T11:22:38.822Z",
       "labels": [],
-      "rank": 0.221
+      "rank": 0.175
     },
     {
       "id": "c29ce0efef089af1",
@@ -2973,7 +3079,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T01:09:08.135Z",
       "labels": [],
-      "rank": 0.215
+      "rank": 0.17
     },
     {
       "id": "b22f0f4dfc6cc722",
@@ -2992,7 +3098,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T17:39:38.211Z",
       "labels": [],
-      "rank": 0.211
+      "rank": 0.167
     },
     {
       "id": "9f12aa9d7ffb067b",
@@ -3012,7 +3118,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T09:52:48.746Z",
       "labels": [],
-      "rank": 0.208
+      "rank": 0.164
     },
     {
       "id": "ed83923066fc78e7",
@@ -3032,7 +3138,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T18:41:52.680Z",
       "labels": [],
-      "rank": 0.196
+      "rank": 0.155
     },
     {
       "id": "2f7888b38015f388",
@@ -3051,7 +3157,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T18:41:52.680Z",
       "labels": [],
-      "rank": 0.193
+      "rank": 0.152
     },
     {
       "id": "4f2ac1f041582053",
@@ -3070,7 +3176,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T18:41:52.680Z",
       "labels": [],
-      "rank": 0.188
+      "rank": 0.149
     },
     {
       "id": "9bf8fb8f2306c551",
@@ -3089,7 +3195,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T21:46:27.159Z",
       "labels": [],
-      "rank": 0.169
+      "rank": 0.134
     },
     {
       "id": "a32d39abb7d49c7c",
@@ -3111,7 +3217,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.169
+      "rank": 0.133
     },
     {
       "id": "5e31cf1b44239b16",
@@ -3130,7 +3236,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T18:41:52.680Z",
       "labels": [],
-      "rank": 0.158
+      "rank": 0.125
     },
     {
       "id": "dc4c35e1a343f4bf",
@@ -3149,7 +3255,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T01:09:08.135Z",
       "labels": [],
-      "rank": 0.155
+      "rank": 0.122
     },
     {
       "id": "f57779c6b1aa0228",
@@ -3168,7 +3274,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T01:09:08.135Z",
       "labels": [],
-      "rank": 0.152
+      "rank": 0.12
     },
     {
       "id": "a4eac8afee67149f",
@@ -3187,7 +3293,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-27T05:39:58.596Z",
       "labels": [],
-      "rank": 0.152
+      "rank": 0.12
     },
     {
       "id": "54aa07f0317fbc52",
@@ -3207,7 +3313,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.149
+      "rank": 0.118
     },
     {
       "id": "55db88c86261f187",
@@ -3226,7 +3332,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T18:41:52.680Z",
       "labels": [],
-      "rank": 0.14
+      "rank": 0.111
     },
     {
       "id": "8fa88aba7f82266a",
@@ -3245,7 +3351,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T21:46:27.159Z",
       "labels": [],
-      "rank": 0.135
+      "rank": 0.107
     },
     {
       "id": "e1d75e375dd75427",
@@ -3265,7 +3371,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T17:39:38.211Z",
       "labels": [],
-      "rank": 0.135
+      "rank": 0.107
     },
     {
       "id": "28d6296fcf06ccad",
@@ -3287,7 +3393,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.125
+      "rank": 0.099
     },
     {
       "id": "62eea42033cc6eb2",
@@ -3306,7 +3412,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T18:41:52.680Z",
       "labels": [],
-      "rank": 0.125
+      "rank": 0.099
     },
     {
       "id": "59d5a3eff443e747",
@@ -3326,7 +3432,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T01:18:23.667Z",
       "labels": [],
-      "rank": 0.116
+      "rank": 0.092
     },
     {
       "id": "4f51a83d38add7bd",
@@ -3345,7 +3451,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T01:18:23.667Z",
       "labels": [],
-      "rank": 0.114
+      "rank": 0.09
     },
     {
       "id": "ae86a815a58b4851",
@@ -3365,7 +3471,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.111
+      "rank": 0.088
     },
     {
       "id": "b37816112f406033",
@@ -3384,7 +3490,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T01:18:23.667Z",
       "labels": [],
-      "rank": 0.107
+      "rank": 0.085
     },
     {
       "id": "e0030dd62824cdaa",
@@ -3404,7 +3510,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T18:41:52.680Z",
       "labels": [],
-      "rank": 0.107
+      "rank": 0.084
     },
     {
       "id": "eedf44237f0775a9",
@@ -3424,7 +3530,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T21:46:27.159Z",
       "labels": [],
-      "rank": 0.102
+      "rank": 0.081
     },
     {
       "id": "387e9364dd0db1c0",
@@ -3445,7 +3551,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.101
+      "rank": 0.08
     },
     {
       "id": "307c47905bbb1bd7",
@@ -3464,7 +3570,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-27T13:10:25.240Z",
       "labels": [],
-      "rank": 0.1
+      "rank": 0.079
     },
     {
       "id": "3ac06279d1eff6a1",
@@ -3485,7 +3591,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.097
+      "rank": 0.077
     },
     {
       "id": "11efaa36c28f711b",
@@ -3504,7 +3610,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T18:41:52.680Z",
       "labels": [],
-      "rank": 0.095
+      "rank": 0.075
     },
     {
       "id": "6cf65b4ea4cd774c",
@@ -3523,7 +3629,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.093
+      "rank": 0.073
     },
     {
       "id": "030bc2c4c896d301",
@@ -3542,7 +3648,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.092
+      "rank": 0.073
     },
     {
       "id": "9f6383170442c471",
@@ -3562,7 +3668,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T01:09:08.135Z",
       "labels": [],
-      "rank": 0.091
+      "rank": 0.072
     },
     {
       "id": "95c68ee570180913",
@@ -3581,7 +3687,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T01:18:23.667Z",
       "labels": [],
-      "rank": 0.09
+      "rank": 0.071
     },
     {
       "id": "ed787b9694994ef7",
@@ -3602,7 +3708,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.088
+      "rank": 0.07
     },
     {
       "id": "f552b73656aed3e7",
@@ -3621,7 +3727,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-27T05:39:58.596Z",
       "labels": [],
-      "rank": 0.087
+      "rank": 0.069
     },
     {
       "id": "a1fa4feb96a2c9f4",
@@ -3642,7 +3748,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.086
+      "rank": 0.068
     },
     {
       "id": "fb15889a611c17ba",
@@ -3661,7 +3767,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T21:46:27.159Z",
       "labels": [],
-      "rank": 0.085
+      "rank": 0.067
     },
     {
       "id": "634cdff1e0778e35",
@@ -3682,7 +3788,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.083
+      "rank": 0.066
     },
     {
       "id": "57d7b2fa05f73d66",
@@ -3701,7 +3807,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T18:41:52.680Z",
       "labels": [],
-      "rank": 0.082
+      "rank": 0.065
     },
     {
       "id": "159039f440afe7f6",
@@ -3723,7 +3829,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.079
+      "rank": 0.063
     },
     {
       "id": "6d367b67e29680b0",
@@ -3742,7 +3848,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.079
+      "rank": 0.062
     },
     {
       "id": "dcbc9ddfd9c7a9b1",
@@ -3761,7 +3867,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T17:39:38.211Z",
       "labels": [],
-      "rank": 0.079
+      "rank": 0.062
     },
     {
       "id": "f179929865de4f74",
@@ -3781,7 +3887,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T09:52:48.746Z",
       "labels": [],
-      "rank": 0.075
+      "rank": 0.06
     },
     {
       "id": "83de79c271563e54",
@@ -3800,7 +3906,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.075
+      "rank": 0.059
     },
     {
       "id": "d2d3b7129bf97ec3",
@@ -3819,7 +3925,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.074
+      "rank": 0.059
     },
     {
       "id": "1b4114ac26e3d015",
@@ -3838,7 +3944,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.073
+      "rank": 0.058
     },
     {
       "id": "bf20d7d609998c10",
@@ -3857,7 +3963,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.072
+      "rank": 0.057
     },
     {
       "id": "8d83c6f157babb31",
@@ -3878,7 +3984,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.072
+      "rank": 0.057
     },
     {
       "id": "caf11fb46704aa2d",
@@ -3899,7 +4005,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.072
+      "rank": 0.057
     },
     {
       "id": "8f647df38faaf3da",
@@ -3918,7 +4024,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.071
+      "rank": 0.056
     },
     {
       "id": "0ab801a7b36f8451",
@@ -3938,7 +4044,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T01:26:41.298Z",
       "labels": [],
-      "rank": 0.07
+      "rank": 0.056
     },
     {
       "id": "7961b417b7e529af",
@@ -3959,7 +4065,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.07
+      "rank": 0.055
     },
     {
       "id": "b9c54f3e4514f206",
@@ -3980,7 +4086,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.069
+      "rank": 0.054
     },
     {
       "id": "0421ea39a5d6d62a",
@@ -4000,7 +4106,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T20:39:29.316Z",
       "labels": [],
-      "rank": 0.068
+      "rank": 0.054
     },
     {
       "id": "a7524814d28b6aa7",
@@ -4019,7 +4125,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T20:39:29.316Z",
       "labels": [],
-      "rank": 0.068
+      "rank": 0.053
     },
     {
       "id": "fa035a94507ef2b4",
@@ -4040,7 +4146,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.067
+      "rank": 0.053
     },
     {
       "id": "0e5fb84ff8cfc171",
@@ -4059,7 +4165,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.066
+      "rank": 0.052
     },
     {
       "id": "e7867a6df531239f",
@@ -4079,7 +4185,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.064
+      "rank": 0.05
     },
     {
       "id": "a2b4d40c2b165209",
@@ -4098,7 +4204,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T01:26:41.298Z",
       "labels": [],
-      "rank": 0.062
+      "rank": 0.049
     },
     {
       "id": "22c048dda326a42b",
@@ -4117,7 +4223,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.06
+      "rank": 0.048
     },
     {
       "id": "d398d128310be867",
@@ -4136,7 +4242,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T20:39:29.316Z",
       "labels": [],
-      "rank": 0.059
+      "rank": 0.046
     },
     {
       "id": "f73cadd1f18e511a",
@@ -4157,7 +4263,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.058
+      "rank": 0.046
     },
     {
       "id": "c5422d67a938a2f0",
@@ -4176,7 +4282,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.057
+      "rank": 0.045
     },
     {
       "id": "9160d05c2d995356",
@@ -4195,7 +4301,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T20:39:29.316Z",
       "labels": [],
-      "rank": 0.056
+      "rank": 0.045
     },
     {
       "id": "cba8da7cafae6eca",
@@ -4214,7 +4320,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.054
+      "rank": 0.043
     },
     {
       "id": "8426a1b67f6dce7d",
@@ -4235,7 +4341,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.054
+      "rank": 0.043
     },
     {
       "id": "e1e483354d52a5de",
@@ -4254,7 +4360,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.054
+      "rank": 0.043
     },
     {
       "id": "12b229bd67840bb8",
@@ -4276,7 +4382,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.054
+      "rank": 0.043
     },
     {
       "id": "927da67897b68639",
@@ -4298,7 +4404,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.054
+      "rank": 0.043
     },
     {
       "id": "de6c31ff4625ffdb",
@@ -4320,7 +4426,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.053
+      "rank": 0.042
     },
     {
       "id": "1dbe473a80561a27",
@@ -4339,7 +4445,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T13:43:09.609Z",
       "labels": [],
-      "rank": 0.053
+      "rank": 0.042
     },
     {
       "id": "d4896ba89d60b0cf",
@@ -4358,7 +4464,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T20:39:29.316Z",
       "labels": [],
-      "rank": 0.052
+      "rank": 0.041
     },
     {
       "id": "f893644184d81873",
@@ -4377,7 +4483,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T01:26:41.298Z",
       "labels": [],
-      "rank": 0.052
+      "rank": 0.041
     },
     {
       "id": "1f9520342a318d4c",
@@ -4396,7 +4502,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.052
+      "rank": 0.041
     },
     {
       "id": "16e0a92a1c6ccd32",
@@ -4416,7 +4522,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.052
+      "rank": 0.041
     },
     {
       "id": "aa348ae1e40dca92",
@@ -4435,7 +4541,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T01:18:23.667Z",
       "labels": [],
-      "rank": 0.052
+      "rank": 0.041
     },
     {
       "id": "2886c86e0ace814d",
@@ -4455,7 +4561,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.049
+      "rank": 0.039
     },
     {
       "id": "1d9714cc59c3b830",
@@ -4474,7 +4580,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T10:25:48.032Z",
       "labels": [],
-      "rank": 0.049
+      "rank": 0.039
     },
     {
       "id": "8d4483d5f38ecf60",
@@ -4493,7 +4599,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.049
+      "rank": 0.039
     },
     {
       "id": "a8f7dfc4bab69562",
@@ -4512,7 +4618,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T20:39:29.316Z",
       "labels": [],
-      "rank": 0.048
+      "rank": 0.038
     },
     {
       "id": "9972cd28f95abc14",
@@ -4534,7 +4640,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.048
+      "rank": 0.038
     },
     {
       "id": "cf17f3dae6a995f7",
@@ -4556,7 +4662,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.047
+      "rank": 0.037
     },
     {
       "id": "2b56bbb76b0cd96d",
@@ -4578,7 +4684,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.047
+      "rank": 0.037
     },
     {
       "id": "ea938a8a6c71a6a1",
@@ -4599,7 +4705,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.047
+      "rank": 0.037
     },
     {
       "id": "99ec53bf44ee539b",
@@ -4621,7 +4727,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.047
+      "rank": 0.037
     },
     {
       "id": "ed2097822f3c2dd6",
@@ -4643,7 +4749,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.047
+      "rank": 0.037
     },
     {
       "id": "d66dbb74388a32e7",
@@ -4663,7 +4769,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T18:41:52.680Z",
       "labels": [],
-      "rank": 0.047
+      "rank": 0.037
     },
     {
       "id": "dfdb11271cb6fc12",
@@ -4683,7 +4789,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.047
+      "rank": 0.037
     },
     {
       "id": "b10eee39ed43a75b",
@@ -4702,7 +4808,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T01:09:08.135Z",
       "labels": [],
-      "rank": 0.046
+      "rank": 0.037
     },
     {
       "id": "ef059b55ee808069",
@@ -4721,7 +4827,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.045
+      "rank": 0.036
     },
     {
       "id": "125d0cdcc3b26254",
@@ -4740,7 +4846,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T10:25:48.032Z",
       "labels": [],
-      "rank": 0.045
+      "rank": 0.035
     },
     {
       "id": "cc9c86a87b9f5201",
@@ -4760,7 +4866,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.044
+      "rank": 0.035
     },
     {
       "id": "bc5ac5f251f83bf9",
@@ -4781,7 +4887,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.044
+      "rank": 0.035
     },
     {
       "id": "a723f5ee37698ecd",
@@ -4800,7 +4906,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T20:39:29.316Z",
       "labels": [],
-      "rank": 0.043
+      "rank": 0.034
     },
     {
       "id": "b4d02b51c3276756",
@@ -4819,7 +4925,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T01:09:08.135Z",
       "labels": [],
-      "rank": 0.042
+      "rank": 0.033
     },
     {
       "id": "c83ad88e1362056e",
@@ -4839,7 +4945,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.042
+      "rank": 0.033
     },
     {
       "id": "1f2a872a86babf6f",
@@ -4858,7 +4964,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T05:56:59.460Z",
       "labels": [],
-      "rank": 0.042
+      "rank": 0.033
     },
     {
       "id": "e3459f7714b3dabe",
@@ -4877,7 +4983,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T13:43:09.609Z",
       "labels": [],
-      "rank": 0.042
+      "rank": 0.033
     },
     {
       "id": "921e8d36035be3c1",
@@ -4896,7 +5002,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T01:26:41.298Z",
       "labels": [],
-      "rank": 0.042
+      "rank": 0.033
     },
     {
       "id": "6d2817ba7661a1a6",
@@ -4916,7 +5022,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.04
+      "rank": 0.032
     },
     {
       "id": "11af01232ac10b2f",
@@ -4938,7 +5044,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.04
+      "rank": 0.032
     },
     {
       "id": "5d1afeb3c0da72cf",
@@ -4958,7 +5064,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.04
+      "rank": 0.032
     },
     {
       "id": "a69e19d160c2a3d8",
@@ -4979,7 +5085,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.04
+      "rank": 0.032
     },
     {
       "id": "8301f0fa3472cc29",
@@ -4999,7 +5105,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T05:56:59.460Z",
       "labels": [],
-      "rank": 0.039
+      "rank": 0.031
     },
     {
       "id": "817f3317d116ac41",
@@ -5020,7 +5126,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.038
+      "rank": 0.03
     },
     {
       "id": "ee6148cbe123ce98",
@@ -5039,7 +5145,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T13:43:09.609Z",
       "labels": [],
-      "rank": 0.037
+      "rank": 0.029
     },
     {
       "id": "ea0a5cfaebe23fe3",
@@ -5058,7 +5164,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.037
+      "rank": 0.029
     },
     {
       "id": "05b4320b4b5f3f7d",
@@ -5079,7 +5185,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.036
+      "rank": 0.029
     },
     {
       "id": "4f0b7b28fbf81576",
@@ -5099,7 +5205,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.036
+      "rank": 0.028
     },
     {
       "id": "d1de6f71c32c5bac",
@@ -5118,7 +5224,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.035
+      "rank": 0.028
     },
     {
       "id": "90ff7074645577bb",
@@ -5138,7 +5244,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T05:56:59.460Z",
       "labels": [],
-      "rank": 0.035
+      "rank": 0.028
     },
     {
       "id": "87e74d507792fa01",
@@ -5158,7 +5264,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-26T17:39:38.211Z",
       "labels": [],
-      "rank": 0.035
+      "rank": 0.028
     },
     {
       "id": "ca3a8ee825806317",
@@ -5178,7 +5284,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T05:56:59.460Z",
       "labels": [],
-      "rank": 0.035
+      "rank": 0.028
     },
     {
       "id": "b7a021483c3a48cf",
@@ -5197,7 +5303,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.033
+      "rank": 0.026
     },
     {
       "id": "6c04f1d75921f796",
@@ -5216,7 +5322,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T16:43:07.983Z",
       "labels": [],
-      "rank": 0.033
+      "rank": 0.026
     },
     {
       "id": "47ee5c7a801b4c8d",
@@ -5238,7 +5344,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.032
+      "rank": 0.026
     },
     {
       "id": "9bfd51d250b31312",
@@ -5257,7 +5363,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T13:43:09.609Z",
       "labels": [],
-      "rank": 0.031
+      "rank": 0.025
     },
     {
       "id": "432582de306ca7f2",
@@ -5277,7 +5383,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T13:43:09.609Z",
       "labels": [],
-      "rank": 0.031
+      "rank": 0.025
     },
     {
       "id": "c6aedf67deb04fc6",
@@ -5296,7 +5402,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T01:26:41.298Z",
       "labels": [],
-      "rank": 0.031
+      "rank": 0.025
     },
     {
       "id": "2861dbab71dff3fa",
@@ -5315,7 +5421,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.031
+      "rank": 0.025
     },
     {
       "id": "7b480c91428fe5a7",
@@ -5334,7 +5440,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.031
+      "rank": 0.024
     },
     {
       "id": "7f261ffd7950021b",
@@ -5357,7 +5463,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.03
+      "rank": 0.024
     },
     {
       "id": "a9332cfb44adea5b",
@@ -5376,7 +5482,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.03
+      "rank": 0.024
     },
     {
       "id": "2b54b79156e88d5c",
@@ -5396,7 +5502,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T05:56:59.460Z",
       "labels": [],
-      "rank": 0.03
+      "rank": 0.024
     },
     {
       "id": "cc5cb1123ac31cf7",
@@ -5415,7 +5521,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T13:43:09.609Z",
       "labels": [],
-      "rank": 0.029
+      "rank": 0.023
     },
     {
       "id": "1d5c685be1a29c3d",
@@ -5434,7 +5540,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.029
+      "rank": 0.023
     },
     {
       "id": "ca38dfe0e5b295ad",
@@ -5453,7 +5559,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T05:56:59.460Z",
       "labels": [],
-      "rank": 0.029
+      "rank": 0.023
     },
     {
       "id": "aeb6ccc70b9b6bc6",
@@ -5472,7 +5578,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.029
+      "rank": 0.023
     },
     {
       "id": "cc61d6e21455428f",
@@ -5494,7 +5600,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.029
+      "rank": 0.023
     },
     {
       "id": "397286a7bf30f706",
@@ -5513,7 +5619,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T01:18:23.667Z",
       "labels": [],
-      "rank": 0.029
+      "rank": 0.023
     },
     {
       "id": "ef7d4dbb02720c08",
@@ -5532,7 +5638,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.029
+      "rank": 0.023
     },
     {
       "id": "0528f9c21a41cf1a",
@@ -5552,7 +5658,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T05:56:59.460Z",
       "labels": [],
-      "rank": 0.029
+      "rank": 0.023
     },
     {
       "id": "70a7f415bdebcc83",
@@ -5574,7 +5680,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.029
+      "rank": 0.023
     },
     {
       "id": "e26d9147e3ed4b1f",
@@ -5594,7 +5700,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T13:43:09.609Z",
       "labels": [],
-      "rank": 0.028
+      "rank": 0.022
     },
     {
       "id": "0fb05fe4c4ecc4aa",
@@ -5613,7 +5719,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T16:43:07.983Z",
       "labels": [],
-      "rank": 0.028
+      "rank": 0.022
     },
     {
       "id": "b175221c2e05edff",
@@ -5632,7 +5738,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T20:39:29.316Z",
       "labels": [],
-      "rank": 0.028
+      "rank": 0.022
     },
     {
       "id": "47c5920573ce3883",
@@ -5652,7 +5758,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.028
+      "rank": 0.022
     },
     {
       "id": "47c8b3394061b9a3",
@@ -5671,7 +5777,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T20:39:29.316Z",
       "labels": [],
-      "rank": 0.027
+      "rank": 0.022
     },
     {
       "id": "accfebce9b9418be",
@@ -5690,7 +5796,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T13:43:09.609Z",
       "labels": [],
-      "rank": 0.027
+      "rank": 0.021
     },
     {
       "id": "8455acfc2b4fb9c6",
@@ -5709,7 +5815,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T01:18:23.667Z",
       "labels": [],
-      "rank": 0.027
+      "rank": 0.021
     },
     {
       "id": "9fc23ffe2d5d6cc7",
@@ -5730,7 +5836,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.027
+      "rank": 0.021
     },
     {
       "id": "aa1dd6c76df43bd7",
@@ -5752,7 +5858,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.026
+      "rank": 0.021
     },
     {
       "id": "353ec62059fd87fd",
@@ -5773,7 +5879,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.026
+      "rank": 0.02
     },
     {
       "id": "4bbe669aa5c4cb9c",
@@ -5792,7 +5898,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T01:26:41.298Z",
       "labels": [],
-      "rank": 0.026
+      "rank": 0.02
     },
     {
       "id": "cd8a3e5832699589",
@@ -5814,7 +5920,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.026
+      "rank": 0.02
     },
     {
       "id": "c9d64ce30dbbe0cf",
@@ -5833,7 +5939,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T05:56:59.460Z",
       "labels": [],
-      "rank": 0.025
+      "rank": 0.02
     },
     {
       "id": "a43f31c48af5f267",
@@ -5852,7 +5958,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.025
+      "rank": 0.02
     },
     {
       "id": "568d67e6a0a608d7",
@@ -5871,7 +5977,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T16:43:07.983Z",
       "labels": [],
-      "rank": 0.025
+      "rank": 0.02
     },
     {
       "id": "fd53a814b1e8f979",
@@ -5890,7 +5996,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T16:43:07.983Z",
       "labels": [],
-      "rank": 0.025
+      "rank": 0.019
     },
     {
       "id": "a3020c32e9040e65",
@@ -5909,7 +6015,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.024
+      "rank": 0.019
     },
     {
       "id": "c09cfb7e94893f4f",
@@ -5928,7 +6034,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T01:18:23.667Z",
       "labels": [],
-      "rank": 0.024
+      "rank": 0.019
     },
     {
       "id": "b25b0c7bdc80fdef",
@@ -5947,7 +6053,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T01:26:41.298Z",
       "labels": [],
-      "rank": 0.024
+      "rank": 0.019
     },
     {
       "id": "0a59669c855c2eac",
@@ -5968,7 +6074,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.024
+      "rank": 0.019
     },
     {
       "id": "4df21df891e249af",
@@ -5987,7 +6093,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T16:43:07.983Z",
       "labels": [],
-      "rank": 0.023
+      "rank": 0.018
     },
     {
       "id": "83d30b4ca2c003ac",
@@ -6008,7 +6114,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.022
+      "rank": 0.018
     },
     {
       "id": "6d7f51d51a1dc086",
@@ -6029,7 +6135,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.022
+      "rank": 0.017
     },
     {
       "id": "6944f04f6d4900af",
@@ -6048,7 +6154,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.021
+      "rank": 0.017
     },
     {
       "id": "6a204b9f7d4ec3e1",
@@ -6067,7 +6173,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T06:41:02.541Z",
       "labels": [],
-      "rank": 0.021
+      "rank": 0.017
     },
     {
       "id": "3b8ef5f7eb3c14fb",
@@ -6086,7 +6192,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T10:25:48.032Z",
       "labels": [],
-      "rank": 0.021
+      "rank": 0.017
     },
     {
       "id": "4c66e0b85ebe4730",
@@ -6107,7 +6213,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.021
+      "rank": 0.017
     },
     {
       "id": "621fffd28b4c0751",
@@ -6128,7 +6234,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.021
+      "rank": 0.016
     },
     {
       "id": "20c8fe844bd16de6",
@@ -6149,7 +6255,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.021
+      "rank": 0.016
     },
     {
       "id": "515dc3851df48177",
@@ -6170,7 +6276,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.021
+      "rank": 0.016
     },
     {
       "id": "fe85257f61fee9d4",
@@ -6189,7 +6295,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T13:43:09.609Z",
       "labels": [],
-      "rank": 0.021
+      "rank": 0.016
     },
     {
       "id": "8623c0de10b7b597",
@@ -6208,7 +6314,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T16:43:07.983Z",
       "labels": [],
-      "rank": 0.02
+      "rank": 0.016
     },
     {
       "id": "142ae81a65ef7e6e",
@@ -6227,7 +6333,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T16:43:07.983Z",
       "labels": [],
-      "rank": 0.02
+      "rank": 0.016
     },
     {
       "id": "73ecc1a3f7292093",
@@ -6246,7 +6352,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T06:41:02.541Z",
       "labels": [],
-      "rank": 0.02
+      "rank": 0.015
     },
     {
       "id": "a721a295ca1ede2d",
@@ -6265,7 +6371,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T05:56:59.460Z",
       "labels": [],
-      "rank": 0.019
+      "rank": 0.015
     },
     {
       "id": "4067f15b5d57535d",
@@ -6284,7 +6390,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T01:26:41.298Z",
       "labels": [],
-      "rank": 0.019
+      "rank": 0.015
     },
     {
       "id": "27cc86e273bafb5d",
@@ -6303,7 +6409,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.019
+      "rank": 0.015
     },
     {
       "id": "f3f3be545e9648fe",
@@ -6322,7 +6428,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.018
+      "rank": 0.015
     },
     {
       "id": "936530825d2ea610",
@@ -6341,7 +6447,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T16:43:07.983Z",
       "labels": [],
-      "rank": 0.018
+      "rank": 0.014
     },
     {
       "id": "80fad2774f5cd4ab",
@@ -6360,7 +6466,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T01:26:41.298Z",
       "labels": [],
-      "rank": 0.018
+      "rank": 0.014
     },
     {
       "id": "fa2c2fbdf20bf55d",
@@ -6379,7 +6485,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.018
+      "rank": 0.014
     },
     {
       "id": "b441cd3bb9720430",
@@ -6398,7 +6504,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T16:43:07.983Z",
       "labels": [],
-      "rank": 0.018
+      "rank": 0.014
     },
     {
       "id": "2a37ba5cedea0298",
@@ -6417,7 +6523,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.018
+      "rank": 0.014
     },
     {
       "id": "c0efd3bb69fc754a",
@@ -6436,7 +6542,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.018
+      "rank": 0.014
     },
     {
       "id": "45ab4a78c210e09b",
@@ -6456,7 +6562,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-25T10:25:48.032Z",
       "labels": [],
-      "rank": 0.017
+      "rank": 0.014
     },
     {
       "id": "83ded02c4e455fb5",
@@ -6477,7 +6583,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.017
+      "rank": 0.014
     },
     {
       "id": "9f0f4ea23ff1c34e",
@@ -6499,7 +6605,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.017
+      "rank": 0.014
     },
     {
       "id": "28d968d7b7b008c0",
@@ -6518,7 +6624,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-22T16:43:07.983Z",
       "labels": [],
-      "rank": 0.017
+      "rank": 0.013
     },
     {
       "id": "b72c0c3e13e5b1c9",
@@ -6538,7 +6644,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.016
+      "rank": 0.013
     },
     {
       "id": "58c1c5882ea3e648",
@@ -6558,7 +6664,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.016
+      "rank": 0.013
     },
     {
       "id": "36f9c5d3a1cebca9",
@@ -6578,7 +6684,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.016
+      "rank": 0.013
     },
     {
       "id": "12229b52f80f81a9",
@@ -6597,7 +6703,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T06:41:02.541Z",
       "labels": [],
-      "rank": 0.016
+      "rank": 0.012
     },
     {
       "id": "a1a890e0b687450f",
@@ -6616,7 +6722,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.015
+      "rank": 0.012
     },
     {
       "id": "50c18b99e2fdf54e",
@@ -6635,7 +6741,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.015
+      "rank": 0.012
     },
     {
       "id": "b09a27de8a9ed7f2",
@@ -6654,7 +6760,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.015
+      "rank": 0.012
     },
     {
       "id": "4a97644a0742d300",
@@ -6674,7 +6780,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.014
+      "rank": 0.011
     },
     {
       "id": "9705c15bfffbd113",
@@ -6694,7 +6800,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.014
+      "rank": 0.011
     },
     {
       "id": "33574f69e792dabd",
@@ -6713,7 +6819,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T06:41:02.541Z",
       "labels": [],
-      "rank": 0.014
+      "rank": 0.011
     },
     {
       "id": "93b81fb35a5e4aab",
@@ -6732,7 +6838,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T06:41:02.541Z",
       "labels": [],
-      "rank": 0.014
+      "rank": 0.011
     },
     {
       "id": "dc7abe2ad90a9147",
@@ -6751,7 +6857,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T06:41:02.541Z",
       "labels": [],
-      "rank": 0.014
+      "rank": 0.011
     },
     {
       "id": "4b502bee879edf96",
@@ -6770,7 +6876,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.014
+      "rank": 0.011
     },
     {
       "id": "beabcd4d735eb0f7",
@@ -6789,7 +6895,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T06:41:02.541Z",
       "labels": [],
-      "rank": 0.014
+      "rank": 0.011
     },
     {
       "id": "d7185ea5b9e127b4",
@@ -6808,7 +6914,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.014
+      "rank": 0.011
     },
     {
       "id": "10f7e4f30134d3fe",
@@ -6827,7 +6933,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.014
+      "rank": 0.011
     },
     {
       "id": "93e712a3739f5a45",
@@ -6847,7 +6953,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.014
+      "rank": 0.011
     },
     {
       "id": "7ffa6156e45100d8",
@@ -6867,7 +6973,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T05:56:59.460Z",
       "labels": [],
-      "rank": 0.014
+      "rank": 0.011
     },
     {
       "id": "72623fe1941334da",
@@ -6886,7 +6992,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.013
+      "rank": 0.011
     },
     {
       "id": "4360dd8480909185",
@@ -6905,7 +7011,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.013
+      "rank": 0.011
     },
     {
       "id": "cc835413148162f8",
@@ -6924,7 +7030,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.013
+      "rank": 0.011
     },
     {
       "id": "996a2b0ffaad8494",
@@ -6945,7 +7051,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.013
+      "rank": 0.011
     },
     {
       "id": "ef83dc53c96516fa",
@@ -6964,7 +7070,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.013
+      "rank": 0.011
     },
     {
       "id": "fac3ad5b6d622f06",
@@ -6983,7 +7089,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T06:41:02.541Z",
       "labels": [],
-      "rank": 0.013
+      "rank": 0.011
     },
     {
       "id": "41bdf147202ec167",
@@ -7003,7 +7109,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.013
+      "rank": 0.01
     },
     {
       "id": "e4e87d03088ce314",
@@ -7022,7 +7128,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.013
+      "rank": 0.01
     },
     {
       "id": "fd5314a234c7d942",
@@ -7041,7 +7147,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.013
+      "rank": 0.01
     },
     {
       "id": "2dd4590110d71f73",
@@ -7061,7 +7167,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.013
+      "rank": 0.01
     },
     {
       "id": "d9e6163b993a8958",
@@ -7081,7 +7187,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.013
+      "rank": 0.01
     },
     {
       "id": "708d1046f03479b9",
@@ -7102,7 +7208,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.013
+      "rank": 0.01
     },
     {
       "id": "9e66d4584b5e6690",
@@ -7122,7 +7228,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.013
+      "rank": 0.01
     },
     {
       "id": "3aa633eeb14bb33d",
@@ -7142,7 +7248,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.013
+      "rank": 0.01
     },
     {
       "id": "6f5b6580aa19c6f1",
@@ -7162,7 +7268,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.012
+      "rank": 0.01
     },
     {
       "id": "19dcd28c49ab3d0d",
@@ -7182,7 +7288,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.012
+      "rank": 0.01
     },
     {
       "id": "19f57f01ac08cdd2",
@@ -7202,7 +7308,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.012
+      "rank": 0.01
     },
     {
       "id": "984e5479316151cb",
@@ -7222,7 +7328,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.012
+      "rank": 0.01
     },
     {
       "id": "503eb184cd30a90f",
@@ -7242,7 +7348,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.012
+      "rank": 0.01
     },
     {
       "id": "47dc7e5ddc316ae4",
@@ -7262,7 +7368,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.012
+      "rank": 0.01
     },
     {
       "id": "f8eb736b36dc81e6",
@@ -7282,7 +7388,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.012
+      "rank": 0.01
     },
     {
       "id": "91b82ed06bbd3f28",
@@ -7302,7 +7408,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.012
+      "rank": 0.01
     },
     {
       "id": "b391121db884a5f6",
@@ -7322,7 +7428,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.012
+      "rank": 0.01
     },
     {
       "id": "a2783dfea7e90688",
@@ -7342,7 +7448,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.012
+      "rank": 0.01
     },
     {
       "id": "1c9692f315920718",
@@ -7363,7 +7469,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.012
+      "rank": 0.01
     },
     {
       "id": "6c6bf9729b708b2e",
@@ -7385,7 +7491,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.012
+      "rank": 0.01
     },
     {
       "id": "054103a3449e6684",
@@ -7404,7 +7510,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.012
+      "rank": 0.01
     },
     {
       "id": "be7ddb826c4f9217",
@@ -7426,7 +7532,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.012
+      "rank": 0.01
     },
     {
       "id": "73ce878905a91432",
@@ -7445,7 +7551,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T06:41:02.541Z",
       "labels": [],
-      "rank": 0.012
+      "rank": 0.009
     },
     {
       "id": "0bd5b6e3d3ee7fd2",
@@ -7464,7 +7570,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T05:33:29.540Z",
       "labels": [],
-      "rank": 0.012
+      "rank": 0.009
     },
     {
       "id": "35e85e644809e4a7",
@@ -7485,7 +7591,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.011
+      "rank": 0.009
     },
     {
       "id": "d80f0a2b81e692fd",
@@ -7506,7 +7612,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.011
+      "rank": 0.009
     },
     {
       "id": "3bf8d61e8d9280bd",
@@ -7526,7 +7632,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.011
+      "rank": 0.009
     },
     {
       "id": "96dc5e10ac3d4ac5",
@@ -7545,7 +7651,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T20:39:29.316Z",
       "labels": [],
-      "rank": 0.011
+      "rank": 0.009
     },
     {
       "id": "eac6358bcb59ce20",
@@ -7566,7 +7672,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.011
+      "rank": 0.009
     },
     {
       "id": "b2314f97e658b8a5",
@@ -7585,7 +7691,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.011
+      "rank": 0.009
     },
     {
       "id": "813d8e1f98e68e72",
@@ -7604,7 +7710,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T16:43:07.983Z",
       "labels": [],
-      "rank": 0.01
+      "rank": 0.008
     },
     {
       "id": "b76e7766b8f14f42",
@@ -7624,7 +7730,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.01
+      "rank": 0.008
     },
     {
       "id": "d90d92e8ed05f057",
@@ -7644,7 +7750,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T10:16:24.579Z",
       "labels": [],
-      "rank": 0.01
+      "rank": 0.008
     },
     {
       "id": "161319e6b534ba7a",
@@ -7663,7 +7769,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.01
+      "rank": 0.008
     },
     {
       "id": "a7b4b6878ad881f0",
@@ -7684,7 +7790,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.01
+      "rank": 0.008
     },
     {
       "id": "239a2d3d90de44f3",
@@ -7703,7 +7809,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.01
+      "rank": 0.008
     },
     {
       "id": "f63c4d8b71c53fa6",
@@ -7722,7 +7828,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.01
+      "rank": 0.008
     },
     {
       "id": "7e6acd4f46dbc6a6",
@@ -7742,7 +7848,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-24T18:43:15.750Z",
       "labels": [],
-      "rank": 0.01
+      "rank": 0.008
     },
     {
       "id": "89d6e81a24522c2d",
@@ -7761,7 +7867,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T06:41:02.541Z",
       "labels": [],
-      "rank": 0.01
+      "rank": 0.008
     },
     {
       "id": "5c9f69a453474689",
@@ -7780,7 +7886,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.01
+      "rank": 0.008
     },
     {
       "id": "b720688acb97e81a",
@@ -7799,7 +7905,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.01
+      "rank": 0.008
     },
     {
       "id": "501a67e2a05092f8",
@@ -7818,7 +7924,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T16:43:07.983Z",
       "labels": [],
-      "rank": 0.01
+      "rank": 0.008
     },
     {
       "id": "583964678885c35f",
@@ -7837,7 +7943,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T05:33:29.540Z",
       "labels": [],
-      "rank": 0.01
+      "rank": 0.008
     },
     {
       "id": "89367fca232f1e2e",
@@ -7857,7 +7963,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.01
+      "rank": 0.008
     },
     {
       "id": "78227ba9ce8c6856",
@@ -7878,7 +7984,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.009
+      "rank": 0.007
     },
     {
       "id": "dabee13d6878dfa0",
@@ -7897,7 +8003,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T06:41:02.541Z",
       "labels": [],
-      "rank": 0.009
+      "rank": 0.007
     },
     {
       "id": "803ea778c46d940e",
@@ -7916,7 +8022,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.009
+      "rank": 0.007
     },
     {
       "id": "5d71df48acc76e06",
@@ -7935,7 +8041,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.009
+      "rank": 0.007
     },
     {
       "id": "56d175c4996f9f8a",
@@ -7954,7 +8060,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T05:33:29.540Z",
       "labels": [],
-      "rank": 0.009
+      "rank": 0.007
     },
     {
       "id": "bb9c52420ae59559",
@@ -7974,7 +8080,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.008
+      "rank": 0.007
     },
     {
       "id": "d537e9c4d92c34e2",
@@ -7993,7 +8099,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T20:39:29.316Z",
       "labels": [],
-      "rank": 0.008
+      "rank": 0.007
     },
     {
       "id": "eb128fb23135e8b7",
@@ -8012,7 +8118,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T13:43:09.609Z",
       "labels": [],
-      "rank": 0.008
+      "rank": 0.007
     },
     {
       "id": "9e6969371be57e2c",
@@ -8032,7 +8138,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.008
+      "rank": 0.006
     },
     {
       "id": "bc70442d24cc56c0",
@@ -8051,7 +8157,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.008
+      "rank": 0.006
     },
     {
       "id": "31e14ba56e4b5e2c",
@@ -8073,7 +8179,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.008
+      "rank": 0.006
     },
     {
       "id": "d697739532930df4",
@@ -8093,7 +8199,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.008
+      "rank": 0.006
     },
     {
       "id": "43904163df8bf99d",
@@ -8112,7 +8218,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.008
+      "rank": 0.006
     },
     {
       "id": "a0e914825c36ed11",
@@ -8131,7 +8237,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-20T21:34:02.571Z",
       "labels": [],
-      "rank": 0.008
+      "rank": 0.006
     },
     {
       "id": "293a93e68933a7aa",
@@ -8150,7 +8256,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-20T17:18:24.237Z",
       "labels": [],
-      "rank": 0.008
+      "rank": 0.006
     },
     {
       "id": "c016ceb69a44b18d",
@@ -8169,7 +8275,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.007
+      "rank": 0.006
     },
     {
       "id": "022bd2c3fc01d7d1",
@@ -8191,7 +8297,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.007
+      "rank": 0.006
     },
     {
       "id": "1cdcc8fd3a4bc4b6",
@@ -8210,7 +8316,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T05:33:29.540Z",
       "labels": [],
-      "rank": 0.007
+      "rank": 0.006
     },
     {
       "id": "d1d09a2cb41da4c1",
@@ -8230,7 +8336,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T05:33:29.540Z",
       "labels": [],
-      "rank": 0.007
+      "rank": 0.006
     },
     {
       "id": "838dd5a35c07c087",
@@ -8250,7 +8356,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.007
+      "rank": 0.006
     },
     {
       "id": "6c93c0b9960cc4da",
@@ -8269,7 +8375,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.007
+      "rank": 0.005
     },
     {
       "id": "61da5091a3f27f03",
@@ -8288,7 +8394,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.007
+      "rank": 0.005
     },
     {
       "id": "ad5490fa8dbcbf30",
@@ -8310,7 +8416,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.007
+      "rank": 0.005
     },
     {
       "id": "b34e890b7dde0a76",
@@ -8332,7 +8438,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.006
+      "rank": 0.005
     },
     {
       "id": "bf6839663c61665b",
@@ -8351,7 +8457,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-20T21:34:02.571Z",
       "labels": [],
-      "rank": 0.006
+      "rank": 0.005
     },
     {
       "id": "417ea60b79b0e8ca",
@@ -8370,7 +8476,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.006
+      "rank": 0.005
     },
     {
       "id": "3b855c54cdb2f530",
@@ -8389,7 +8495,7 @@
       "scoredBy": "fallback",
       "firstSeenAt": "2026-12-21T15:09:18.654Z",
       "labels": [],
-      "rank": 0.006
+      "rank": 0.005
     },
     {
       "id": "8c7a4bc969ccbfc8",
@@ -8408,7 +8514,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T05:56:59.460Z",
       "labels": [],
-      "rank": 0.006
+      "rank": 0.005
     },
     {
       "id": "1718d8664132d383",
@@ -8429,7 +8535,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.006
+      "rank": 0.005
     },
     {
       "id": "51792dbb71571bf7",
@@ -8450,7 +8556,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.006
+      "rank": 0.005
     },
     {
       "id": "7bbd39d1de256f50",
@@ -8471,7 +8577,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.006
+      "rank": 0.005
     },
     {
       "id": "cc9b4360f39dac1d",
@@ -8490,7 +8596,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.006
+      "rank": 0.005
     },
     {
       "id": "a096dde165dfd00d",
@@ -8509,7 +8615,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T16:43:07.983Z",
       "labels": [],
-      "rank": 0.006
+      "rank": 0.004
     },
     {
       "id": "9cd9f5edad646389",
@@ -8528,7 +8634,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-20T17:18:24.237Z",
       "labels": [],
-      "rank": 0.006
+      "rank": 0.004
     },
     {
       "id": "3148487d40a91e90",
@@ -8549,7 +8655,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.005
+      "rank": 0.004
     },
     {
       "id": "cec3d1baed062eae",
@@ -8568,7 +8674,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.005
+      "rank": 0.004
     },
     {
       "id": "8421f42d5c4a6fd0",
@@ -8588,7 +8694,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T16:43:07.983Z",
       "labels": [],
-      "rank": 0.005
+      "rank": 0.004
     },
     {
       "id": "fb54b814ab50558d",
@@ -8607,7 +8713,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-20T17:18:24.237Z",
       "labels": [],
-      "rank": 0.005
+      "rank": 0.004
     },
     {
       "id": "7517a8673365ec6c",
@@ -8626,7 +8732,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-20T12:08:52.903Z",
       "labels": [],
-      "rank": 0.005
+      "rank": 0.004
     },
     {
       "id": "d8bb5bc31996eba1",
@@ -8645,7 +8751,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-20T12:08:52.903Z",
       "labels": [],
-      "rank": 0.005
+      "rank": 0.004
     },
     {
       "id": "1f651e841a4433eb",
@@ -8664,7 +8770,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T23:01:58.613Z",
       "labels": [],
-      "rank": 0.005
+      "rank": 0.004
     },
     {
       "id": "a0810aa18a74df2c",
@@ -8685,7 +8791,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.005
+      "rank": 0.004
     },
     {
       "id": "b5bc40303c4ee0f6",
@@ -8704,7 +8810,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T05:33:29.540Z",
       "labels": [],
-      "rank": 0.004
+      "rank": 0.003
     },
     {
       "id": "682b1e9d3210ded1",
@@ -8725,7 +8831,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.004
+      "rank": 0.003
     },
     {
       "id": "08370e2544ea9640",
@@ -8744,7 +8850,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-20T17:18:24.237Z",
       "labels": [],
-      "rank": 0.004
+      "rank": 0.003
     },
     {
       "id": "4f6bc478807e938c",
@@ -8764,7 +8870,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-19T23:52:27.165Z",
       "labels": [],
-      "rank": 0.004
+      "rank": 0.003
     },
     {
       "id": "6ec7d4fe59984e00",
@@ -8786,7 +8892,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.004
+      "rank": 0.003
     },
     {
       "id": "42f62d9a9131ce53",
@@ -8805,7 +8911,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-20T17:18:24.237Z",
       "labels": [],
-      "rank": 0.004
+      "rank": 0.003
     },
     {
       "id": "3068c01f1c201b69",
@@ -8824,7 +8930,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-20T04:55:20.035Z",
       "labels": [],
-      "rank": 0.004
+      "rank": 0.003
     },
     {
       "id": "9b1dbf1f0aa8ddcc",
@@ -8846,7 +8952,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.004
+      "rank": 0.003
     },
     {
       "id": "23904829fbf7a2e6",
@@ -8865,7 +8971,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-19T23:52:27.165Z",
       "labels": [],
-      "rank": 0.004
+      "rank": 0.003
     },
     {
       "id": "dbac23fc743de97b",
@@ -8884,7 +8990,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-19T21:14:23.769Z",
       "labels": [],
-      "rank": 0.004
+      "rank": 0.003
     },
     {
       "id": "ac17a9ca214741b3",
@@ -8903,7 +9009,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-20T04:55:20.035Z",
       "labels": [],
-      "rank": 0.004
+      "rank": 0.003
     },
     {
       "id": "2a0b03d4cf0d308d",
@@ -8922,7 +9028,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-19T23:52:27.165Z",
       "labels": [],
-      "rank": 0.004
+      "rank": 0.003
     },
     {
       "id": "ea0203c31001a7a3",
@@ -8941,7 +9047,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T05:33:29.540Z",
       "labels": [],
-      "rank": 0.004
+      "rank": 0.003
     },
     {
       "id": "92c3c7709d0a9553",
@@ -8962,7 +9068,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.004
+      "rank": 0.003
     },
     {
       "id": "ca4e49265755abc0",
@@ -8981,7 +9087,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-20T21:34:02.571Z",
       "labels": [],
-      "rank": 0.004
+      "rank": 0.003
     },
     {
       "id": "bb3ff95e9434d639",
@@ -9057,7 +9163,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-19T21:14:23.769Z",
       "labels": [],
-      "rank": 0.003
+      "rank": 0.002
     },
     {
       "id": "41e8d63fcad08e69",
@@ -9079,7 +9185,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.003
+      "rank": 0.002
     },
     {
       "id": "d608a5b0482f64b6",
@@ -9098,7 +9204,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-19T17:00:05.026Z",
       "labels": [],
-      "rank": 0.003
+      "rank": 0.002
     },
     {
       "id": "efa04a3b73d66244",
@@ -9117,7 +9223,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T05:33:29.540Z",
       "labels": [],
-      "rank": 0.003
+      "rank": 0.002
     },
     {
       "id": "947910fc3df94a37",
@@ -9137,7 +9243,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-19T17:00:05.026Z",
       "labels": [],
-      "rank": 0.003
+      "rank": 0.002
     },
     {
       "id": "c8674f293dc35d69",
@@ -9156,7 +9262,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-19T17:00:05.026Z",
       "labels": [],
-      "rank": 0.003
+      "rank": 0.002
     },
     {
       "id": "29e024b38ddcb933",
@@ -9175,7 +9281,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-23T20:39:29.316Z",
       "labels": [],
-      "rank": 0.003
+      "rank": 0.002
     },
     {
       "id": "0aac0c93d4c43cad",
@@ -9469,7 +9575,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-18T17:42:39.250Z",
       "labels": [],
-      "rank": 0.002
+      "rank": 0.001
     },
     {
       "id": "4f978f281ed61496",
@@ -9488,7 +9594,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-21T22:37:27.255Z",
       "labels": [],
-      "rank": 0.002
+      "rank": 0.001
     },
     {
       "id": "980d65e96ff4d468",
@@ -9507,7 +9613,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-22T16:43:07.983Z",
       "labels": [],
-      "rank": 0.002
+      "rank": 0.001
     },
     {
       "id": "f3a3fa97a48c331a",
@@ -9527,7 +9633,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-18T21:56:24.131Z",
       "labels": [],
-      "rank": 0.002
+      "rank": 0.001
     },
     {
       "id": "2bce7c1a02278a90",
@@ -9548,7 +9654,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.002
+      "rank": 0.001
     },
     {
       "id": "d7e1ba763c15f50e",
@@ -9569,7 +9675,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.002
+      "rank": 0.001
     },
     {
       "id": "59f1bf3e6f68d026",
@@ -9590,7 +9696,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.002
+      "rank": 0.001
     },
     {
       "id": "0b9ff3c41c689ae9",
@@ -9609,7 +9715,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-19T05:05:51.998Z",
       "labels": [],
-      "rank": 0.002
+      "rank": 0.001
     },
     {
       "id": "630b45da99faf55d",
@@ -9629,7 +9735,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-18T21:56:24.131Z",
       "labels": [],
-      "rank": 0.002
+      "rank": 0.001
     },
     {
       "id": "3b7112032653616a",
@@ -9648,7 +9754,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-18T21:56:24.131Z",
       "labels": [],
-      "rank": 0.002
+      "rank": 0.001
     },
     {
       "id": "7df8069ab82b9fd1",
@@ -9667,7 +9773,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-19T05:05:51.998Z",
       "labels": [],
-      "rank": 0.002
+      "rank": 0.001
     },
     {
       "id": "d0c14dbf5a76a849",
@@ -9688,7 +9794,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.002
+      "rank": 0.001
     },
     {
       "id": "f42bfa7457a733f0",
@@ -9707,7 +9813,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-19T17:00:05.026Z",
       "labels": [],
-      "rank": 0.002
+      "rank": 0.001
     },
     {
       "id": "1222a7e2b195d983",
@@ -9729,7 +9835,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.002
+      "rank": 0.001
     },
     {
       "id": "9b06f1bdb3664ada",
@@ -9748,7 +9854,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-19T05:05:51.998Z",
       "labels": [],
-      "rank": 0.002
+      "rank": 0.001
     },
     {
       "id": "3f3873ae9d3ceaa2",
@@ -9767,7 +9873,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-19T21:14:23.769Z",
       "labels": [],
-      "rank": 0.002
+      "rank": 0.001
     },
     {
       "id": "7937d54a3be5daec",
@@ -11110,7 +11216,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-17T19:43:45.646Z",
       "labels": [],
-      "rank": 0.001
+      "rank": 0
     },
     {
       "id": "4f79d28dddf62898",
@@ -11129,7 +11235,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-18T17:42:39.250Z",
       "labels": [],
-      "rank": 0.001
+      "rank": 0
     },
     {
       "id": "057414f2b5dcbfa7",
@@ -11151,7 +11257,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.001
+      "rank": 0
     },
     {
       "id": "dab79a89e42d507a",
@@ -11172,7 +11278,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.001
+      "rank": 0
     },
     {
       "id": "dd7959584f006e0f",
@@ -11191,7 +11297,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-17T19:43:45.646Z",
       "labels": [],
-      "rank": 0.001
+      "rank": 0
     },
     {
       "id": "309c84e12d388005",
@@ -11210,7 +11316,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-18T00:31:49.298Z",
       "labels": [],
-      "rank": 0.001
+      "rank": 0
     },
     {
       "id": "2dca75d021ad9234",
@@ -11229,7 +11335,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-17T19:43:45.646Z",
       "labels": [],
-      "rank": 0.001
+      "rank": 0
     },
     {
       "id": "21428610be625722",
@@ -11250,7 +11356,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.001
+      "rank": 0
     },
     {
       "id": "67b002383a05ea9a",
@@ -11270,7 +11376,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-18T00:31:49.298Z",
       "labels": [],
-      "rank": 0.001
+      "rank": 0
     },
     {
       "id": "f24a54156a12b0d2",
@@ -11289,7 +11395,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-16T17:11:20.055Z",
       "labels": [],
-      "rank": 0.001
+      "rank": 0
     },
     {
       "id": "6d1aade10c4ed9f3",
@@ -11312,7 +11418,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.001
+      "rank": 0
     },
     {
       "id": "ae943c8f3d36a08c",
@@ -11331,7 +11437,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-17T00:01:50.087Z",
       "labels": [],
-      "rank": 0.001
+      "rank": 0
     },
     {
       "id": "571c10a57c864299",
@@ -11353,7 +11459,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.001
+      "rank": 0
     },
     {
       "id": "d9d11343f756b9b9",
@@ -11372,7 +11478,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-18T00:31:49.298Z",
       "labels": [],
-      "rank": 0.001
+      "rank": 0
     },
     {
       "id": "f5bb7c120a91d1c9",
@@ -11391,7 +11497,7 @@
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-18T00:31:49.298Z",
       "labels": [],
-      "rank": 0.001
+      "rank": 0
     },
     {
       "id": "8bdfbfb95bdb466f",
@@ -11412,7 +11518,7 @@
       "labels": [
         "important"
       ],
-      "rank": 0.001
+      "rank": 0
     },
     {
       "id": "f06d2e9b5676a8ad",
@@ -26538,27 +26644,6 @@
       "rank": 0
     },
     {
-      "id": "56ed04547c658dca",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "sources": [
-        "OpenAI"
-      ],
-      "bestTier": 1,
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "summary": "",
-      "topic": "A",
-      "importance": 7,
-      "relevance": 8,
-      "whyItMatters": "Examine enterprise patterns for orchestrating autonomous workflows across web-facing interfaces.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-11-30T22:29:57.602Z",
-      "labels": [
-        "important"
-      ],
-      "rank": 0
-    },
-    {
       "id": "c8cabeee555b2f5a",
       "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
       "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
@@ -26612,26 +26697,6 @@
       "whyItMatters": "Speculative future model claims lack technical detail needed for current agent or backend work.",
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-01T16:00:25.536Z",
-      "labels": [],
-      "rank": 0
-    },
-    {
-      "id": "9db1b00e309c32a2",
-      "title": "My recent talks on the state of post-training & open models",
-      "url": "https://interconnects.ai/p/my-recent-talks-on-the-state-of-post",
-      "sources": [
-        "Interconnects"
-      ],
-      "bestTier": 2,
-      "publishedAt": "2026-11-30T14:15:28.000Z",
-      "summary": "",
-      "topicHint": "B",
-      "topic": "B",
-      "importance": 6,
-      "relevance": 5,
-      "whyItMatters": "Post-training insights help you fine-tune open-source models more effectively on custom datasets.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-11-30T22:29:57.602Z",
       "labels": [],
       "rank": 0
     },
@@ -26731,25 +26796,6 @@
       "rank": 0
     },
     {
-      "id": "39c5aa0c0843bc0f",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "sources": [
-        "Hugging Face"
-      ],
-      "bestTier": 1,
-      "publishedAt": "2026-11-30T13:56:10.000Z",
-      "summary": "",
-      "topic": "A",
-      "importance": 5,
-      "relevance": 6,
-      "whyItMatters": "Targeted alignment techniques could refine your domain-specific models without full retraining cycles.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-11-30T22:29:57.602Z",
-      "labels": [],
-      "rank": 0
-    },
-    {
       "id": "b374de6fe30333c0",
       "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
       "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
@@ -26807,25 +26853,6 @@
       "rank": 0
     },
     {
-      "id": "b627dad8f3a79d80",
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "url": "https://technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
-      "sources": [
-        "MIT Technology Review"
-      ],
-      "bestTier": 2,
-      "publishedAt": "2026-11-30T13:00:00.000Z",
-      "summary": "",
-      "topic": "B",
-      "importance": 6,
-      "relevance": 4,
-      "whyItMatters": "Robotic tactile sensing advances physical AI research backed by prominent industry leaders.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-11-30T22:29:57.602Z",
-      "labels": [],
-      "rank": 0
-    },
-    {
       "id": "74bd35bb1a96fcd8",
       "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
       "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
@@ -26858,44 +26885,6 @@
       "importance": 5,
       "relevance": 3,
       "whyItMatters": "Quantum-resistant encryption updates require monitoring, though they rarely alter standard API design yet.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-11-30T22:29:57.602Z",
-      "labels": [],
-      "rank": 0
-    },
-    {
-      "id": "454f4efeb323c3c8",
-      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
-      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
-      "sources": [
-        "Hacker News"
-      ],
-      "bestTier": 2,
-      "publishedAt": "2026-11-30T12:41:57.000Z",
-      "summary": "",
-      "topic": "A",
-      "importance": 5,
-      "relevance": 5,
-      "whyItMatters": "A symbolic solver approach offers alternative strategies for abstract reasoning benchmarks.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-11-30T22:29:57.602Z",
-      "labels": [],
-      "rank": 0
-    },
-    {
-      "id": "3032eb2f1af83c2c",
-      "title": "Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "sources": [
-        "Hugging Face"
-      ],
-      "bestTier": 1,
-      "publishedAt": "2026-11-30T11:16:32.000Z",
-      "summary": "",
-      "topic": "B",
-      "importance": 5,
-      "relevance": 5,
-      "whyItMatters": "Edge deployment constraints require rethinking how you optimize models for resource-limited environments.",
       "scoredBy": "llm",
       "firstSeenAt": "2026-11-30T22:29:57.602Z",
       "labels": [],
@@ -27016,64 +27005,6 @@
       "rank": 0
     },
     {
-      "id": "e357eaaae9c80a4c",
-      "title": "We Must Pace the Frontier, Part 2",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "sources": [
-        "Hacker News"
-      ],
-      "bestTier": 2,
-      "publishedAt": "2026-11-30T13:35:52.000Z",
-      "summary": "",
-      "topic": "B",
-      "importance": 5,
-      "relevance": 3,
-      "whyItMatters": "Frontier pacing arguments reflect the policy discussions surrounding open-weight model restrictions.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-11-30T22:29:57.602Z",
-      "labels": [],
-      "rank": 0
-    },
-    {
-      "id": "da5a83b4dd2ebd8f",
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "url": "https://theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "sources": [
-        "The Verge",
-        "TechCrunch"
-      ],
-      "bestTier": 2,
-      "publishedAt": "2026-11-30T13:14:30.000Z",
-      "summary": "",
-      "topic": "F",
-      "importance": 5,
-      "relevance": 3,
-      "whyItMatters": "Cloud vendor productivity suites demonstrate how enterprise APIs integrate document generation features.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-11-30T22:29:57.602Z",
-      "labels": [],
-      "rank": 0
-    },
-    {
-      "id": "c22a35ef9c87a714",
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
-      "sources": [
-        "TechCrunch"
-      ],
-      "bestTier": 2,
-      "publishedAt": "2026-11-30T14:23:06.000Z",
-      "summary": "",
-      "topic": "A",
-      "importance": 4,
-      "relevance": 4,
-      "whyItMatters": "Geospatial vector embeddings can be indexed in pgvector for spatial-temporal retrieval pipelines.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-11-30T22:29:57.602Z",
-      "labels": [],
-      "rank": 0
-    },
-    {
       "id": "de02bad551da1e57",
       "title": "Writing a paper is no longer a signal",
       "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal",
@@ -27112,25 +27043,6 @@
       "rank": 0
     },
     {
-      "id": "aaf7a170ff7e5a10",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev/",
-      "sources": [
-        "Hacker News"
-      ],
-      "bestTier": 2,
-      "publishedAt": "2026-11-30T13:00:19.000Z",
-      "summary": "",
-      "topic": "B",
-      "importance": 4,
-      "relevance": 4,
-      "whyItMatters": "Experimental weight generation highlights novel approaches to representing neural networks as code artifacts.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-11-30T22:29:57.602Z",
-      "labels": [],
-      "rank": 0
-    },
-    {
       "id": "408cb429bd6764be",
       "title": "The College Board says SAT test taker data was breached with help from AI",
       "url": "https://theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
@@ -27144,25 +27056,6 @@
       "importance": 4,
       "relevance": 2,
       "whyItMatters": "Generic security breach news offers no technical insights for your backend or AI workflow.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-11-30T22:29:57.602Z",
-      "labels": [],
-      "rank": 0
-    },
-    {
-      "id": "04b1b170786e834f",
-      "title": "AI learns from us. How can we learn from AI?",
-      "url": "https://technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
-      "sources": [
-        "MIT Technology Review"
-      ],
-      "bestTier": 2,
-      "publishedAt": "2026-11-30T10:00:00.000Z",
-      "summary": "",
-      "topic": "B",
-      "importance": 5,
-      "relevance": 3,
-      "whyItMatters": "Scientific methodology shifts as predictive modeling reshapes data analysis workflows.",
       "scoredBy": "llm",
       "firstSeenAt": "2026-11-30T22:29:57.602Z",
       "labels": [],
@@ -27203,45 +27096,6 @@
       "whyItMatters": "Watch hardware supply chains for shifts in accelerator availability and regional export rules.",
       "scoredBy": "llm",
       "firstSeenAt": "2026-11-30T22:29:57.602Z",
-      "labels": [],
-      "rank": 0
-    },
-    {
-      "id": "a4f0bd60150edcd7",
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "url": "https://reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
-      "sources": [
-        "Hacker News"
-      ],
-      "bestTier": 2,
-      "publishedAt": "2026-11-30T12:09:28.000Z",
-      "summary": "",
-      "topic": "B",
-      "importance": 4,
-      "relevance": 3,
-      "whyItMatters": "Anecdotes surface regarding unexpected behavioral quirks in specific coding assistant tasks.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-11-30T22:29:57.602Z",
-      "labels": [],
-      "rank": 0
-    },
-    {
-      "id": "8ec5f77fd054b277",
-      "title": "bekov001/dsh-android: Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose",
-      "url": "https://github.com/bekov001/dsh-android",
-      "sources": [
-        "GitHub"
-      ],
-      "bestTier": 3,
-      "publishedAt": "2026-11-30T11:47:02.000Z",
-      "summary": "",
-      "topicHint": "F",
-      "topic": "F",
-      "importance": 4,
-      "relevance": 3,
-      "whyItMatters": "Lightweight native Android client for DeepSeek protocols if you test mobile LLM integrations.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-12-02T15:06:08.949Z",
       "labels": [],
       "rank": 0
     },
@@ -27298,25 +27152,6 @@
       "importance": 4,
       "relevance": 1,
       "whyItMatters": "Keep tabs on hardware logistics enforcement impacting regional server cluster procurement.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-11-30T22:29:57.602Z",
-      "labels": [],
-      "rank": 0
-    },
-    {
-      "id": "6d5adede3e0c0e65",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation",
-      "sources": [
-        "TechCrunch"
-      ],
-      "bestTier": 2,
-      "publishedAt": "2026-11-30T14:11:43.000Z",
-      "summary": "",
-      "topic": "E",
-      "importance": 4,
-      "relevance": 1,
-      "whyItMatters": "Hardware startup funding trends influence the availability of specialized compute for local model training.",
       "scoredBy": "llm",
       "firstSeenAt": "2026-11-30T22:29:57.602Z",
       "labels": [],
@@ -27380,25 +27215,6 @@
       "rank": 0
     },
     {
-      "id": "2dbd708d310e36a6",
-      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-      "url": "https://news.ycombinator.com/item?id=50697631",
-      "sources": [
-        "Hacker News"
-      ],
-      "bestTier": 2,
-      "publishedAt": "2026-11-30T09:28:41.000Z",
-      "summary": "",
-      "topic": "E",
-      "importance": 3,
-      "relevance": 1,
-      "whyItMatters": "Developer account suspensions highlight platform governance risks for independent creators.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-11-30T22:29:57.602Z",
-      "labels": [],
-      "rank": 0
-    },
-    {
       "id": "77262f4569921c6a",
       "title": "Baggins End",
       "url": "https://bagginsend.net/",
@@ -27418,26 +27234,6 @@
       "rank": 0
     },
     {
-      "id": "f5947f1436384871",
-      "title": "samlheath/ldsr-portable-x64: Ldsr Portable, Ldsr Portable Windows, Ldsr Portable, LDSR",
-      "url": "https://github.com/samlheath/ldsr-portable-x64",
-      "sources": [
-        "GitHub"
-      ],
-      "bestTier": 3,
-      "publishedAt": "2026-11-30T07:44:04.000Z",
-      "summary": "",
-      "topicHint": "F",
-      "topic": "F",
-      "importance": 2,
-      "relevance": 2,
-      "whyItMatters": "Portable utility releases provide packaged tooling for specific Windows environments.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-11-30T22:29:57.602Z",
-      "labels": [],
-      "rank": 0
-    },
-    {
       "id": "4910fd05516392b9",
       "title": "Pegasus spyware maker registers as a Canadian lobby",
       "url": "https://thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
@@ -27453,25 +27249,6 @@
       "whyItMatters": "Cybersecurity surveillance politics with no connection to your daily coding tasks.",
       "scoredBy": "llm",
       "firstSeenAt": "2026-12-01T16:00:25.536Z",
-      "labels": [],
-      "rank": 0
-    },
-    {
-      "id": "af8bd13385b116aa",
-      "title": "Nuclear magnetic resonance on a single atom with a local probe",
-      "url": "https://nature.com/articles/s41467-026-78801-5",
-      "sources": [
-        "Hacker News"
-      ],
-      "bestTier": 2,
-      "publishedAt": "2026-11-30T12:41:56.000Z",
-      "summary": "",
-      "topic": "B",
-      "importance": 2,
-      "relevance": 1,
-      "whyItMatters": "Quantum physics research paper outside your backend and machine learning engineering scope.",
-      "scoredBy": "llm",
-      "firstSeenAt": "2026-12-02T15:06:08.949Z",
       "labels": [],
       "rank": 0
     }
