@@ -409,5 +409,573 @@
     "firstSeenAt": "2026-12-01T16:00:25.536Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "8b8a419f005fcc4b",
+    "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+    "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
+    "sources": [
+      "Latent Space"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T20:18:12.000Z",
+    "summary": "",
+    "topicHint": "A",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 8,
+    "whyItMatters": "Model-driven engineering workflows demonstrate architectural patterns for autonomous coding agents.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "bb5e70027525f6c4",
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T17:45:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 8,
+    "whyItMatters": "AWS open-weight alternatives give you self-hosted options for secure enterprise data pipelines.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "85a96de69e75bd02",
+    "title": "Ask HN: Who wants to be hired? (December 2026)",
+    "url": "https://news.ycombinator.com/item?id=50716605",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T16:01:40.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 8,
+    "relevance": 9,
+    "whyItMatters": "A fresh pool of engineering roles to browse if you plan on testing the job market this month.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "8ce253a3f85cd04a",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-12-01T15:56:55.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 8,
+    "relevance": 9,
+    "whyItMatters": "Examines open deep research agents built on simulated environments, offering design patterns for your Python agent workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "aba36b77730969ab",
+    "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+    "url": "https://theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T20:45:10.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 7,
+    "whyItMatters": "Action-oriented search shifts suggest designing APIs capable of autonomous agent integration.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "61444d911f5b1f96",
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "url": "https://requesty.ai/blog/claude-5-minute-prompt-cache",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T16:27:59.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 8,
+    "whyItMatters": "Cache TTL differences across providers dictate how you structure API calls for stateful agents.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "54892e833f2526c3",
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T18:59:25.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 6,
+    "whyItMatters": "Agent reliability metrics help you select dependable LLMs for production multi-step workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "d8c1c57edd927f6a",
+    "title": "Anthropic suspended us in the busiest week of the year",
+    "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T15:41:50.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 8,
+    "whyItMatters": "Sudden API suspensions mean you must implement robust fallback providers in your backend code.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "9481c9bad7bc5229",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-12-01T15:50:26.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "Configuration-driven harness engineering for CUGA provides architectural insights for your complex AI systems.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "5227694e899f32eb",
+    "title": "Quoting Josh Dunsterville",
+    "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T16:10:18.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 7,
+    "whyItMatters": "New editor branding cycles require tracking alternative coding tools entering your workspace ecosystem.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "6c1f442dff00b5bf",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+    "sources": [
+      "Google DeepMind"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-12-01T16:58:29.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 5,
+    "whyItMatters": "A literature curation tool you might test if building automated dataset generation pipelines for RAG systems.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e0c5c7bb92c3af66",
+    "title": "AT Protocol: The Spaces Public Beta is Now Live",
+    "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T20:48:54.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 5,
+    "whyItMatters": "Decentralized social standards now support private channels, worth noting for alternative auth designs.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "c6155b2c0e2141dd",
+    "title": "There’s a lot of open-source robotics data all of a sudden",
+    "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T20:50:04.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Hugging Face data growth signals expanding multi-modal datasets you might ingest soon.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "574d73863e278ecf",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-12-01T16:30:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 4,
+    "whyItMatters": "Enterprise cloud partnership news offering little practical value for your day-to-day AI engineering workflow.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "d4367fbb36523480",
+    "title": "Cryptopocalypse",
+    "url": "https://argmin.net/p/cryptopocalypse",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T15:37:49.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Post-quantum cryptography discussions signal upcoming security shifts for your database encryption.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "24249f769a7cf262",
+    "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+    "url": "https://theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T15:21:28.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 2,
+    "whyItMatters": "Congressional testimony by the Nvidia CEO offers geopolitical context for hardware supply chains.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "88f88b2961c612d8",
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T15:10:22.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 2,
+    "whyItMatters": "Regulatory defenses regarding China chip sales highlight hardware availability shifts for AI inference infrastructure.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "3492d6e522cba34b",
+    "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+    "url": "https://theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T14:55:32.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 2,
+    "whyItMatters": "Space-grade Nvidia servers demonstrate extreme compute density engineering for edge deployments.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "1a5036703b9c61bb",
+    "title": "Google expands its tools for publishers as search traffic dries up",
+    "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T16:01:24.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Publisher analytics updates matter mainly if you manage web traffic ingestion pipelines.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "0002da8f9802d92e",
+    "title": "Anthropic seemed poised to end privacy — then its research dropped",
+    "url": "https://theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T21:07:43.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 3,
+    "whyItMatters": "Encryption cracking fears proved unfounded, keeping standard web security protocols safe for now.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "68f08b273e033eea",
+    "title": "Building the next cognitive network",
+    "url": "https://technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
+    "sources": [
+      "MIT Technology Review"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T15:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Explores cognitive network paradigms contrasting with classical binary computing for future workloads.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "32f300015a9033fe",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+    "sources": [
+      "Google DeepMind"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-12-01T17:01:46.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 2,
+    "whyItMatters": "A specialized life sciences model release that sits far outside your enterprise backend and AI tooling focus.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "bd69e9bbff28c88a",
+    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+    "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T17:15:52.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 3,
+    "whyItMatters": "Legal scrutiny on real-time LLM usage highlights risks in deploying unverified assistive tools.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "c03e2bf59033e868",
+    "title": "Meta’s Muse Charm is officially on sale",
+    "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T20:11:18.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Consumer wearable launches remain peripheral to enterprise backend and agent engineering tasks.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "78ece0910eb8622c",
+    "title": "Backblaze sending the names of files on B2 to an ad tracker again",
+    "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T17:14:13.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "Cloud storage telemetry bugs remind you to audit third-party tracker scripts on your buckets.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "38c6f5b03138e989",
+    "title": "Muse Charm launches this week, and it’s going on sale today",
+    "url": "https://theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T17:34:13.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 3,
+    "relevance": 3,
+    "whyItMatters": "Consumer hardware gadgets offer little utility for backend architecture and agent systems.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "94a93f551a861037",
+    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+    "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T21:21:29.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 3,
+    "relevance": 2,
+    "whyItMatters": "Privacy policy succession disputes highlight regulatory risks in large AI asset acquisitions.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "72b12d5a9fa43cb2",
+    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T20:16:23.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 3,
+    "relevance": 2,
+    "whyItMatters": "Data center power constraints could shift regional cloud availability for your heavy workloads.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "519b2c390258c4b2",
+    "title": "GTA 6 and the weaponization of copyright",
+    "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T21:01:18.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 2,
+    "relevance": 1,
+    "whyItMatters": "Copyright debates around entertainment assets offer little utility for backend system design.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
   }
 ]
