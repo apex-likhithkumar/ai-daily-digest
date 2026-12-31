@@ -1,0 +1,103 @@
+[
+  {
+    "id": "4f6cf397732271c3",
+    "title": "From one Claude Code session to a team of agents",
+    "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T02:30:07.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 8,
+    "relevance": 9,
+    "whyItMatters": "Scale your local coding workflow by orchestrating multiple terminal agents to build features concurrently.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "7dde3b33b285b10b",
+    "title": "zellige-ai/basinkv: Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+    "url": "https://github.com/zellige-ai/basinkv",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-12-01T00:32:11.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "A",
+    "importance": 8,
+    "relevance": 7,
+    "whyItMatters": "Optimize VRAM usage during model inference by serving sparse KV caches inside your local vLLM stack.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "1ece534181ca3606",
+    "title": "datasette 1.0a45",
+    "url": "https://simonwillison.net/2026/Dec/1/datasette",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T00:04:32.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 6,
+    "whyItMatters": "Data exploration alpha release featuring relational UI edits for local database debugging workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-02T15:06:08.949Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "7aea384b326d9d41",
+    "title": "GPT-6 Astra sabotages AI safety efforts",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T00:22:15.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Speculative future model claims lack technical detail needed for current agent or backend work.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "869f9836945ab3dd",
+    "title": "Cause of FAA systems failure that grounded flights nationwide identified",
+    "url": "https://local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-01T02:45:29.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 2,
+    "relevance": 1,
+    "whyItMatters": "Critical infrastructure failure analysis unrelated to backend architecture or AI systems.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-01T16:00:25.536Z",
+    "labels": [],
+    "rank": 0
+  }
+]
