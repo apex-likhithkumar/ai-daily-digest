@@ -1704,5 +1704,241 @@
     "firstSeenAt": "2026-12-03T17:16:58.676Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "d98472028de2b0d2",
+    "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "url": "https://github.com/wrong-nebula/forma",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-12-02T18:09:07.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 10,
+    "whyItMatters": "Expose 3D modeling tools to your agents through a lightweight MCP server written in Rust.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "ff3b97bdd1f2fd2f",
+    "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+    "url": "https://theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-02T19:01:43.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 8,
+    "relevance": 7,
+    "whyItMatters": "Low-latency voice APIs and proactive video streams enable real-time multimodal agent loops.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "1620cb5b6d4f22e8",
+    "title": "Truss: A programming language optimized for agent-written software",
+    "url": "https://github.com/finiteloop/truss",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-02T18:51:35.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 7,
+    "relevance": 8,
+    "whyItMatters": "A novel programming syntax designed specifically for LLM code generation may alter how you prompt.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "82621b6b317e970c",
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-02T19:29:16.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 6,
+    "whyItMatters": "Security harnesses reveal vulnerability vectors in LLM tooling that you must patch in production.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "22b18bf2ee9bc4fe",
+    "title": "The New York Times is shutting down their API",
+    "url": "https://news.ycombinator.com/item?id=50736332",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-02T21:16:21.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 5,
+    "relevance": 6,
+    "whyItMatters": "External data dependencies might break, forcing local fallback strategies for your integrations.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f2921a4160401be4",
+    "title": "The demand for frontier intelligence",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-12-02T20:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 4,
+    "whyItMatters": "Economic research data highlights enterprise adoption trends for reasoning models across industries.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "076a2847d4367315",
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "url": "https://dwarkesh.com/p/no-internal-external-gap",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-02T20:28:54.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Industry calls for model transparency highlight the widening gap between open and proprietary weights.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "de332f513811920a",
+    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-02T20:46:53.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Political scrutiny increases around AI infrastructure, though daily development practices remain steady.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "94e1925493f4c6d4",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-12-02T20:00:00.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Productivity case studies reveal practical patterns for embedding assistant dots into Slack workflows.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "4e728518634b6dad",
+    "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+    "url": "https://interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+    "sources": [
+      "Interconnects"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-02T19:56:47.000Z",
+    "summary": "",
+    "topicHint": "B",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Macro geopolitical trends affect hardware availability and open model releases over coming years.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "3e56c6b852497d38",
+    "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+    "url": "https://guitarist.tools/",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-02T20:40:38.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 3,
+    "relevance": 2,
+    "whyItMatters": "Audio separation utilities offer local media processing code you can inspect for ML pipelines.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "ab076dc3ca25ae05",
+    "title": "Kagi Us-East4 Outage",
+    "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-02T18:17:12.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 3,
+    "relevance": 1,
+    "whyItMatters": "An infrastructure failure at Kagi affects your service dependencies if you route traffic through that region.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
   }
 ]
