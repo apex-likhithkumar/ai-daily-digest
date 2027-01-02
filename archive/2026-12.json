@@ -2236,5 +2236,528 @@
     "firstSeenAt": "2026-12-04T09:39:50.418Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "68eaf2d5c550b330",
+    "title": "EL4CTEO/rust-blender-mcp: Blender MCP, in Rust. 20x faster tool calls.",
+    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "sources": [
+      "GitHub"
+    ],
+    "bestTier": 3,
+    "publishedAt": "2026-12-03T19:33:16.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 7,
+    "relevance": 10,
+    "whyItMatters": "Speed up local tool orchestration by adopting this Rust-based Model Context Protocol server.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-05T11:52:49.788Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "36c7f1e7a273fa44",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+    "sources": [
+      "Google AI Blog"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-12-03T18:00:00.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 8,
+    "relevance": 9,
+    "whyItMatters": "Update Gemini system instructions mid-stream without losing cache, reducing token costs for your chat apps.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-04T09:39:50.418Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "7f67fa0273f1d594",
+    "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+    "url": "https://arktype.io/docs/blog/3.0",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T17:15:40.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 7,
+    "relevance": 9,
+    "whyItMatters": "Precompiled type validation catches schema errors early in TypeScript backend request handlers.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-04T20:46:54.157Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "c794660dc50f3523",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-12-03T15:55:32.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 7,
+    "relevance": 6,
+    "whyItMatters": "An open-source vision model with 3D grounding lets you test spatial AI pipelines locally.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "3c27f8e1cec77079",
+    "title": "Building for two complementary modes of AI work",
+    "url": "https://technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
+    "sources": [
+      "MIT Technology Review"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T14:00:00.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 6,
+    "relevance": 5,
+    "whyItMatters": "Deciding agent autonomy limits affects how you design human-in-the-loop workflows in your AI apps.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "5f7e4623a482e936",
+    "title": "datasette-graphql 3.1a0",
+    "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T19:04:57.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 6,
+    "whyItMatters": "",
+    "scoredBy": "fallback",
+    "firstSeenAt": "2026-12-04T09:39:50.418Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "ce707188aa07e872",
+    "title": "Dew’s new web browser is an Arc alternative with AI agents",
+    "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T15:17:42.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 4,
+    "whyItMatters": "Agent-native browsers emerge, offering new environments for testing headless web interactions.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "cf4c73d79350a6db",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "sources": [
+      "OpenAI"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-12-03T14:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 4,
+    "whyItMatters": "Enterprise case studies show how complex security workflows integrate with large language models.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "13c6b4408fa5a7a7",
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T16:40:08.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 2,
+    "whyItMatters": "Geopolitical export controls shape cloud GPU availability for your model inference nodes.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "1b35d1ca0f3ff44b",
+    "title": "Rethinking governance for AI at scale",
+    "url": "https://technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale",
+    "sources": [
+      "MIT Technology Review"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T14:00:00.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 5,
+    "relevance": 4,
+    "whyItMatters": "Governance frameworks for large-scale systems rarely shift backend implementation patterns.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "42823a19708e3071",
+    "title": "The latest AI news we announced in November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+    "sources": [
+      "Google AI Blog"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-12-03T17:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Review a broad summary of past Google announcements with limited technical depth for your backend work.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-04T09:39:50.418Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e4a60f5197688bd6",
+    "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+    "url": "https://theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T18:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 4,
+    "whyItMatters": "",
+    "scoredBy": "fallback",
+    "firstSeenAt": "2026-12-04T09:39:50.418Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "41f654663dd329d8",
+    "title": "My AI shopping agent failed me on Black Friday",
+    "url": "https://theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T17:42:52.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 4,
+    "relevance": 4,
+    "whyItMatters": "",
+    "scoredBy": "fallback",
+    "firstSeenAt": "2026-12-04T09:39:50.418Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "9c8b3ebd852ad990",
+    "title": "The head of Zocdoc is preparing for a world without websites",
+    "url": "https://theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T15:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "Healthcare booking shifts toward agentic APIs, foreshadowing new integration patterns for apps.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f289b3124f7e2280",
+    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+    "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T14:20:33.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 3,
+    "whyItMatters": "WordPress consolidates AI design tooling, hinting at how content platforms integrate generation.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "b05b887b7baf2eda",
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T16:27:49.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 5,
+    "relevance": 2,
+    "whyItMatters": "Cybersecurity valuations soar, signaling enterprise appetite for automated code scanning tools.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "3b89e611a996b5f1",
+    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+    "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T15:48:02.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 5,
+    "relevance": 2,
+    "whyItMatters": "Political scrutiny on hardware suppliers highlights supply chain risks for dedicated AI clusters.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "28ab320617eff310",
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T19:52:11.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "",
+    "scoredBy": "fallback",
+    "firstSeenAt": "2026-12-04T09:39:50.418Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "c3c4b3b0cd855f1f",
+    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T17:36:34.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "",
+    "scoredBy": "fallback",
+    "firstSeenAt": "2026-12-04T09:39:50.418Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "27013ee30fa14ffd",
+    "title": "Prelude 9B open European model",
+    "url": "https://openeurollm.eu/blog/prelude-announcement",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T17:32:51.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "",
+    "scoredBy": "fallback",
+    "firstSeenAt": "2026-12-04T09:39:50.418Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "b3f92c4d7b40db55",
+    "title": "LinkedIn still has a ton of AI posts",
+    "url": "https://theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T17:30:05.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "",
+    "scoredBy": "fallback",
+    "firstSeenAt": "2026-12-04T09:39:50.418Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "8afda47ad5279389",
+    "title": "Vatican finds 'exploding' caseload of nuns and friars in religious orders abused",
+    "url": "https://apnews.com/article/vatican-abuse-nuns-vulnerability-pope-76ddbc2abb7e96102c1dc03ddc352460",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T16:16:08.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 2,
+    "whyItMatters": "",
+    "scoredBy": "fallback",
+    "firstSeenAt": "2026-12-04T09:39:50.418Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "e16c5007246797aa",
+    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+    "url": "https://theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "sources": [
+      "The Verge"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T16:24:27.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 4,
+    "relevance": 1,
+    "whyItMatters": "Stricter retail guardrails for children's software might eventually influence LLM safety filters.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "12b1e12afa79f3d0",
+    "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+    "url": "https://righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T15:11:15.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 1,
+    "whyItMatters": "Hardware supply chain risks remind us to verify third-party infrastructure components.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-04T20:46:54.157Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "62820b412c1173c9",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+    "sources": [
+      "Google AI Blog"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-12-03T14:00:00.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 2,
+    "relevance": 1,
+    "whyItMatters": "Read consumer holiday prompt ideas that offer no utility for your AI and backend architecture.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-04T09:39:50.418Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "fafd06cccf962a38",
+    "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
+    "url": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T14:52:13.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 1,
+    "relevance": 1,
+    "whyItMatters": "Macroeconomic healthcare trends offer no direct utility for your backend engineering workflow.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "11c80f760b6b97b0",
+    "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+    "url": "https://grilled.media/feed-a-bee",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T14:43:06.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 1,
+    "relevance": 1,
+    "whyItMatters": "Corporate PR campaigns remain entirely disconnected from your software development stack.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
   }
 ]
