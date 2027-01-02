@@ -1940,5 +1940,164 @@
     "firstSeenAt": "2026-12-03T17:16:58.676Z",
     "labels": [],
     "rank": 0
+  },
+  {
+    "id": "69a7a6e56b252126",
+    "title": "Agent harnesses need their eBPF",
+    "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T03:55:54.000Z",
+    "summary": "",
+    "topic": "A",
+    "importance": 7,
+    "relevance": 8,
+    "whyItMatters": "Kernel-level tracing via eBPF helps you monitor and debug complex LLM agent runtime harnesses.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "c02452975a8097e4",
+    "title": "Jeff Dean's startup raises $1.2B",
+    "url": "https://discoveryloop.com/blog/our-seed-round",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T04:29:02.000Z",
+    "summary": "",
+    "topic": "E",
+    "importance": 8,
+    "relevance": 6,
+    "whyItMatters": "Massive funding rounds from industry legends signal major enterprise hiring shifts for AI engineering.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [
+      "important"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "a2bbe83533141005",
+    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+    "sources": [
+      "TechCrunch"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T02:10:36.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 6,
+    "relevance": 7,
+    "whyItMatters": "Cursor remains available for your daily editing workflow without sudden enterprise restrictions.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "96e6a047d098b983",
+    "title": "Quoting Matthew Prince",
+    "url": "https://simonwillison.net/2026/Dec/3/matthew-prince",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T05:06:41.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 5,
+    "whyItMatters": "Cloudflare pushing post-AI encryption standards signals coming shifts for secure API architecture.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "89c5d2b005a4a44c",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "sources": [
+      "Hugging Face"
+    ],
+    "bestTier": 1,
+    "publishedAt": "2026-12-03T05:01:31.000Z",
+    "summary": "",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 4,
+    "whyItMatters": "Sub-1B vision-language models enable fast on-device inference without heavy cloud dependencies.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "5c770522801698f6",
+    "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+    "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
+    "sources": [
+      "Latent Space"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T02:15:24.000Z",
+    "summary": "",
+    "topicHint": "A",
+    "topic": "B",
+    "importance": 6,
+    "relevance": 5,
+    "whyItMatters": "LLMs driving scientific experimentation changes how you build reasoning loops for automated discovery.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "f82864680c16b82f",
+    "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+    "url": "https://github.com/dellarb/registreasy",
+    "sources": [
+      "Hacker News"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-03T04:53:34.000Z",
+    "summary": "",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 3,
+    "whyItMatters": "A lightweight registry helps isolate internal build artifacts if you manage local container deployments.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-04T20:46:54.157Z",
+    "labels": [],
+    "rank": 0
+  },
+  {
+    "id": "d3dbdf29272253ab",
+    "title": "Datasette Charts: Datasette Advent Day 2",
+    "url": "https://simonwillison.net/2026/Dec/2/datasette-charts",
+    "sources": [
+      "Simon Willison"
+    ],
+    "bestTier": 2,
+    "publishedAt": "2026-12-02T23:59:03.000Z",
+    "summary": "",
+    "topicHint": "F",
+    "topic": "F",
+    "importance": 4,
+    "relevance": 3,
+    "whyItMatters": "A visualization plugin adds quick data inspection features to SQLite-backed debugging tools.",
+    "scoredBy": "llm",
+    "firstSeenAt": "2026-12-03T17:16:58.676Z",
+    "labels": [],
+    "rank": 0
   }
 ]
